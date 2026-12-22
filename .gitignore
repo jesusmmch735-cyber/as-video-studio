@@ -37,3 +37,6 @@ node_modules/
 # NOTAS INTERNAS de quien lo desarrolla (estado, despliegues, cuentas): se
 # quedan en su maquina y no viajan en el repositorio publico.
 docs/RETOMAR.md
+
+# Transcripciones bajadas de YouTube: datos derivados y regenerables (pesan MB)
+data/canales/*/transcripts/
