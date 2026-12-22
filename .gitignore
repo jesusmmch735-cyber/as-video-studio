@@ -40,3 +40,6 @@ docs/RETOMAR.md
 
 # Transcripciones bajadas de YouTube: datos derivados y regenerables (pesan MB)
 data/canales/*/transcripts/
+
+# MP4s listos para subir: pesan MB y no viajan en el repo
+por_subir/
