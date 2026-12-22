@@ -868,7 +868,7 @@ def _referencias_de_la_nota(escena, dirs, p, cache, notas=None):
     adjuntos = _adjuntos_de_la_nota(escena, dirs, p, notas)
     if not adjuntos:
         return []
-    imagen = medios.motor("imagen_openai/imagen.py")
+    imagen = medios.motor("imagen_openrouter/imagen.py")
     return [{"papel": a["papel"], "ruta": imagen.normalizar(a["ruta"], cache)}
             for a in adjuntos]
 
@@ -3261,7 +3261,7 @@ def _producir_imagen(nombre, prompt, referencias, destino, p, rehacer=False,
             medios.copiar(cacheada, destino)
             return {"origen": "cache", "firma": firma, "coste": 0.0}
 
-    imagen = medios.motor("imagen_openai/imagen.py")
+    imagen = medios.motor("imagen_openrouter/imagen.py")
     sin_cita = False
     try:
         try:
@@ -3740,7 +3740,7 @@ def _generar_escenas(plan, dirs, p, trabajo, toca, unidades, resultados, avisar,
                     # las mismas clases y las mismas frases que en la primera
                     # generacion (frase_de_referencia); el corrector solo
                     # elige cuales y anade el detalle
-                    motor_imagen = medios.motor("imagen_openai/imagen.py")
+                    motor_imagen = medios.motor("imagen_openrouter/imagen.py")
                     referencias = (
                         list(_referencias_estilo(p, dirs["cache"], escena_final))
                         + [dict(r, ruta=motor_imagen.normalizar(r["ruta"],
@@ -4112,7 +4112,7 @@ def _referencias_estilo(p, cache, escena=None):
     un interior si hay sitio --, y sigue siendo UNA sola imagen: lo que cambia no
     es cuantas referencias van, es cuales.
     """
-    imagen = medios.motor("imagen_openai/imagen.py")
+    imagen = medios.motor("imagen_openrouter/imagen.py")
     rutas = [r for r in medios.reubicar_todas(p["estilo"].get("referencias"))
              if os.path.exists(r)]
     if rutas and escena is not None:
@@ -4246,7 +4246,7 @@ def _referencias_escena(escena, plan, dirs, p, cache, hechas, anteriores=None,
     el resultado dependeria de quien llegase antes. Un pipeline que da imagenes
     distintas segun el orden de los hilos deja de ser reproducible.
     """
-    imagen = medios.motor("imagen_openai/imagen.py")
+    imagen = medios.motor("imagen_openrouter/imagen.py")
     referencias = list(_referencias_estilo(p, cache, escena))
     # La MISMA ficha con la que se dibujo la hoja (`_assets_necesarios`), que es
     # la unica forma de que el plano y la hoja lean lo mismo: leerlo del catalogo

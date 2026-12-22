@@ -643,12 +643,23 @@ def construir_orden(modelo=MODELO_POR_DEFECTO, esfuerzo=ESFUERZO_POR_DEFECTO,
     return orden
 
 
+def proveedor_texto():
+    """'claude' (el CLI, contra la suscripcion) o 'openrouter' (pago por uso).
+
+    Un solo interruptor para toda la generacion de texto: todas las fases pasan
+    por `ejecutar`/`escribiendo`, asi que delegar aqui migra el texto entero sin
+    tocar fase a fase. Se cambia con la variable ESTUDIO_TEXTO_PROVEEDOR.
+    """
+    valor = os.environ.get("ESTUDIO_TEXTO_PROVEEDOR", "").strip().lower()
+    return valor if valor in ("claude", "openrouter") else "claude"
+
+
 def ejecutar(instruccion, modelo=MODELO_POR_DEFECTO,
              esfuerzo=ESFUERZO_POR_DEFECTO, cwd=None, tiempo_max_s=0,
              base_tiempo_s=420, sistema=None,
              herramientas_vetadas=HERRAMIENTAS_VETADAS, permisos=None,
              extra=None, avance=None, consejos_extra=None, para="la llamada",
-             herramientas_permitidas=()):
+             herramientas_permitidas=(), imagenes=None):
     """Lanza el CLI en headless y devuelve (texto de la respuesta, sobre JSON).
 
     La instruccion va SIEMPRE por stdin, nunca como argumento: un transcript de
@@ -656,7 +667,19 @@ def ejecutar(instruccion, modelo=MODELO_POR_DEFECTO,
 
     El timeout es finito y mata el arbol de procesos: nunca se deja un paso en
     'ejecutando' para siempre.
+
+    Con ESTUDIO_TEXTO_PROVEEDOR=openrouter delega en `llm_openrouter` (mismo
+    contrato, pago por uso) en vez de llamar al CLI.
     """
+    if proveedor_texto() == "openrouter":
+        from . import llm_openrouter
+        return llm_openrouter.ejecutar(
+            instruccion, modelo=modelo, esfuerzo=esfuerzo, cwd=cwd,
+            tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
+            sistema=sistema, herramientas_vetadas=herramientas_vetadas,
+            permisos=permisos, extra=extra, avance=avance,
+            consejos_extra=consejos_extra, para=para,
+            herramientas_permitidas=herramientas_permitidas, imagenes=imagenes)
     modelo = normalizar_modelo(modelo)
     esfuerzo = normalizar_esfuerzo(esfuerzo)
     lista = cuentas()
@@ -894,7 +917,18 @@ def escribiendo(instruccion, modelo=MODELO_POR_DEFECTO,
     Sin esto, Read de una ruta fuera del directorio de trabajo pide permiso y en
     headless eso es colgarse. Se pasan las carpetas que EXISTEN: una ruta
     inventada aborta el CLI entero antes de arrancar.
+
+    Con ESTUDIO_TEXTO_PROVEEDOR=openrouter delega en `llm_openrouter.escribiendo`.
     """
+    if proveedor_texto() == "openrouter":
+        from . import llm_openrouter
+        return llm_openrouter.escribiendo(
+            instruccion, modelo=modelo, esfuerzo=esfuerzo,
+            tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
+            herramientas_vetadas=herramientas_vetadas, avance=avance,
+            para=para, que=que, carpetas=carpetas,
+            herramientas_permitidas=herramientas_permitidas)
+
     import json                                                # noqa: PLC0415
     import shutil                                              # noqa: PLC0415
     import tempfile                                            # noqa: PLC0415

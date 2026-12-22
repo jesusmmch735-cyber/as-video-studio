@@ -238,14 +238,19 @@ Fijate en, y contesta a todo lo que puedas afirmar mirando:
 """ + CONTRATO_JSON_GUIA
 
 
-def _llamar_claude(instruccion, modelo, esfuerzo, cwd, avance=None):
-    """Se llama asi para que el medidor de coste pueda engancharla por nombre."""
+def _llamar_claude(instruccion, modelo, esfuerzo, cwd, avance=None, imagenes=None):
+    """Se llama asi para que el medidor de coste pueda engancharla por nombre.
+
+    `imagenes` son las rutas de los fotogramas que el modelo tiene que MIRAR. Con
+    el CLI de Claude las abre con la herramienta Read; con OpenRouter viajan
+    como adjuntos multimodales (ver cli_claude.proveedor_texto / llm_openrouter).
+    """
     return cli_claude.ejecutar(
         instruccion, modelo=modelo, esfuerzo=esfuerzo, cwd=cwd,
         tiempo_max_s=0, base_tiempo_s=TIEMPO_BASE_GUIA_S,
         sistema=SISTEMA_GUIA, herramientas_vetadas=HERRAMIENTAS_GUIA,
         permisos="acceptEdits", avance=avance,
-        para="la guia de estilo")
+        para="la guia de estilo", imagenes=imagenes)
 
 
 def generar_guia(proyecto, rutas, modelo=None, esfuerzo=None, avisar=None,
@@ -314,7 +319,7 @@ def generar_guia(proyecto, rutas, modelo=None, esfuerzo=None, avisar=None,
     arranque = time.time()
     try:
         texto, sobre = _llamar_claude(instruccion, modelo, esfuerzo, carpeta,
-                                      avance)
+                                      avance, imagenes=rutas)
     except BaseException:
         if avance is not None:
             avance.parar()

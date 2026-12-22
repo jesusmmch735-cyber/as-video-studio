@@ -136,6 +136,35 @@ def probar_cartesia(clave):
                                      f"{_texto_corto(respuesta)}")
 
 
+def probar_openrouter(clave):
+    if not clave:
+        return _ficha("openrouter", "sin_clave", "no hay clave de OpenRouter puesta")
+    respuesta, fallo = _pedir("GET", "https://openrouter.ai/api/v1/key",
+                              headers={"Authorization": f"Bearer {clave}"})
+    if respuesta is None:
+        return _ficha("openrouter", "sin_red", f"no se ha podido hablar con OpenRouter: {fallo}")
+    if respuesta.status_code == 200:
+        try:
+            datos = (respuesta.json() or {}).get("data") or {}
+        except ValueError:
+            datos = {}
+        saldo = datos.get("usage") if isinstance(datos.get("usage"), (int, float)) else None
+        limite = datos.get("limit")
+        extra = ""
+        if saldo is not None:
+            extra += f" · usado ${saldo:.2f}"
+        if limite is not None:
+            extra += f" · limite ${limite}"
+        return _ficha("openrouter", "ok",
+                      f"la clave autentica y responde{extra}. El saldo se ve en "
+                      "openrouter.ai → Settings → Credits")
+    if respuesta.status_code == 401:
+        return _ficha("openrouter", "mal", "OpenRouter no reconoce la clave (401): "
+                                           "esta mal copiada o revocada")
+    return _ficha("openrouter", "mal", f"OpenRouter contesta {respuesta.status_code}: "
+                                       f"{_texto_corto(respuesta)}")
+
+
 def probar_jamendo(clave):
     if not clave:
         return _ficha("jamendo", "sin_clave", "no hay Client ID de Jamendo; el video "
@@ -202,6 +231,7 @@ def probar_todas(cuentas_claude=(), con_claude=True):
     if salud_cli.simulado():
         for proveedor, puesta in (("openai", bool(almacen["openai"])),
                                   ("cartesia", bool(almacen["cartesia"]["clave"])),
+                                  ("openrouter", bool(almacen["openrouter"]["clave"])),
                                   ("jamendo", bool(almacen["jamendo"]["clave"])),
                                   ("freesound", bool(almacen["freesound"]["clave"]))):
             fichas.append(_ficha(proveedor, "ok" if puesta else "sin_clave",
@@ -212,6 +242,7 @@ def probar_todas(cuentas_claude=(), con_claude=True):
     pruebas = (
         (probar_openai, (almacen["openai"][0]["clave"] if almacen["openai"] else "")),
         (probar_cartesia, almacen["cartesia"]["clave"]),
+        (probar_openrouter, almacen["openrouter"]["clave"]),
         (probar_jamendo, almacen["jamendo"]["clave"]),
         (probar_freesound, almacen["freesound"]["clave"]),
     )
@@ -232,6 +263,7 @@ def probar_todas(cuentas_claude=(), con_claude=True):
 
 
 NOMBRES = {"openai": "OpenAI (imágenes)", "cartesia": "Cartesia (voz)",
+           "openrouter": "OpenRouter (imagen + texto + voz)",
            "jamendo": "Jamendo (música)", "freesound": "FreeSound (efectos)",
            "claude": "Claude"}
 

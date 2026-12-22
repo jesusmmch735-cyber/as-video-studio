@@ -25,14 +25,31 @@
     }
   },
   "tts": {
-    "proveedor": "cartesia",
-    "modelo": "sonic-3",
-    "usd_por_caracter": 6.5e-05,
-    "plan": "Pro con overages",
-    "nota": "Plan Pro (5 $/mes, 100.000 creditos incluidos) con overages a 65 $ por millon de creditos. En Sonic, 1 credito = 1 caracter, asi que el caracter de mas cuesta 0,000065 $. Se anota el coste MARGINAL a proposito: los 100.000 creditos incluidos ya estan pagados cada mes, y prorratear los 5 $ haria que el mismo video costara distinto segun cuanto se hubiera usado antes. Los eventos anotados antes de fijar esta tarifa no se reescriben: el historico anterior sigue sin importe."
+    "proveedor": "edge-tts",
+    "modelo": "voces neurales de Microsoft",
+    "usd_por_caracter": 0,
+    "nota": "La voz migro de Cartesia a edge-tts (gratis, sin clave). Se deja la tarifa a 0 para que el medidor no invente un coste de sintesis que ya no existe. El bloque anterior (Cartesia sonic-3) quedo obsoleto: los eventos viejos no se reescriben."
   },
   "claude_cli": {
     "suma_al_total": false,
     "nota": "Va contra la suscripcion, no contra un contador con precio por llamada: se miden tokens y nunca dolares."
+  },
+  "openrouter": {
+    "nota": "OpenRouter: UNA clave para imagen, texto y voz. El coste REAL lo devuelve la propia API en usage.cost, asi que este bloque sirve solo para la ESTIMACION previa que ensena la pantalla; el medidor anota el importe de la factura, no el estimado. Los precios se verifican contra GET /api/v1/models al implementar.",
+    "imagen": {
+      "modelo": "google/gemini-2.5-flash-image",
+      "usd_por_imagen": 0.039,
+      "nota": "Nano Banana (Gemini 2.5 Flash Image), 1024px. A diferencia de gpt-image-2, las referencias de entrada se cobran como tokens de imagen de entrada mucho mas baratos, no al precio de la imagen devuelta: aqui se acaba el problema del 87% en referencias."
+    },
+    "texto": {
+      "modelo": "google/gemini-3.8-flash",
+      "usd_por_millon": { "entrada": 0.75, "salida": 3.75 },
+      "nota": "Precios por millon de tokens, verificados contra /api/v1/models. El 2.5-flash ya no se sirve; hay alternativas mas baratas para tareas simples (gemini-3.5-flash-lite: 0,30 / 2,50)."
+    },
+    "voz": {
+      "proveedor": "edge-tts",
+      "usd_por_caracter": 0,
+      "nota": "La voz migra a edge-tts (gratis, voces neurales de Microsoft). No suma al total de OpenRouter; el coste de sintesis es cero."
+    }
   }
 }

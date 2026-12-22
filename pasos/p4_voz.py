@@ -135,7 +135,7 @@ class _MotorVoz:
     """
 
     def __getattr__(self, nombre):
-        return getattr(comun.cargar_motor("voz_cartesia", "voz.py"), nombre)
+        return getattr(comun.cargar_motor("voz_edgetts", "voz.py"), nombre)
 
 
 motor = _MotorVoz()
@@ -750,154 +750,69 @@ def agrupar_secciones(bloques, umbral_ms=UMBRAL_SECCION_MS, maximo=MAX_SECCIONES
     return secciones
 
 
-def _toma_por_contexto(trozos, cfg, progreso):
-    """Una toma en varias entradas del MISMO contexto. (wav, dur, palabras).
+def _marcas_proporcionales(texto, duracion, cfg):
+    """Marcas de palabra repartidas por la duracion REAL de la toma.
 
-    Suena como la toma unica porque la prosodia se mantiene entre entradas; lo
-    que se gana es saber donde empieza y acaba cada seccion dentro del audio.
+    edge-tts no devuelve marcas de palabra (Cartesia si las daba). Se reparten
+    las palabras del texto proporcionalmente a la duracion que de verdad salio,
+    con la misma forma de marcas de siempre ({w, s, e}). Es una aproximacion:
+    para la sincronizacion fina (<150 ms por palabra) hace falta whisper; para
+    montar el video y colocar los subtitulos esto basta.
     """
-    import websocket  # websocket-client; solo hace falta por este camino
+    factor = _factor_velocidad(cfg.get("velocidad"))
+    estimadas, duracion_est = _estimar_marcas(texto, factor)
+    if duracion_est <= 0 or duracion <= 0:
+        return estimadas
+    escala = duracion / duracion_est
+    return [{"w": p["w"], "s": round(p["s"] * escala, 3),
+             "e": round(p["e"] * escala, 3)} for p in estimadas]
 
-    api_key = comun.llamar_motor(motor.cargar_api_key)
-    url = (f"wss://api.cartesia.ai/tts/websocket?api_key={api_key}"
-           f"&cartesia_version={motor.API_VERSION}")
-    voz = {"mode": "id", "id": cfg["voz_id"]}
-    if not usa_generation_config(cfg["modelo"]) and cfg.get("experimental_controls"):
-        voz["__experimental_controls"] = copy.deepcopy(cfg["experimental_controls"])
-    base = {"model_id": cfg["modelo"], "voice": voz,
-            "output_format": {"container": "raw", "encoding": "pcm_s16le",
-                              "sample_rate": SR},
-            "language": cfg["idioma"], "add_timestamps": True}
-    if usa_generation_config(cfg["modelo"]) and cfg.get("generation_config"):
-        base["generation_config"] = copy.deepcopy(cfg["generation_config"])
 
-    contexto = f"estudio_{hashlib.sha256(str(trozos).encode()).hexdigest()[:12]}"
-    previstas = max(1, sum(len(t.split()) for t in trozos))
-    conexion = websocket.create_connection(url, timeout=600)
-    try:
-        for indice, texto in enumerate(trozos):
-            conexion.send(json.dumps({**base, "context_id": contexto,
-                                      "transcript": texto,
-                                      "continue": indice < len(trozos) - 1}))
-        pcm, palabras = [], []
-        ultimo_aviso = 0.0
-        while True:
-            # Un solo 'done' para TODO el contexto, no uno por entrada: esperar
-            # uno por seccion cuelga la conexion hasta el timeout.
-            evento = json.loads(conexion.recv())
-            if evento.get("error"):
-                raise RuntimeError(f"Cartesia WS: {evento['error']}")
-            if evento.get("data"):
-                pcm.append(base64.b64decode(evento["data"]))
-            marcas = evento.get("word_timestamps") or {}
-            for palabra, ini, fin in zip(marcas.get("words") or [],
-                                         marcas.get("start") or [],
-                                         marcas.get("end") or []):
-                hablada = marcas_tts.texto_de_marca(palabra)
-                if hablada is None:
-                    continue
-                palabras.append({"w": hablada, "s": round(ini, 3),
-                                 "e": round(fin, 3)})
-            if time.time() - ultimo_aviso > 0.5:
-                ultimo_aviso = time.time()
-                progreso(min(0.99, len(palabras) / previstas),
-                         f"{len(palabras)} de ~{previstas} palabras")
-            if evento.get("type") == "done":
-                break
-    finally:
-        try:
-            conexion.close()
-        except Exception:  # noqa: BLE001
-            pass
+def _voz_de(cfg):
+    """La voz de edge-tts para este cfg, cayendo a la del idioma si hace falta.
 
-    crudo = b"".join(pcm)
-    if not crudo:
-        raise RuntimeError("Cartesia devolvio la toma sin audio")
-    if not palabras:
-        raise RuntimeError("Cartesia devolvio audio sin marcas de palabra: "
-                           "sin marcas no se puede sincronizar el montaje")
-    return motor.wav_desde_pcm(crudo), len(crudo) / (SR * 2), palabras
+    Los presets viejos traen un UUID de Cartesia; edge-tts quiere un nombre tipo
+    'es-ES-ElviraNeural'. Si no parece nombre de edge-tts, se usa la del idioma.
+    """
+    voz = cfg.get("voz_id") or ""
+    defecto = motor.VOCES.get(cfg["idioma"], motor.VOCES["es"])["id"]
+    if not voz or "." in voz or len(voz) > 40:
+        return defecto
+    return voz
+
+
+def _sintetizar_edgetts(texto, cfg, progreso):
+    """Sintetiza con edge-tts y devuelve (wav, duracion, palabras).
+
+    edge-tts NO entiende las anotaciones de voz de Cartesia (<break>, <spell>):
+    si le llegan, las locuta en voz alta («break time 900 ms»). Se limpian antes
+    de sintetizar, y sobre ese texto limpio se reparten las marcas.
+    """
+    voz = _voz_de(cfg)
+    avisa = _avisador(progreso)
+    limpio = marcas_tts.limpiar(texto)
+    previstas = max(1, len(limpio.split()))
+    avisa(0.3, f"sintetizando {previstas} palabras con edge-tts ({voz})")
+    wav, duracion = motor.sintetizar(limpio, voz, cfg.get("idioma") or "es",
+                                     cfg.get("velocidad"))
+    avisa(0.8, f"{duracion:.1f}s de voz; repartiendo marcas")
+    palabras = _marcas_proporcionales(limpio, duracion, cfg)
+    return wav, duracion, palabras
+
+
+def _toma_por_contexto(trozos, cfg, progreso):
+    """Varias secciones -> una toma unica con edge-tts. (wav, dur, palabras).
+
+    edge-tts no tiene el contexto de Cartesia: se unen las secciones en un solo
+    texto y se sintetiza de una vez; las marcas se reparten despues.
+    """
+    texto = " ".join(t for t in (trozos or []) if t)
+    return _sintetizar_edgetts(texto, cfg, progreso)
 
 
 def _toma_real(texto, cfg, progreso):
-    """Llamada SSE a Cartesia con __experimental_controls."""
-    # cargar_api_key aborta con SystemExit, que dentro de un hilo del gestor de
-    # trabajos no lo recoge nadie
-    api_key = comun.llamar_motor(motor.cargar_api_key)
-    cabeceras = {
-        "X-API-Key": api_key,
-        "Cartesia-Version": motor.API_VERSION,
-        "Content-Type": "application/json",
-    }
-    voz = {"mode": "id", "id": cfg["voz_id"]}
-    nuevo = usa_generation_config(cfg["modelo"])
-    if not nuevo and cfg.get("experimental_controls"):
-        voz["__experimental_controls"] = copy.deepcopy(cfg["experimental_controls"])
-    cuerpo = {
-        "model_id": cfg["modelo"],
-        "transcript": texto,
-        "voice": voz,
-        "output_format": {"container": "raw", "encoding": "pcm_s16le",
-                          "sample_rate": SR},
-        "language": cfg["idioma"],
-        "add_timestamps": True,
-    }
-    # sonic-3/3.5 ignoran __experimental_controls sin decir nada; ver el bloque
-    # de arriba con las mediciones
-    if nuevo and cfg.get("generation_config"):
-        cuerpo["generation_config"] = copy.deepcopy(cfg["generation_config"])
-
-    previstas = max(1, len(texto.split()))
-    respuesta = requests.post(motor.API_SSE, headers=cabeceras, json=cuerpo,
-                              stream=True, timeout=(30, 600))
-    try:
-        if respuesta.status_code != 200:
-            raise RuntimeError(f"Cartesia SSE HTTP {respuesta.status_code}: "
-                               f"{respuesta.text[:300]}")
-        trozos, palabras = [], []
-        ultimo_aviso = 0.0
-        for linea in respuesta.iter_lines(decode_unicode=True):
-            if not linea or not linea.startswith("data:"):
-                continue
-            try:
-                evento = json.loads(linea[5:].strip())
-            except json.JSONDecodeError:
-                continue
-            if evento.get("error"):
-                raise RuntimeError(f"Cartesia SSE: {evento['error']}")
-            if evento.get("data"):
-                trozos.append(base64.b64decode(evento["data"]))
-            marcas = evento.get("word_timestamps") or {}
-            if marcas.get("words"):
-                for palabra, ini, fin in zip(marcas["words"], marcas["start"],
-                                             marcas["end"]):
-                    # Cartesia deja fuera de las marcas casi todas las
-                    # etiquetas, pero NO <spell>: vuelve como el token entero
-                    # '<spell>ABC</spell>'. Se le quita la etiqueta y se queda
-                    # la palabra, porque el reparto la espera (limpiar() ya la
-                    # dejo como 'ABC'). Tirarla correria una palabra todos los
-                    # cortes de plano del resto del video.
-                    hablada = marcas_tts.texto_de_marca(palabra)
-                    if hablada is None:
-                        continue
-                    palabras.append({"w": hablada, "s": round(ini, 3),
-                                     "e": round(fin, 3)})
-            # avisar en cada evento saturaria al gestor de trabajos: la toma de
-            # un guion largo son miles de eventos
-            if time.time() - ultimo_aviso > 0.5:
-                ultimo_aviso = time.time()
-                progreso(min(0.99, len(palabras) / previstas),
-                         f"{len(palabras)} de ~{previstas} palabras")
-    finally:
-        respuesta.close()
-
-    pcm = b"".join(trozos)
-    if not pcm:
-        raise RuntimeError("Cartesia devolvio la toma sin audio")
-    if not palabras:
-        raise RuntimeError("Cartesia devolvio audio sin marcas de palabra: "
-                           "sin marcas no se puede sincronizar el montaje")
-    return motor.wav_desde_pcm(pcm), len(pcm) / (SR * 2), palabras
+    """Una toma continua con edge-tts. (wav, dur, palabras)."""
+    return _sintetizar_edgetts(texto, cfg, progreso)
 
 
 def sintetizar_toma(texto, cfg, progreso=None):
@@ -1337,14 +1252,13 @@ def _huella_clave():
 
 
 def _hay_clave():
-    """Si esta maquina puede hablar con Cartesia. -> bool
+    """Si esta maquina puede sintetizar voz. -> bool
 
-    Se pregunta al MOTOR, que es quien sabe de donde puede salir la clave (el
-    entorno, el almacen que escribe Configuracion, un .env), y se traga su
-    SystemExit: esta escrito como CLI y aborta cuando no la encuentra.
+    Con edge-tts no hace falta ninguna clave: solo que el motor y ffmpeg esten.
     """
     try:
-        return bool(comun.cargar_motor("voz_cartesia", "voz.py").cargar_api_key())
+        comun.cargar_motor("voz_edgetts", "voz.py")
+        return True
     except BaseException:                                     # noqa: BLE001
         return False
 

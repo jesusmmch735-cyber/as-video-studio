@@ -63,9 +63,10 @@ RUTA_GLOBAL = (os.environ.get("ESTUDIO_COSTE_GLOBAL")
                or os.path.join(RAIZ_ESTUDIO, "coste_global.jsonl"))
 NOMBRE_COSTE = "coste.jsonl"
 
-PROVEEDORES = ("openai", "tts", "claude_cli")
+PROVEEDORES = ("openai", "tts", "claude_cli", "openrouter")
 SIN_DOLARES = ("claude_cli",)            # se miden en tokens y no suman al total
-ETIQUETAS = {"openai": "OpenAI", "tts": "TTS", "claude_cli": "Claude"}
+ETIQUETAS = {"openai": "OpenAI", "tts": "TTS", "claude_cli": "Claude",
+             "openrouter": "OpenRouter"}
 
 AVISO_PRESUPUESTO = 0.8                  # fraccion a partir de la cual se avisa
 
@@ -425,10 +426,12 @@ def cabecera(proveedores, total_usd):
     abierto = proveedores.get("openai") or _vacio("openai")
     voz = proveedores.get("tts") or _vacio("tts")
     cli = proveedores.get("claude_cli") or _vacio("claude_cli")
+    router = proveedores.get("openrouter") or _vacio("openrouter")
     return "     ".join([
         f"OpenAI  {importe(abierto)} · {corto(abierto['tokens']['total'])} tok",
         f"TTS  {importe(voz)} · {corto(voz['cantidad']['caracteres'])} car",
         f"Claude  {corto(cli['tokens']['total'])} tok",
+        f"OpenRouter  {importe(router)} · {corto(router['tokens']['total'])} tok",
         f"TOTAL  ${total_usd:.2f}",
     ])
 
@@ -652,6 +655,32 @@ def reportar_claude(sobre, operacion="cli", unidad=None, detalle=None):
                    detalle=ficha)
 
 
+def reportar_openrouter(uso, operacion="openrouter", unidad=None, detalle=None,
+                        cantidad=None):
+    """Anota una llamada a OpenRouter leyendo el uso que devuelve la API.
+
+    OpenRouter devuelve en `uso["cost"]` el importe REAL que factura (en USD) y
+    los tokens en `prompt_tokens` / `completion_tokens`. A diferencia de OpenAI,
+    aqui no se estima a partir de tarifas.json: el numero es el de la factura,
+    asi que se anota como coste real (`usd_estimado` en falso).
+
+    OpenRouter sirve imagen, texto y voz bajo la MISMA clave, de modo que todo
+    entra por aqui con su `operacion` para distinguirlo (imagen, texto, tts).
+    """
+    uso = uso if isinstance(uso, dict) else {}
+    entrada = int(uso.get("prompt_tokens") or 0)
+    salida = int(uso.get("completion_tokens") or 0)
+    importe = _numero(uso.get("cost"))
+    ficha = {}
+    if uso.get("model"):
+        ficha["modelo"] = uso["model"]
+    ficha.update(detalle or {})
+    return _anotar("openrouter", operacion, unidad=unidad,
+                   tokens={"entrada": entrada, "salida": salida},
+                   cantidad=cantidad,
+                   usd=importe, detalle=ficha)
+
+
 # ----------------------------------------------------------- instrumentacion
 
 _INFORME = {"enganchado": [], "ausente": [], "fecha": ""}
@@ -776,6 +805,29 @@ def _medir_imagen(original):
     return medido
 
 
+def _medir_imagen_openrouter(original):
+    """Como `_medir_imagen`, pero para el motor de OpenRouter.
+
+    OpenRouter devuelve el importe REAL en `meta["usage"]["cost"]`, asi que no se
+    estima con tarifas: se anota tal cual y se pisa `meta["coste"]` con el numero
+    de la factura (no es un importe estimado).
+    """
+    def medido(prompt, referencias, *args, **kwargs):
+        png, meta = original(prompt, referencias, *args, **kwargs)
+        meta = meta if isinstance(meta, dict) else {}
+        uso = meta.get("usage") if isinstance(meta.get("usage"), dict) else {}
+        registro = reportar_openrouter(
+            uso, operacion="imagen",
+            detalle={"modelo": meta.get("modelo"), "refs": meta.get("refs"),
+                     "segundos": meta.get("segundos")},
+            cantidad={"imagenes": 1})
+        if isinstance(registro, dict) and registro.get("usd") is not None:
+            meta["coste"] = float(registro["usd"])
+            meta["coste_estimado"] = False
+        return png, meta
+    return medido
+
+
 def _medir_produccion_imagen(original):
     """Da nombre de unidad a lo que gaste la produccion de una imagen.
 
@@ -854,6 +906,9 @@ def instrumentar(pasos=None):
 
     for modulo in modulos_de_imagen(pasos):
         _envolver(modulo, "generar", _medir_imagen, informe, "imagen_openai.generar")
+    for modulo in modulos_de_imagen(pasos, "imagen_openrouter"):
+        _envolver(modulo, "generar", _medir_imagen_openrouter, informe,
+                  "imagen_openrouter.generar")
 
     # Y se queda apuntado para volver a engancharse si medios RECARGA un motor.
     # Sin esto, recargar imagen.py deja un objeto modulo nuevo cuya `generar` no
@@ -883,21 +938,30 @@ def _reenganchar(clave, modulo):
     """Vuelve a medir un motor que se acaba de (re)cargar."""
     if os.path.basename(str(clave)).lower() != "imagen.py":
         return
-    _envolver(modulo, "generar", _medir_imagen,
-              {"enganchado": [], "ausente": []}, "imagen_openai.generar")
+    normal = str(clave).replace("\\", os.sep).replace("/", os.sep)
+    if "imagen_openrouter" in normal:
+        _envolver(modulo, "generar", _medir_imagen_openrouter,
+                  {"enganchado": [], "ausente": []}, "imagen_openrouter.generar")
+    else:
+        _envolver(modulo, "generar", _medir_imagen,
+                  {"enganchado": [], "ausente": []}, "imagen_openai.generar")
 
 
-def modulos_de_imagen(pasos=None):
-    """Todas las copias cargadas del motor de imagen.
+def modulos_de_imagen(pasos=None, carpeta="imagen_openai"):
+    """Todas las copias cargadas de un motor de imagen, por su carpeta.
 
-    Hay mas de una a proposito, aunque no lo parezca: los pasos 6, 7 y 8 hacen
-    'import medios' a secas y el paquete hace 'from . import medios', asi que
-    conviven dos modulos medios con su propia cache de motores, y cada uno carga
-    su copia de imagen.py. Enganchar solo una dejaria sin contar justo las
+    Hay mas de una copia a proposito, aunque no lo parezca: los pasos 6, 7 y 8
+    hacen 'import medios' a secas y el paquete hace 'from . import medios', asi
+    que conviven dos modulos medios con su propia cache de motores, y cada uno
+    carga su copia de imagen.py. Enganchar solo una dejaria sin contar justo las
     llamadas que hace el paso de assets, que es el que gasta.
+
+    `carpeta` distingue el proveedor: 'imagen_openai' o 'imagen_openrouter', y
+    cada uno se mide con su propio reportador.
     """
     import sys
 
+    ruta = f"{carpeta}/imagen.py"
     modulos = []
     candidatos = [getattr(pasos, "medios", None) if pasos else None,
                   sys.modules.get("medios"), sys.modules.get("pasos.medios")]
@@ -905,7 +969,7 @@ def modulos_de_imagen(pasos=None):
         if medios is None or not hasattr(medios, "motor"):
             continue
         try:
-            modulo = medios.motor("imagen_openai/imagen.py")
+            modulo = medios.motor(ruta)
         except Exception:  # noqa: BLE001
             continue
         if modulo not in modulos:
@@ -913,7 +977,7 @@ def modulos_de_imagen(pasos=None):
     for modulo in list(sys.modules.values()):
         fichero = getattr(modulo, "__file__", "") or ""
         if os.path.basename(fichero).lower() == "imagen.py" and \
-                "imagen_openai" in fichero.replace("/", os.sep) and \
+                carpeta in fichero.replace("/", os.sep) and \
                 modulo not in modulos:
             modulos.append(modulo)
     return modulos

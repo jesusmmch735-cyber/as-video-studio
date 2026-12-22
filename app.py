@@ -6378,6 +6378,7 @@ def guardar_claves(cuerpo: dict = Body(default=None)):
     anotar_global("claves_guardadas", {
         "openai": len(ficha["openai"]),
         "cartesia": ficha["cartesia"]["puesta"],
+        "openrouter": ficha["openrouter"]["puesta"],
         "cuentas_cli": len(ficha["claude_cli"]["cuentas"])})
     ficha["cuentas_imagen"] = _cuentas_de_imagen()
     return ficha
@@ -6734,6 +6735,8 @@ def _foto_para_asistente(pid, pantalla=None):
         lineas.append("claves: OpenAI (imagenes) "
                       + ("puesta" if resumen["openai"] else
                          "SIN PONER (sin ella no se generan imagenes)")
+                      + "; OpenRouter (imagen+texto+voz) "
+                      + ("puesta" if resumen["openrouter"]["puesta"] else "sin poner")
                       + "; Cartesia (voz) "
                       + ("puesta" if resumen["cartesia"]["puesta"] else "sin poner")
                       + "; Jamendo (musica) "

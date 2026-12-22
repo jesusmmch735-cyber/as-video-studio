@@ -19,3 +19,7 @@ requests==2.34.2
 # Solo por el camino de la voz por websocket (pasos/p4_voz), pero sin el ese
 # camino falla en el momento de usarlo, no al arrancar: va aqui a proposito.
 websocket-client==1.9.0
+
+# La voz: edge-tts (voces neurales de Microsoft), gratis y sin clave. Sustituye
+# a Cartesia en la migracion. Devuelve mp3; se convierte a wav con ffmpeg.
+edge-tts==7.0.0
