@@ -8,12 +8,14 @@ una linea por frase con su marca de tiempo.
 
 DOS VIAS, Y POR QUE. La buena es youtube_transcript_api, pero pide sus datos
 al endpoint /player de innertube, que es el que YouTube corta con «sign in to
-confirm you're not a bot» cuando la IP le huele a tanda. Por eso la sesion va
-con cabeceras de navegador y cookies sembradas (sin esas, bloquea SIEMPRE), y
-por eso hay una segunda via: si captionTracks aparece en el HTML de la ficha,
-la pista firmada se baja directa del timedtext. Cuando las dos dicen que no,
-el video queda apuntado en `_errores.json` con el motivo -- un video sin
-subtitulos no tiene por que frenar a los demas.
+confirm you're not a bot» -- el bloqueo es por sesion, no por IP: con las
+cookies de una sesion logueada (secretos/youtube_cookies.txt) la ficha sale
+logueada y aun asi el /player da 403. Por eso la reserva es yt-dlp, que hoy
+si baja la pista: resuelve el cliente y los firmados que el baseUrl del
+timedtext ya no deja pasar a pelo (vuelve 200 con cuerpo vacio desde que
+YouTube pide po_token). Cuando las dos dicen que no, el video queda apuntado
+en `_errores.json` con el motivo -- un video sin subtitulos no tiene por que
+frenar a los demas.
 """
 from __future__ import annotations
 
@@ -52,6 +54,14 @@ REINTENTOS = 2
 _UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
        "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 
+#: Cookies de una sesion logueada de YouTube, en formato Netscape (la
+#: extension «Get cookies.txt LOCALLY» las exporta tal cual). YouTube pide
+#: login para soltar transcripciones por API; anonimo da «sign in to confirm
+#: you're not a bot» en toda la tanda. Vive en secretos/, no en el repo.
+RUTA_COOKIES = os.path.join(
+    os.environ.get("ESTUDIO_SECRETOS") or os.path.join(RAIZ, "secretos"),
+    "youtube_cookies.txt")
+
 
 def _marca(segundos):
     s = int(segundos)
@@ -59,14 +69,25 @@ def _marca(segundos):
 
 
 def _sesion():
-    """Sesion con pinta de navegador y cookies sembradas: sin ella la API de
-    transcripciones sale bloqueada siempre."""
+    """Sesion con pinta de navegador y cookies de una sesion logueada: sin
+    ellas la API de transcripciones sale bloqueada siempre."""
+    import http.cookiejar
     s = requests.Session()
     s.headers.update({"User-Agent": _UA, "Accept-Language": "es-ES,es;q=0.9"})
-    try:
-        s.get("https://www.youtube.com/", timeout=30)
-    except requests.RequestException:
-        pass
+    if os.path.exists(RUTA_COOKIES):
+        tarro = http.cookiejar.MozillaCookieJar(RUTA_COOKIES)
+        try:
+            # ignore_discard: las de sesion (expira=0) se cargan igual;
+            # ignore_expires: una vencida caduca en el viaje, no al cargar.
+            tarro.load(ignore_discard=True, ignore_expires=True)
+            s.cookies = tarro
+        except Exception:                                     # noqa: BLE001
+            pass
+    else:
+        try:
+            s.get("https://www.youtube.com/", timeout=30)
+        except requests.RequestException:
+            pass
     return s
 
 
@@ -115,54 +136,72 @@ def _de_xml(texto):
     return salida
 
 
-def _a_mano(sesion, vid):
-    """La via de emergencia: captionTracks en el HTML de la ficha.
+def _de_vtt(texto):
+    """Cues de un .vtt -> [(segundos, texto)].
 
-    YouTube a veces deja las pistas en ytInitialPlayerResponse de la pagina
-    del video (firmadas, bajan del timedtext sin login). No siempre estan --
-    por eso es la reserva y no la principal. -> (lineas, nota)
+    Las pistas automaticas de YouTube son una ventana rodante: cada cue repite
+    las lineas anteriores y suma UNA al final. Se toma la ultima linea de cada
+    cue (sin las marcas <c>/karaoke) y se quitan las repes seguidas.
     """
-    r = sesion.get("https://www.youtube.com/watch?v=" + vid, timeout=30)
-    if "Sign in to confirm" in r.text or 'class="g-recaptcha"' in r.text:
-        raise RequestBlocked(vid)
-    m = re.search(r'"captionTracks":(\[.*?\])', r.text)
-    if not m:
-        raise NoTranscriptFound(vid, ["es"], "sin captionTracks en la ficha")
-    try:
-        pistas = json.loads(m.group(1))
-    except ValueError:
-        raise NoTranscriptFound(vid, ["es"], "captionTracks no se dejo leer")
-    if not pistas:
-        raise NoTranscriptFound(vid, ["es"], "ficha sin pistas")
+    def segundos(marca):
+        h, m, s = marca.strip().split(":")
+        return int(h) * 3600 + int(m) * 60 + float(s)
+    salida, previa = [], ""
+    for cue in re.split(r"\n\s*\n", texto):
+        filas = [l.strip() for l in cue.splitlines() if l.strip()]
+        if not filas or "-->" not in filas[0]:
+            continue
+        linea = re.sub(r"<[^>]+>", "", filas[-1]).strip()
+        if linea and linea != previa:
+            salida.append((segundos(filas[0].split("-->")[0]), linea))
+            previa = linea
+    return salida
 
-    elegida = next((t for t in pistas
-                    if (t.get("languageCode") or "").startswith("es")), None)
-    nota = ""
-    if elegida is None:
-        # ninguna en espanol: la primera traducida con tlang=es
-        elegida = pistas[0]
-        nota = "es<-" + str(elegida.get("languageCode"))
-    else:
-        nota = str(elegida.get("languageCode"))
 
-    url = elegida["baseUrl"] + "&fmt=json3"
-    if "<-" in nota:
-        url += "&tlang=es"
-    datos = sesion.get(url, timeout=30)
-    try:
-        pares = _de_json3(datos.json())
-    except ValueError:
-        pares = _de_xml(datos.text)
+def _con_ytdlp(vid):
+    """La reserva de verdad: yt-dlp con las cookies logueadas.
+
+    El baseUrl del timedtext vuelve 200 con cuerpo vacio desde que YouTube
+    pide po_token, y el /player de la API corta el antibot; yt-dlp resuelve
+    las dos cosas (cliente tv-downgraded, firmas). --ignore-no-formats-error
+    hace falta porque solo hay formatos «images» y sin el la escritura de la
+    pista nunca llega. -> (lineas, nota)
+    """
+    import glob
+    import subprocess
+    import tempfile
+    orden = [sys.executable, "-m", "yt_dlp",
+             "--skip-download", "--write-auto-subs", "--write-subs",
+             "--sub-langs", "es,es-419,es-ES",
+             "--sub-format", "json3/vtt",
+             "--ignore-no-formats-error", "--quiet", "--no-warnings",
+             "-o", "%(id)s.%(ext)s",
+             "https://www.youtube.com/watch?v=" + vid]
+    if os.path.exists(RUTA_COOKIES):
+        orden += ["--cookies", RUTA_COOKIES]
+    with tempfile.TemporaryDirectory() as tmp:
+        proc = subprocess.run(orden, capture_output=True, text=True,
+                              timeout=180, cwd=tmp)
+        ficheros = sorted(glob.glob(os.path.join(tmp, vid + ".*")))
+        ficheros = [f for f in ficheros if f.endswith((".json3", ".vtt"))]
+        if not ficheros:
+            cola = ((proc.stderr or "") + (proc.stdout or ""))[-200:]
+            raise NoTranscriptFound(
+                vid, ["es"], "yt-dlp no bajo pista" + (": " + cola if cola else ""))
+        elegido = sorted(ficheros, key=lambda f: not f.endswith(".json3"))[0]
+        with io.open(elegido, encoding="utf-8") as fh:
+            crudo = fh.read()
+        lang = elegido.rsplit(".", 2)[-2]
+    pares = (_de_json3(json.loads(crudo)) if elegido.endswith(".json3")
+             else _de_vtt(crudo))
     if not pares:
         raise NoTranscriptFound(vid, ["es"], "la pista vino vacia")
-    lineas = ["[%s] %s" % (_marca(ini), texto) for ini, texto in pares]
-    if elegida.get("kind") == "asr":
-        nota += " (automatica)"
-    return lineas, nota
+    return (["[%s] %s" % (_marca(ini), txt) for ini, txt in pares],
+            lang + " (yt-dlp)")
 
 
 def bajar(api, sesion, video):
-    """La transcripcion de un video: la API, y si esta bloqueada, a mano."""
+    """La transcripcion de un video: la API, y si esta bloqueada, yt-dlp."""
     vid = video["id"]
     ultimo = None
     for _ in range(REINTENTOS):
@@ -172,7 +211,7 @@ def bajar(api, sesion, video):
             return (["[%s] %s" % (_marca(p.start), p.text.replace("\n", " "))
                      for p in fetch], nota)
         except (TranscriptsDisabled, NoTranscriptFound) as e:
-            # sin subtitulos: la via manual confirma (o dice lo mismo)
+            # sin subtitulos: yt-dlp confirma (o dice lo mismo)
             ultimo = e
             break
         except (IpBlocked, RequestBlocked) as e:
@@ -181,9 +220,9 @@ def bajar(api, sesion, video):
         except Exception as e:                                # noqa: BLE001
             ultimo = e
             break
-    # reserva: la ficha a pelo
+    # reserva: yt-dlp con las cookies logueadas
     try:
-        return _a_mano(sesion, vid)
+        return _con_ytdlp(vid)
     except Exception:                                         # noqa: BLE001
         raise ultimo if ultimo is not None else NoTranscriptFound(
             vid, ["es"], "sin transcripcion")
