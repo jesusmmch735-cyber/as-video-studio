@@ -2220,9 +2220,45 @@ def _prompt_sin_narracion(prompt, escena):
 
 
 def _rechazo_de_seguridad(fallo):
-    """Si un error del motor de imagen es el filtro de seguridad de OpenAI."""
+    """Si un error del motor de imagen es su filtro de seguridad.
+
+    OpenAI dice «safety system»/«moderation_blocked»; Cloudflare Workers AI
+    dice «NSFW content». Los tres son el mismo caso: la via es reintentar con
+    el prompt sin la cita de la narracion (`prompt_seguro`), que es donde va
+    el vocabulario del tema.
+    """
     texto = str(fallo).lower()
-    return "safety system" in texto or "moderation_blocked" in texto
+    return ("safety system" in texto or "moderation_blocked" in texto
+            or "nsfw" in texto)
+
+
+def _seguro_para(prompt, escena, estilo, idioma="", formato="",
+                 fichas_reparto=None):
+    """El prompt de repliegue para un rechazo del filtro de seguridad. -> str
+
+    Con referencias: el mismo prompt sin la cita de la narracion, que es donde
+    el tema se dice con sus palabras (`_prompt_sin_narracion`).
+
+    SIN referencias la narracion ya no viaja en el prompt, asi que ese repliegue
+    es el mismo texto y no reintenta nada: lo que choca esta en la propia
+    escena (en el video del GTA, «graveyard», «ataud» y «tumba»). El repliegue
+    de verdad es la escena reducida a su ENCUADRE --el SHOT TYPE, que es texto
+    de camara, no de tema-- mas el sitio genericamente. Sale un plano neutro en
+    el estilo del video: peor que el pedido, pero cierra la cadena y despues se
+    repide con feedback solo ese plano.
+    """
+    limpio = _prompt_sin_narracion(prompt, escena)
+    if limpio != prompt or not _sin_referencias_del_motor():
+        return limpio
+    escena_min = dict(escena)
+    encuadre = re.search(r"SHOT TYPE[^.]*\.", str(escena.get("prompt") or ""),
+                       re.I)
+    trozo = encuadre.group(0) if encuadre else ""
+    escena_min["prompt"] = ("a calm establishing moment in the same place as "
+                            "the surrounding shots. " + trozo)
+    return _prompt_sin_referencias(escena_min, estilo, idioma=idioma,
+                                   formato=formato,
+                                   fichas_reparto=fichas_reparto)
 
 
 def _unir(base, trozo):
@@ -2795,6 +2831,18 @@ def _ultima_palabra_idioma(idioma):
             f"names and titles of real works.")
 
 
+def _sin_referencias_del_motor():
+    """Si el motor de imagen activo NO admite referencias.
+
+    schnell (Cloudflare) lleva `REFERENCIAS_MAX = 0`: con el, las frases
+    «reference image N shows...» describen imagenes que el modelo no ve, y la
+    orden «match the art style of reference images» manda a un sitio vacio.
+    Motores sin el atributo (OpenRouter, OpenAI) se tratan como con
+    referencias, que es como funcionaban siempre.
+    """
+    return getattr(_motor_imagen(), "REFERENCIAS_MAX", 1) == 0
+
+
 def _prompt_completo(escena, referencias, estilo, feedback="", idioma="",
                      formato="", fichas_reparto=None):
     """Prompt final citando cada referencia por su posicion, como espera la API.
@@ -2803,6 +2851,13 @@ def _prompt_completo(escena, referencias, estilo, feedback="", idioma="",
     descripcion de un personaje al que no se le ha podido adjuntar la hoja. Ver
     `_citar_reparto`, que es quien la quito del texto de la escena.
     """
+    # Con un motor SIN referencias el prompt es otra cosa entera: nada puede
+    # citar «reference image N», la guia escrita pasa a ser la unica fuente de
+    # estilo y hay que caber en el tope del modelo (schnell: 2048 bytes).
+    if _sin_referencias_del_motor():
+        return _prompt_sin_referencias(
+            escena, estilo, feedback=feedback, idioma=idioma,
+            formato=formato, fichas_reparto=fichas_reparto)
     reglas = medios.motor("reglas/reglas.py")
     lineas = ["Draw a single illustration for one shot of an animated documentary."]
     if p2_brief.comun.normalizar_formato(formato) == "vertical":
@@ -2937,6 +2992,95 @@ def _prompt_completo(escena, referencias, estilo, feedback="", idioma="",
     # dentro del dibujo lo dice ahora la regla `texto-en-imagen-permitido-pero-
     # raro`, que entra unas lineas mas arriba con el resto del bloque de reglas.
     lineas.append("No watermarks.")
+    return " ".join(lineas)
+
+
+def _primeras_frases(texto, tope):
+    """Las primeras frases de `texto` que caben en `tope` caracteres. -> str
+
+    La guia escrita esta ordenada de lo general a lo fino --la anatomia y las
+    proporciones van primero-- asi que quedarse con la cabeza conserva lo que
+    mas cuesta rehacer a ojo: COMO se dibuja a la gente. Se corta por frase
+    entera; si ni la primera cabe, se corta por palabra.
+    """
+    frases = re.split(r"(?<=[.!?])\s+", " ".join(texto.split()))
+    saco = ""
+    for frase in frases:
+        if saco and len(saco) + 1 + len(frase) > tope:
+            break
+        saco = (saco + " " + frase).strip()
+    if saco:
+        return saco
+    return texto[:tope].rsplit(" ", 1)[0]
+
+
+def _prompt_sin_referencias(escena, estilo, feedback="", idioma="",
+                            formato="", fichas_reparto=None):
+    """Prompt para un motor SIN referencias y con tope corto. -> str
+
+    schnell (Cloudflare) no recibe imagenes de apoyo y corta en 2048 bytes, asi
+    que el prompt de los planos con referencias --~16.000 caracteres, con sus
+    citas, las reglas de la casa y la guia entera-- no sirve de ninguna de las
+    dos maneras: recortado, la cola que sobrevive eran las leyes de los
+    rotulos y NO la escena (paso en el primer video: los planos salieron en un
+    estilo generico y sin el contenido pedido).
+
+    Aqui se escribe para CABER, y el orden se elige para lo que el recorte del
+    motor conserva (cabeza 60 %, cola 40 %): en la CABEZA va lo que define la
+    identidad --la guia podada a sus primeras frases, que por convenio son la
+    anatomia, y el reparto descrito en texto--; en la COLA va la escena, lo
+    ultimo que se lee; y en el MEDIO, que es lo que se pierde si el total se
+    pasa, van las clausulas prescindibles (especie, sencillez, rotulos). Sin
+    `frase_de_referencia`, sin el bloque de reglas y sin la ultima palabra
+    larga: en 2.000 bytes eso se come a la escena.
+    """
+    lineas = ["Draw a single illustration for one shot of an animated "
+              "documentary."]
+    if p2_brief.comun.normalizar_formato(formato) == "vertical":
+        lineas.append("Portrait 9:16 frame for a phone screen, with the "
+                      "subject large and centred.")
+    if estilo.get("prompt"):
+        lineas.append(f"Style: {estilo['prompt']}.")
+    guia = (estilo.get("guia") or {}) if isinstance(estilo.get("guia"), dict) \
+        else {"guia": estilo.get("guia")}
+    base = " ".join(str(guia.get("guia") or "").split())
+    if base:
+        lineas.append("Style guide, follow it to the letter: "
+                      + _primeras_frases(base, 550))
+    if guia.get("paleta"):
+        lineas.append("Use this colour palette: "
+                      + ", ".join(str(c) for c in guia["paleta"][:8]) + ".")
+    # El reparto viaja entero en texto --no hay hojas que adjuntar-- y va en la
+    # cabeza: la identidad de la gente es lo segundo que no puede perderse.
+    for quien in (escena.get("personajes") or []):
+        ficha = (fichas_reparto or {}).get(f"asset:{quien}") or {}
+        descrito = " ".join(str(ficha.get("descripcion") or "").split())
+        if descrito:
+            lineas.append(f"The character '{quien}': {descrito}")
+    if escena.get("personajes"):
+        lineas.append("Everyone shares the style's anatomy even when a "
+                      "description says 'a man' or 'a woman'.")
+    # --- zona prescindible: si el recorte cae, cae aqui ---
+    if escena.get("sencillo"):
+        lineas.append("Keep the frame clean: draw only what this prompt "
+                      "names, with no filler people or objects.")
+        if _varias_personas(escena, fichas_reparto):
+            lineas.append(DISTINTOS)
+    nombre = _nombre_en(idioma)
+    lineas.append("Draw no words, letters or captions except the ones this "
+                  "prompt puts in quotes"
+                  + (f", all of them in {nombre}" if nombre else "")
+                  + "; no watermarks.")
+    # --- la escena, LA ULTIMA: su final sobrevive aunque el prompt se corte ---
+    if escena.get("prompt"):
+        escena_prompt = re.sub(
+            r"This shot accompanies the narration line:.*?(?=SHOT TYPE|$)",
+            "", str(escena["prompt"]), flags=re.S)
+        lineas.append(f"Scene: {' '.join(escena_prompt.split())}.")
+    if escena.get("luz"):
+        lineas.append(f"Time of day and lighting: {escena['luz']}.")
+    if feedback:
+        lineas.append(_bloque_feedback(feedback))
     return " ".join(lineas)
 
 
@@ -3089,6 +3233,8 @@ def _prompt_reparto(ficha, estilo):
     adjunto a nueve planos con la orden de copiar esos personajes y no habia
     ninguna cara que copiar: cada plano se invento una.
     """
+    if _sin_referencias_del_motor():
+        return _prompt_reparto_sin_referencias(ficha, estilo)
     reglas = medios.motor("reglas/reglas.py")
     lineas = ["Draw a reference cast sheet for an animated documentary."]
     lineas.append("Reference image 1 is a STYLE SHEET: copy the drawing style it "
@@ -3178,6 +3324,63 @@ def _prompt_reparto(ficha, estilo):
     # pide. Ver la regla `texto-en-imagen-permitido-pero-raro`.
     lineas.append("Do not annotate the sheet: no captions, no view labels, no "
                   "arrows, no measurements, no watermarks.")
+    return " ".join(lineas)
+
+
+def _prompt_reparto_sin_referencias(ficha, estilo):
+    """Hoja de personaje para un motor SIN referencias y con tope corto. -> str
+
+    El prompt normal de una hoja son ~8.600 caracteres: con el tope de schnell
+    (2048 bytes) el recorte conservaba la cabeza --la cita de la lamina que el
+    modelo no ve-- y la cola --la clausula de la cara--, y se comia justo lo
+    que una hoja existe para hacer: el LAYOUT de dos filas y la descripcion de
+    los personajes.
+
+    Esta version dice lo mismo en menos: guia podada a su cabeza, layout,
+    descripcion y las tres clausulas que fijan una hoja --un personaje, cara
+    visible, sin anotaciones-- en su forma corta. Sin cita de lamina y sin el
+    bloque de reglas.
+    """
+    lineas = ["Draw a reference cast sheet for an animated documentary."]
+    if estilo.get("prompt"):
+        lineas.append(f"Style: {estilo['prompt']}.")
+    guia = (estilo.get("guia") or {}) if isinstance(estilo.get("guia"), dict) \
+        else {"guia": estilo.get("guia")}
+    base = " ".join(str(guia.get("guia") or "").split())
+    if base:
+        lineas.append("Style guide, follow it to the letter: "
+                      + _primeras_frases(base, 550))
+    if guia.get("paleta"):
+        lineas.append("Use this colour palette: "
+                      + ", ".join(str(c) for c in guia["paleta"][:8]) + ".")
+    lineas.append(f"The characters are {ficha['descripcion']}.")
+    lineas.append("Lay the sheet out in two rows on a plain flat background: "
+                  "top row large head-and-shoulders portraits, one per "
+                  "character; bottom row the same characters standing, full "
+                  "body, front view, in the same order.")
+    if not ficha.get("grupo"):
+        lineas.append("This sheet shows exactly ONE character, identical in "
+                      "every view -- never several different people.")
+    lineas.append("Everyone shares the style's anatomy even when a "
+                  "description says 'a man' or 'a woman'.")
+    lineas.append("Draw only the characters, evenly lit, on an empty flat "
+                  "background: no furniture, props or scenery from the "
+                  "description.")
+    if ficha.get("grupo"):
+        lineas.append("Show every member of the group side by side, clearly "
+                      "different from each other in build, clothes and hair.")
+    if tapa_la_cara(ficha.get("descripcion"), ficha.get("feedback")):
+        lineas.append("The face covering IS the face: draw it exactly the "
+                      "same in both rows, in full detail.")
+    else:
+        lineas.append("Every face fully visible and unobstructed, with a "
+                      "calm resting expression: never covered by hair, "
+                      "glare, masks, screens or shadow.")
+    if ficha.get("feedback"):
+        lineas.append("The reviewer asked for this change and it is NOT "
+                      f"optional: {ficha['feedback']}.")
+    lineas.append("Do not annotate the sheet: no captions, no view labels, "
+                  "no watermarks.")
     return " ".join(lineas)
 
 
@@ -3792,8 +3995,11 @@ def _generar_escenas(plan, dirs, p, trabajo, toca, unidades, resultados, avisar,
                                         tamano=tamano_imagen,
                                         # solo si el filtro de seguridad
                                         # rechaza el de verdad
-                                        prompt_seguro=_prompt_sin_narracion(
-                                            prompt, escena_final))
+                                        prompt_seguro=_seguro_para(
+                                            prompt, escena_final, p["estilo"],
+                                            idioma=plan.get("idioma") or "",
+                                            formato=plan.get("formato") or "",
+                                            fichas_reparto=plan.get("assets")))
                 # en la ficha, para que la pasada siguiente sepa si se le pide
                 # lo mismo aunque esta no llegue a sellarse
                 meta = dict(meta, peticion=peticion)

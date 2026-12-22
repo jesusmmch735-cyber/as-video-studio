@@ -80,6 +80,10 @@ PERFILES = {
         "envio": "json", "referencias": 0,
         "medida": False, "semilla": False,
         "pasos": {"low": 4, "medium": 6, "high": 8},
+        # Su schema dice `prompt` <= 2048 y el servicio lo exige: 400 si no.
+        # Va un poco por debajo: el tope cuenta bytes UTF-8 y las tildes del
+        # texto narrado crecen, asi que 2048 caracteres pueden no caber.
+        "prompt_max": 1950,
     },
     "@cf/leonardo/lucid-origin": {
         "envio": "json", "referencias": 0,
@@ -97,6 +101,12 @@ PERFILES = {
 PERFIL_GENERICO = {"envio": "json", "referencias": 0,
                    "medida": True, "semilla": True,
                    "pasos": {"low": 4, "medium": 12, "high": 25}}
+
+#: Cuantas imagenes de referencia admite el modelo ACTIVO. `p6_assets` lo lee
+#: para decidir si el prompt lleva citas a «reference image N»: con un motor
+#: que no las admite (schnell: 0) esas frases son texto muerto y confuso --
+#: describen imagenes que el modelo no ve.
+REFERENCIAS_MAX = PERFILES.get(MODELO, PERFIL_GENERICO).get("referencias", 0)
 
 # Respaldo por si la respuesta no trae la cabecera cf-ai-neurons: la cuenta se
 # hace con neuronas, no con esta tabla.
@@ -430,6 +440,32 @@ def _imagen_de(payload, respuesta):
                            f"valido: {fallo}") from fallo
 
 
+def _cortar_prompt(prompt, limite):
+    """Recorta un prompt al tope del modelo conservando cabeza y cola.
+
+    El prompt de un plano lleva en el medio las frases que citan las imagenes
+    de referencia («reference image 3 shows...») -- texto muerto para un
+    modelo que NO admite referencias, como schnell. La cabeza trae la guia de
+    estilo y las reglas de la casa; la cola trae la escena, el encuadre y el
+    feedback del revisor, que es lo que mas pesa en la atencion del modelo.
+    Cortar el medio es lo que menos dibujo pierde.
+    """
+    if len(prompt.encode("utf-8")) <= limite:
+        return prompt
+    cabeza = prompt[: int(limite * 0.6)].rsplit(" ", 1)[0]
+    cola_n = limite - len(cabeza) - 6
+    if cola_n <= 0:
+        recorte = prompt[:limite]
+    else:
+        cola = prompt[-cola_n:].split(" ", 1)[-1]
+        recorte = cabeza + " ... " + cola
+    # Segundo paso por bytes: las tildes hacen que 1950 caracteres pesen mas
+    # que 1950 bytes, y el servicio cuenta bytes.
+    while len(recorte.encode("utf-8")) > limite:
+        recorte = recorte[: int(len(recorte) * 0.97)].rsplit(" ", 1)[0]
+    return recorte
+
+
 def generar(prompt, referencias, *, quality="low", tamano="apaisado",
             api_key=None, seed=None, reintentos=10):
     """Genera una imagen y devuelve (png_bytes, meta). Contrato de OpenRouter.
@@ -471,6 +507,10 @@ def generar(prompt, referencias, *, quality="low", tamano="apaisado",
     if not (cuenta and token):
         raise SystemExit("faltan credenciales de Cloudflare: cuenta y token")
     _exigir_presupuesto()
+
+    limite_prompt = perfil.get("prompt_max")
+    if limite_prompt:
+        prompt = _cortar_prompt(prompt, limite_prompt)
 
     url = API_URL.format(cuenta=cuenta, modelo=MODELO)
     cabeceras = {"Authorization": f"Bearer {token}"}
