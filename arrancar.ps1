@@ -4,9 +4,20 @@
 #   powershell -NoProfile -ExecutionPolicy Bypass -File arrancar.ps1
 $ErrorActionPreference = "Stop"
 
-# El texto (guion, rotulos, catalogo...) se genera por OpenRouter en vez del
-# CLI de Claude. Quita esta linea para volver al CLI.
-$env:ESTUDIO_TEXTO_PROVEEDOR = "openrouter"
+# El texto (guion, rotulos, catalogo...) va por Gemini free tier: coste 0 con
+# tope propio de llamadas al dia. Opciones: claude | openrouter | gemini.
+$env:ESTUDIO_TEXTO_PROVEEDOR = "gemini"
+
+# Las imagenes salen de Cloudflare Workers AI (FLUX, 10.000 neuronas gratis al
+# dia). Opciones: imagen_openrouter | imagen_cloudflare.
+$env:ESTUDIO_IMAGEN_MOTOR = "imagen_cloudflare"
+
+# Frenos duros de presupuesto: se paran ANTES de gastar de mas. El tier gratis
+# de Cloudflare son 10.000 neuronas/dia; el de Gemini, su cupo diario de
+# llamadas (RPD). No hay proveedor de pago de respaldo: agotado el dia, la
+# tanda espera a manana.
+$env:ESTUDIO_CF_MAX_NEURONAS_DIA = "9000"
+$env:ESTUDIO_GEMINI_MAX_LLAMADAS_DIA = "200"
 
 # ffmpeg: si el shell no lo tiene en el PATH (se instalo con winget y hay que
 # reiniciar el terminal), se busca en la instalacion de winget.

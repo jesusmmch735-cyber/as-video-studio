@@ -107,6 +107,12 @@ def _vacio():
         # (imagen, texto y voz). Sustituye en la migracion a OpenAI y a Cartesia,
         # y al CLI de Claude para el texto.
         "openrouter": {"clave": ""},
+        # Cloudflare Workers AI: imagenes por «neuronas» (10.000 gratis al dia,
+        # que se renuevan). La cuenta es el Account ID del panel y la clave un
+        # API token con permiso Workers AI.
+        "cloudflare": {"cuenta": "", "clave": ""},
+        # Gemini via AI Studio (free tier): el texto de los guiones a coste 0.
+        "gemini": {"clave": ""},
         # La musica y los efectos: se buscan en catalogos con licencia libre y
         # cada uno pide su clave. Sin ellas el paso de sonido no busca nada y lo
         # dice; no impide montar el video.
@@ -160,12 +166,23 @@ def _normalizar(datos):
     elif isinstance(cartesia, str):
         base["cartesia"]["clave"] = cartesia.strip()
 
-    for suelta in ("jamendo", "freesound", "openrouter"):
+    for suelta in ("jamendo", "freesound", "openrouter", "gemini"):
         cruda = datos.get(suelta)
         if isinstance(cruda, dict):
             base[suelta]["clave"] = str(cruda.get("clave") or "").strip()
         elif isinstance(cruda, str):
             base[suelta]["clave"] = cruda.strip()
+
+    # Cloudflare lleva DOS datos (Account ID + token); se aguantan los nombres
+    # en ingles por si alguien escribe el fichero a mano.
+    cloudflare = datos.get("cloudflare")
+    if isinstance(cloudflare, dict):
+        base["cloudflare"]["cuenta"] = str(
+            cloudflare.get("cuenta") or cloudflare.get("account_id") or "").strip()
+        base["cloudflare"]["clave"] = str(
+            cloudflare.get("clave") or cloudflare.get("token") or "").strip()
+    elif isinstance(cloudflare, str):
+        base["cloudflare"]["clave"] = cloudflare.strip()
     base["claude_cli"]["cuentas"] = _cuentas_cli_de(datos.get("claude_cli"))
     return base
 
@@ -246,6 +263,10 @@ def adoptar_env():
                                     "clave": clave, "activa": True})
     datos["cartesia"]["clave"] = valores.get("CARTESIA_API_KEY", "") or ""
     datos["openrouter"]["clave"] = valores.get("OPENROUTER_API_KEY", "") or ""
+    datos["cloudflare"]["cuenta"] = valores.get("CLOUDFLARE_ACCOUNT_ID", "") or ""
+    datos["cloudflare"]["clave"] = valores.get("CLOUDFLARE_API_TOKEN", "") or ""
+    datos["gemini"]["clave"] = (valores.get("GEMINI_API_KEY", "")
+                                or valores.get("GOOGLE_API_KEY", "") or "")
     datos["jamendo"]["clave"] = valores.get("JAMENDO_CLIENT_ID", "") or ""
     datos["freesound"]["clave"] = valores.get("FREESOUND_API_KEY", "") or ""
     return datos
@@ -334,7 +355,7 @@ def _fusionar(actual, peticion):
     # es la que ya habia. Sin eso, editar la de Jamendo borraria la de Cartesia,
     # porque la clave de verdad no baja al navegador NUNCA y la pantalla manda
     # el centinela en su lugar.
-    for suelta in ("cartesia", "openrouter", "jamendo", "freesound"):
+    for suelta in ("cartesia", "openrouter", "gemini", "jamendo", "freesound"):
         if suelta in peticion:
             ficha = peticion.get(suelta)
             clave = ficha.get("clave") if isinstance(ficha, dict) else ficha
@@ -344,6 +365,21 @@ def _fusionar(actual, peticion):
             salida[suelta]["clave"] = clave
         else:
             salida[suelta] = actual[suelta]
+
+    # Cloudflare son DOS datos; cada uno se puede mandar como CONSERVAR.
+    if "cloudflare" in peticion:
+        ficha = peticion.get("cloudflare")
+        if not isinstance(ficha, dict):
+            raise ErrorClaves("'cloudflare' tiene que ser {cuenta, clave}")
+        cuenta = str(ficha.get("cuenta") or "").strip()
+        clave = str(ficha.get("clave") or "").strip()
+        if cuenta == CONSERVAR:
+            cuenta = actual["cloudflare"]["cuenta"]
+        if clave == CONSERVAR:
+            clave = actual["cloudflare"]["clave"]
+        salida["cloudflare"] = {"cuenta": cuenta, "clave": clave}
+    else:
+        salida["cloudflare"] = actual["cloudflare"]
 
     if "claude_cli" in peticion:
         salida["claude_cli"]["cuentas"] = _cuentas_cli_pedidas(
@@ -476,6 +512,12 @@ def espejar_env(datos=None):
         nuestras["CARTESIA_API_KEY"] = datos["cartesia"]["clave"]
     if datos["openrouter"]["clave"]:
         nuestras["OPENROUTER_API_KEY"] = datos["openrouter"]["clave"]
+    if datos["cloudflare"]["cuenta"]:
+        nuestras["CLOUDFLARE_ACCOUNT_ID"] = datos["cloudflare"]["cuenta"]
+    if datos["cloudflare"]["clave"]:
+        nuestras["CLOUDFLARE_API_TOKEN"] = datos["cloudflare"]["clave"]
+    if datos["gemini"]["clave"]:
+        nuestras["GEMINI_API_KEY"] = datos["gemini"]["clave"]
     if datos["jamendo"]["clave"]:
         nuestras["JAMENDO_CLIENT_ID"] = datos["jamendo"]["clave"]
     if datos["freesound"]["clave"]:
@@ -484,6 +526,8 @@ def espejar_env(datos=None):
     # Los nombres que ESTA pantalla escribe. Lo que no este aqui se conserva tal
     # cual y en su orden: un .env puede tener cosas que nadie de aqui gestiona.
     gestionadas = {"OPENAI_API_KEY", "CARTESIA_API_KEY", "OPENROUTER_API_KEY",
+                   "CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN",
+                   "GEMINI_API_KEY",
                    "JAMENDO_CLIENT_ID", "FREESOUND_API_KEY"} | {
         f"OPENAI_API_KEY_{i}" for i in range(2, MAX_OPENAI + 1)}
 
@@ -539,6 +583,15 @@ def resumen(datos=None):
         "openrouter": {
             "puesta": bool(datos["openrouter"]["clave"]),
             "cola": tapar(datos["openrouter"]["clave"]),
+        },
+        "cloudflare": {
+            "puesta": bool(datos["cloudflare"]["cuenta"]
+                           and datos["cloudflare"]["clave"]),
+            "cola": tapar(datos["cloudflare"]["clave"]),
+        },
+        "gemini": {
+            "puesta": bool(datos["gemini"]["clave"]),
+            "cola": tapar(datos["gemini"]["clave"]),
         },
         "claude_cli": {
             "cuentas": [{
@@ -629,3 +682,14 @@ def cartesia():
 def openrouter():
     """La clave de OpenRouter guardada aqui, si la hay."""
     return leer()["openrouter"]["clave"] or ""
+
+
+def cloudflare():
+    """(Account ID, API token) de Cloudflare guardados aqui, si los hay."""
+    ficha = leer()["cloudflare"]
+    return ficha["cuenta"] or "", ficha["clave"] or ""
+
+
+def gemini():
+    """La clave de Gemini (AI Studio, free tier) guardada aqui, si la hay."""
+    return leer()["gemini"]["clave"] or ""

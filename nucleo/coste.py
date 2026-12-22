@@ -63,10 +63,10 @@ RUTA_GLOBAL = (os.environ.get("ESTUDIO_COSTE_GLOBAL")
                or os.path.join(RAIZ_ESTUDIO, "coste_global.jsonl"))
 NOMBRE_COSTE = "coste.jsonl"
 
-PROVEEDORES = ("openai", "tts", "claude_cli", "openrouter")
+PROVEEDORES = ("openai", "tts", "claude_cli", "openrouter", "cloudflare")
 SIN_DOLARES = ("claude_cli",)            # se miden en tokens y no suman al total
 ETIQUETAS = {"openai": "OpenAI", "tts": "TTS", "claude_cli": "Claude",
-             "openrouter": "OpenRouter"}
+             "openrouter": "OpenRouter", "cloudflare": "Cloudflare"}
 
 AVISO_PRESUPUESTO = 0.8                  # fraccion a partir de la cual se avisa
 
@@ -427,11 +427,13 @@ def cabecera(proveedores, total_usd):
     voz = proveedores.get("tts") or _vacio("tts")
     cli = proveedores.get("claude_cli") or _vacio("claude_cli")
     router = proveedores.get("openrouter") or _vacio("openrouter")
+    nube = proveedores.get("cloudflare") or _vacio("cloudflare")
     return "     ".join([
         f"OpenAI  {importe(abierto)} · {corto(abierto['tokens']['total'])} tok",
         f"TTS  {importe(voz)} · {corto(voz['cantidad']['caracteres'])} car",
         f"Claude  {corto(cli['tokens']['total'])} tok",
         f"OpenRouter  {importe(router)} · {corto(router['tokens']['total'])} tok",
+        f"Cloudflare  {importe(nube)} · {corto(nube['cantidad']['imagenes'])} img",
         f"TOTAL  ${total_usd:.2f}",
     ])
 
@@ -681,6 +683,29 @@ def reportar_openrouter(uso, operacion="openrouter", unidad=None, detalle=None,
                    usd=importe, detalle=ficha)
 
 
+def reportar_cloudflare(uso, operacion="imagen", unidad=None, detalle=None,
+                        cantidad=None):
+    """Anota una llamada a Cloudflare Workers AI leyendo su `usage`.
+
+    Workers AI no factura en tokens ni devuelve dolares: se mide en NEURONAS.
+    El motor pone las neuronas cobradas en `uso["neuronas"]` (cabecera
+    cf-ai-neurons) y el importe ya convertido en `uso["cost"]` -- 0 $ mientras
+    dure el tier gratis (10.000 neuronas al dia). Las neuronas quedan en la
+    ficha para vigilar el presupuesto diario aunque el total en dolares sea 0.
+    """
+    uso = uso if isinstance(uso, dict) else {}
+    importe = _numero(uso.get("cost"))
+    ficha = {}
+    if uso.get("neuronas") is not None:
+        ficha["neuronas"] = uso["neuronas"]
+    if uso.get("model"):
+        ficha["modelo"] = uso["model"]
+    ficha.update(detalle or {})
+    return _anotar("cloudflare", operacion, unidad=unidad,
+                   cantidad=cantidad,
+                   usd=importe, detalle=ficha)
+
+
 # ----------------------------------------------------------- instrumentacion
 
 _INFORME = {"enganchado": [], "ausente": [], "fecha": ""}
@@ -828,6 +853,28 @@ def _medir_imagen_openrouter(original):
     return medido
 
 
+def _medir_imagen_cloudflare(original):
+    """Como `_medir_imagen_openrouter`, pero para el motor de Cloudflare.
+
+    Mismo contrato (el motor pone `usage["cost"]` y `usage["neuronas"]`), solo
+    cambia el proveedor bajo el que se anota.
+    """
+    def medido(prompt, referencias, *args, **kwargs):
+        png, meta = original(prompt, referencias, *args, **kwargs)
+        meta = meta if isinstance(meta, dict) else {}
+        uso = meta.get("usage") if isinstance(meta.get("usage"), dict) else {}
+        registro = reportar_cloudflare(
+            uso, operacion="imagen",
+            detalle={"modelo": meta.get("modelo"), "refs": meta.get("refs"),
+                     "segundos": meta.get("segundos")},
+            cantidad={"imagenes": 1})
+        if isinstance(registro, dict) and registro.get("usd") is not None:
+            meta["coste"] = float(registro["usd"])
+            meta["coste_estimado"] = False
+        return png, meta
+    return medido
+
+
 def _medir_produccion_imagen(original):
     """Da nombre de unidad a lo que gaste la produccion de una imagen.
 
@@ -909,6 +956,9 @@ def instrumentar(pasos=None):
     for modulo in modulos_de_imagen(pasos, "imagen_openrouter"):
         _envolver(modulo, "generar", _medir_imagen_openrouter, informe,
                   "imagen_openrouter.generar")
+    for modulo in modulos_de_imagen(pasos, "imagen_cloudflare"):
+        _envolver(modulo, "generar", _medir_imagen_cloudflare, informe,
+                  "imagen_cloudflare.generar")
 
     # Y se queda apuntado para volver a engancharse si medios RECARGA un motor.
     # Sin esto, recargar imagen.py deja un objeto modulo nuevo cuya `generar` no
@@ -942,6 +992,9 @@ def _reenganchar(clave, modulo):
     if "imagen_openrouter" in normal:
         _envolver(modulo, "generar", _medir_imagen_openrouter,
                   {"enganchado": [], "ausente": []}, "imagen_openrouter.generar")
+    elif "imagen_cloudflare" in normal:
+        _envolver(modulo, "generar", _medir_imagen_cloudflare,
+                  {"enganchado": [], "ausente": []}, "imagen_cloudflare.generar")
     else:
         _envolver(modulo, "generar", _medir_imagen,
                   {"enganchado": [], "ausente": []}, "imagen_openai.generar")

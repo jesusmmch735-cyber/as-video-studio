@@ -51,5 +51,22 @@
       "usd_por_caracter": 0,
       "nota": "La voz migra a edge-tts (gratis, voces neurales de Microsoft). No suma al total de OpenRouter; el coste de sintesis es cero."
     }
+  },
+  "cloudflare": {
+    "nota": "Cloudflare Workers AI: se mide en NEURONAS, no en dolares. La cuenta gratis da 10.000 neuronas al dia que se renuevan; el motor lee las reales de la cabecera cf-ai-neurons y pone el importe en usage.cost (0 mientras dure el tier gratis). Este bloque solo informa la estimacion previa.",
+    "imagen": {
+      "modelo": "@cf/black-forest-labs/flux-1-schnell",
+      "neuronas_por_imagen": 58,
+      "usd_por_1000_neuronas": 0.011,
+      "nota": "flux-1-schnell ~58 neuronas a 1024px y 4 pasos (~170 imagenes al dia gratis). flux-2-dev y leonardo aceptan medida y referencias pero cuestan mas neuronas."
+    }
+  },
+  "gemini": {
+    "nota": "Gemini via AI Studio con key de free tier: el texto sale a coste 0 (los limites son por minuto y por dia, no por dolar). Las imagenes de Google (Nano Banana) NO tienen free tier y aqui no se usan: para ellas esta openrouter o cloudflare.",
+    "texto": {
+      "modelo": "gemini-3.8-flash",
+      "usd_por_millon": { "entrada": 0, "salida": 0 },
+      "nota": "Free tier: la factura es cero. Si un dia se usa una key de pago, tarifar por la tabla de Google AI Studio."
+    }
   }
 }

@@ -644,14 +644,15 @@ def construir_orden(modelo=MODELO_POR_DEFECTO, esfuerzo=ESFUERZO_POR_DEFECTO,
 
 
 def proveedor_texto():
-    """'claude' (el CLI, contra la suscripcion) o 'openrouter' (pago por uso).
+    """'claude' (el CLI, contra la suscripcion), 'openrouter' (pago por uso)
+    o 'gemini' (AI Studio, free tier: el texto a coste 0).
 
     Un solo interruptor para toda la generacion de texto: todas las fases pasan
     por `ejecutar`/`escribiendo`, asi que delegar aqui migra el texto entero sin
     tocar fase a fase. Se cambia con la variable ESTUDIO_TEXTO_PROVEEDOR.
     """
     valor = os.environ.get("ESTUDIO_TEXTO_PROVEEDOR", "").strip().lower()
-    return valor if valor in ("claude", "openrouter") else "claude"
+    return valor if valor in ("claude", "openrouter", "gemini") else "claude"
 
 
 def ejecutar(instruccion, modelo=MODELO_POR_DEFECTO,
@@ -674,6 +675,15 @@ def ejecutar(instruccion, modelo=MODELO_POR_DEFECTO,
     if proveedor_texto() == "openrouter":
         from . import llm_openrouter
         return llm_openrouter.ejecutar(
+            instruccion, modelo=modelo, esfuerzo=esfuerzo, cwd=cwd,
+            tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
+            sistema=sistema, herramientas_vetadas=herramientas_vetadas,
+            permisos=permisos, extra=extra, avance=avance,
+            consejos_extra=consejos_extra, para=para,
+            herramientas_permitidas=herramientas_permitidas, imagenes=imagenes)
+    if proveedor_texto() == "gemini":
+        from . import llm_gemini
+        return llm_gemini.ejecutar(
             instruccion, modelo=modelo, esfuerzo=esfuerzo, cwd=cwd,
             tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
             sistema=sistema, herramientas_vetadas=herramientas_vetadas,
@@ -923,6 +933,14 @@ def escribiendo(instruccion, modelo=MODELO_POR_DEFECTO,
     if proveedor_texto() == "openrouter":
         from . import llm_openrouter
         return llm_openrouter.escribiendo(
+            instruccion, modelo=modelo, esfuerzo=esfuerzo,
+            tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
+            herramientas_vetadas=herramientas_vetadas, avance=avance,
+            para=para, que=que, carpetas=carpetas,
+            herramientas_permitidas=herramientas_permitidas)
+    if proveedor_texto() == "gemini":
+        from . import llm_gemini
+        return llm_gemini.escribiendo(
             instruccion, modelo=modelo, esfuerzo=esfuerzo,
             tiempo_max_s=tiempo_max_s, base_tiempo_s=base_tiempo_s,
             herramientas_vetadas=herramientas_vetadas, avance=avance,

@@ -165,6 +165,65 @@ def probar_openrouter(clave):
                                        f"{_texto_corto(respuesta)}")
 
 
+def probar_cloudflare(ficha):
+    """Prueba el par (Account ID, token) de Workers AI sin gastar neuronas."""
+    ficha = ficha if isinstance(ficha, dict) else {}
+    cuenta = ficha.get("cuenta") or ""
+    clave = ficha.get("clave") or ""
+    if not cuenta or not clave:
+        return _ficha("cloudflare", "sin_clave",
+                      "falta el Account ID o el API token de Cloudflare")
+    respuesta, fallo = _pedir(
+        "GET",
+        f"https://api.cloudflare.com/client/v4/accounts/{cuenta}"
+        "/ai/models/search?search=flux",
+        headers={"Authorization": f"Bearer {clave}"})
+    if respuesta is None:
+        return _ficha("cloudflare", "sin_red",
+                      f"no se ha podido hablar con Cloudflare: {fallo}")
+    try:
+        datos = respuesta.json() or {}
+    except ValueError:
+        datos = {}
+    if respuesta.status_code == 200 and datos.get("success"):
+        return _ficha("cloudflare", "ok",
+                      "el token autentica y Workers AI contesta. Las imagenes "
+                      "salen del presupuesto gratis de 10.000 neuronas al dia")
+    if respuesta.status_code in (401, 403):
+        return _ficha("cloudflare", "mal",
+                      f"Cloudflare no reconoce el token ({respuesta.status_code}): "
+                      f"mal copiado, revocado o sin permiso Workers AI")
+    if respuesta.status_code == 404:
+        return _ficha("cloudflare", "mal",
+                      "Cloudflare contesta 404: el Account ID no cuadra")
+    return _ficha("cloudflare", "mal",
+                  f"Cloudflare contesta {respuesta.status_code}: "
+                  f"{_texto_corto(respuesta)}")
+
+
+def probar_gemini(clave):
+    """Prueba la key de AI Studio listando modelos: lectura, sin coste."""
+    if not clave:
+        return _ficha("gemini", "sin_clave", "no hay key de Gemini (AI Studio) puesta")
+    respuesta, fallo = _pedir(
+        "GET", "https://generativelanguage.googleapis.com/v1beta/models",
+        headers={"x-goog-api-key": clave})
+    if respuesta is None:
+        return _ficha("gemini", "sin_red",
+                      f"no se ha podido hablar con Gemini: {fallo}")
+    if respuesta.status_code == 200:
+        return _ficha("gemini", "ok",
+                      "la key autentica y el catalogo de modelos contesta "
+                      "(free tier: texto a coste 0)")
+    if respuesta.status_code in (400, 401, 403):
+        return _ficha("gemini", "mal",
+                      f"Gemini no reconoce la key ({respuesta.status_code}): "
+                      f"{_texto_corto(respuesta)}")
+    return _ficha("gemini", "mal",
+                  f"Gemini contesta {respuesta.status_code}: "
+                  f"{_texto_corto(respuesta)}")
+
+
 def probar_jamendo(clave):
     if not clave:
         return _ficha("jamendo", "sin_clave", "no hay Client ID de Jamendo; el video "
@@ -232,6 +291,9 @@ def probar_todas(cuentas_claude=(), con_claude=True):
         for proveedor, puesta in (("openai", bool(almacen["openai"])),
                                   ("cartesia", bool(almacen["cartesia"]["clave"])),
                                   ("openrouter", bool(almacen["openrouter"]["clave"])),
+                                  ("cloudflare", bool(almacen["cloudflare"]["cuenta"]
+                                                      and almacen["cloudflare"]["clave"])),
+                                  ("gemini", bool(almacen["gemini"]["clave"])),
                                   ("jamendo", bool(almacen["jamendo"]["clave"])),
                                   ("freesound", bool(almacen["freesound"]["clave"]))):
             fichas.append(_ficha(proveedor, "ok" if puesta else "sin_clave",
@@ -243,6 +305,8 @@ def probar_todas(cuentas_claude=(), con_claude=True):
         (probar_openai, (almacen["openai"][0]["clave"] if almacen["openai"] else "")),
         (probar_cartesia, almacen["cartesia"]["clave"]),
         (probar_openrouter, almacen["openrouter"]["clave"]),
+        (probar_cloudflare, almacen["cloudflare"]),
+        (probar_gemini, almacen["gemini"]["clave"]),
         (probar_jamendo, almacen["jamendo"]["clave"]),
         (probar_freesound, almacen["freesound"]["clave"]),
     )
@@ -264,6 +328,8 @@ def probar_todas(cuentas_claude=(), con_claude=True):
 
 NOMBRES = {"openai": "OpenAI (imágenes)", "cartesia": "Cartesia (voz)",
            "openrouter": "OpenRouter (imagen + texto + voz)",
+           "cloudflare": "Cloudflare (imágenes, tier gratis)",
+           "gemini": "Gemini (texto, free tier)",
            "jamendo": "Jamendo (música)", "freesound": "FreeSound (efectos)",
            "claude": "Claude"}
 
