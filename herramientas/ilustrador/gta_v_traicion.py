@@ -191,7 +191,7 @@ def S003():
     c += personaje("trevor", 760, 1100, 0.3, "sorprendido", "correr", mira=1, voltear=True, piernas="correr")
     c += personaje("michael", 470, 1560, 1.0, "dolor", "costado", mira=0)
     c += copos(60, 3, rmin=4, rmax=9)
-    return documento(encuadre(c, 540, 1060, 1.75))
+    return documento(encuadre(c, 540, 1160, 1.75))
 
 
 # ================================================================ despacho FIB
@@ -416,13 +416,13 @@ def mundo_trailer(puerta_abierta=False):
 def S008():
     c = mundo_trailer()
     c += personaje("trevor", 400, 1420, 0.95, "sorprendido", "senalar", mira=1)
-    return documento(c)
+    return documento(encuadre(c, 470, 1130, 1.4))
 
 
 def S009():
     c = mundo_trailer(puerta_abierta=True)
     c += personaje("trevor", 640, 1400, 0.9, "enfadado", "sostener", mira=1, objeto="cerveza", piernas="andar")
-    return documento(encuadre(c, 600, 900, 1.12))
+    return documento(encuadre(c, 610, 1080, 1.35))
 
 
 # ================================================================ guarida

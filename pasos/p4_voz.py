@@ -793,7 +793,10 @@ def _sintetizar_edgetts(texto, cfg, progreso):
     limpio = marcas_tts.limpiar(texto)
     previstas = max(1, len(limpio.split()))
     avisa(0.3, f"sintetizando {previstas} palabras con edge-tts ({voz})")
-    wav, duracion, palabras = motor.sintetizar_con_marcas(
+    sintetizador = motor
+    if voz.startswith("gemini:"):
+        sintetizador = comun.cargar_motor("voz_gemini", "voz.py")
+    wav, duracion, palabras = sintetizador.sintetizar_con_marcas(
         limpio, voz, cfg.get("idioma") or "es", cfg.get("velocidad"))
     if palabras:
         avisa(0.8, f"{duracion:.1f}s de voz, {len(palabras)} marcas reales")

@@ -43,3 +43,4 @@ data/canales/*/transcripts/
 
 # MP4s listos para subir: pesan MB y no viajan en el repo
 por_subir/
+.venv-voz/
