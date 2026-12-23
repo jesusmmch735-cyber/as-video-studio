@@ -3468,6 +3468,11 @@ def _producir_imagen(nombre, prompt, referencias, destino, p, rehacer=False,
         medios.copiar(previa, destino)
         return {"origen": "adoptada", "firma": firma, "coste": 0.0,
                 "fuente": previa}
+    dibujo = _dibujo_a_mano(destino, prompt)
+    if dibujo:
+        medios.copiar(dibujo, destino)
+        return {"origen": "dibujo", "firma": firma, "coste": 0.0,
+                "fuente": dibujo}
     if not rehacer:
         if previa:
             medios.copiar(previa, destino)
@@ -3524,6 +3529,33 @@ def _producir_imagen(nombre, prompt, referencias, destino, p, rehacer=False,
         hecho["sin_cita_narracion"] = True
         hecho["prompt_enviado"] = prompt_seguro
     return hecho
+
+
+#: Planos dibujados a mano (herramientas/ilustrador) en vez de con el motor:
+#: data/ilustraciones/<proyecto>/<S0xx|personaje>.png. Con un fichero
+#: `.solo_dibujos` en esa carpeta, lo que no este dibujado FALLA sin llamar al
+#: motor y deja su prompt en <nombre>.prompt.txt para dibujarlo.
+CARPETA_DIBUJOS = os.path.join(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))), "data", "ilustraciones")
+
+
+def _dibujo_a_mano(destino, prompt):
+    """La ruta del dibujo a mano de este plano, o None si va por el motor."""
+    partes = os.path.normpath(destino).split(os.sep)
+    if "proyectos" not in partes or partes.index("proyectos") + 1 >= len(partes):
+        return None
+    carpeta = os.path.join(CARPETA_DIBUJOS, partes[partes.index("proyectos") + 1])
+    nombre = os.path.splitext(os.path.basename(destino))[0]
+    hecho = os.path.join(carpeta, nombre + ".png")
+    if os.path.exists(hecho):
+        return hecho
+    if os.path.exists(os.path.join(carpeta, ".solo_dibujos")):
+        with open(os.path.join(carpeta, nombre + ".prompt.txt"), "w",
+                  encoding="utf-8") as fh:
+            fh.write(prompt)
+        raise RuntimeError(f"{nombre}: falta su dibujo en {carpeta} "
+                           f"(modo solo dibujos; el prompt queda al lado)")
+    return None
 
 
 def _huella_peticion(prompt, referencias, p, tamano):

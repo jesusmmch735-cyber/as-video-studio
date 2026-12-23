@@ -18,6 +18,9 @@ $env:ESTUDIO_IMAGEN_MOTOR = "imagen_cloudflare"
 # tanda espera a manana.
 $env:ESTUDIO_CF_MAX_NEURONAS_DIA = "9000"
 $env:ESTUDIO_GEMINI_MAX_LLAMADAS_DIA = "200"
+# gemini-3.8-flash da 503 por demanda y 3.5-flash solo da 20 llamadas/dia en
+# el free tier (23-dic): se usa 3.5-flash-lite.
+if (-not $env:ESTUDIO_GEMINI_MODELO_TEXTO) { $env:ESTUDIO_GEMINI_MODELO_TEXTO = "gemini-3.5-flash-lite" }
 
 # ffmpeg: si el shell no lo tiene en el PATH (se instalo con winget y hay que
 # reiniciar el terminal), se busca en la instalacion de winget.

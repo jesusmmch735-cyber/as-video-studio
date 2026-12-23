@@ -151,7 +151,7 @@ _NEURONAS_LOCK = threading.Lock()
 #: Lo que se reserva ANTES de llamar (alto a proposito: medido, schnell cobra
 #: ~173; mejor frenar de mas que de menos). Al volver se descuenta lo real.
 NEURONAS_ESTIMADAS = {
-    "@cf/black-forest-labs/flux-1-schnell": 400.0,
+    "@cf/black-forest-labs/flux-1-schnell": 200.0,
     "@cf/leonardo/lucid-origin": 700.0,
     "@cf/black-forest-labs/flux-2-dev": 700.0,
 }
@@ -181,14 +181,28 @@ def _contar_neuronas(cobradas):
         os.replace(temporal, RUTA_NEURONAS)
 
 
+RUTA_LIMITE = os.path.join(CARPETA_SECRETOS, "limite_neuronas.txt")
+
+
+def limite_neuronas_dia():
+    """El tope del dia. `secretos/limite_neuronas.txt` manda sobre el entorno:
+    se puede mover con el servicio en marcha, sin cortar un render."""
+    try:
+        with open(RUTA_LIMITE, "r", encoding="utf-8") as fh:
+            return float(fh.read().strip())
+    except (OSError, ValueError):
+        return LIMITE_NEURONAS_DIA
+
+
 def _exigir_presupuesto():
     """Falla ANTES de llamar si la imagen ya no cabe en el presupuesto del dia."""
     estimada = NEURONAS_ESTIMADAS.get(MODELO, 700.0)
     gastadas = neuronas_gastadas_hoy()
-    if gastadas + estimada > LIMITE_NEURONAS_DIA:
+    tope = limite_neuronas_dia()
+    if gastadas + estimada > tope:
         raise RuntimeError(
             f"presupuesto diario de neuronas agotado ({gastadas:.0f} de "
-            f"{LIMITE_NEURONAS_DIA:.0f}; esta imagen estima {estimada:.0f}). "
+            f"{tope:.0f}; esta imagen estima {estimada:.0f}). "
             "El tier gratis se renueva manana y NO hay proveedor de respaldo "
             "de pago: la tanda se reanuda cuando toque.")
 

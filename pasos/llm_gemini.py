@@ -40,6 +40,11 @@ import requests
 #: sin el prefijo `google/` que pide OpenRouter: en la API de Google el id es
 #: `gemini-3.8-flash` a secas. Se cambia con `ESTUDIO_GEMINI_MODELO_TEXTO`.
 _MODELO_OPENROUTER = "google/gemini-3.8-flash"
+#: Cuanto se espera la respuesta antes de reintentar. Gemini free a veces deja
+#: la peticion colgada sin contestar: con 900 s un guion se quedaba parado
+#: un cuarto de hora. Se cambia con `ESTUDIO_GEMINI_ESPERA_S`.
+ESPERA_MAX_S = float(os.environ.get("ESTUDIO_GEMINI_ESPERA_S") or 150)
+
 MODELO_TEXTO = (os.environ.get("ESTUDIO_GEMINI_MODELO_TEXTO")
                 or _MODELO_OPENROUTER.split("/")[-1])
 
@@ -242,7 +247,8 @@ def _pedir(instruccion, max_tokens=None, para="la llamada", imagenes=None):
     for intento in range(reintentos + 1):
         try:
             t0 = time.time()
-            r = requests.post(url, headers=cabeceras, json=cuerpo, timeout=900)
+            r = requests.post(url, headers=cabeceras, json=cuerpo,
+                              timeout=(15, ESPERA_MAX_S))
             segundos = time.time() - t0
         except requests.RequestException as fallo:
             if intento < reintentos:
