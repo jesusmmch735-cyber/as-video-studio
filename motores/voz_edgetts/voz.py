@@ -69,9 +69,12 @@ def _mp3_a_pcm(mp3):
             os.remove(temporal)
 
 
-def sintetizar(texto, voz, idioma="es", velocidad=None):
-    """edge-tts: texto -> (wav_bytes, duracion). Sin marcas de palabra.
+def sintetizar_con_marcas(texto, voz, idioma="es", velocidad=None):
+    """edge-tts: texto -> (wav_bytes, duracion, palabras [{w, s, e}]).
 
+    Las marcas son las REALES del servicio (`WordBoundary`, en unidades de
+    100 ns), no un reparto proporcional: con marcas estimadas `espaciar` metia
+    el silencio entre bloques a mitad de una palabra y la voz se oia cortada.
     `voz` es el nombre de voz de edge-tts ('es-ES-ElviraNeural'). No pide clave
     y no cuesta dinero.
     """
@@ -80,15 +83,21 @@ def sintetizar(texto, voz, idioma="es", velocidad=None):
     rate = _velocidad_edge(velocidad)
 
     async def _correr():
-        com = edge_tts.Communicate(texto, voz, rate=rate)
+        com = edge_tts.Communicate(texto, voz, rate=rate, boundary="WordBoundary")
         datos = bytearray()
+        marcas = []
         async for chunk in com.stream():
-            if chunk.get("type") == "audio":
+            tipo = chunk.get("type")
+            if tipo == "audio":
                 datos.extend(chunk["data"])
-        return bytes(datos)
+            elif tipo == "WordBoundary":
+                s = chunk["offset"] / 1e7
+                marcas.append({"w": chunk["text"], "s": round(s, 3),
+                               "e": round(s + chunk["duration"] / 1e7, 3)})
+        return bytes(datos), marcas
 
     try:
-        mp3 = asyncio.run(_correr())
+        mp3, marcas = asyncio.run(_correr())
     except Exception as fallo:
         raise RuntimeError(f"edge-tts no ha podido sintetizar: {fallo}") from fallo
     if not mp3:
@@ -96,7 +105,13 @@ def sintetizar(texto, voz, idioma="es", velocidad=None):
     pcm = _mp3_a_pcm(mp3)
     if not pcm:
         raise RuntimeError("ffmpeg no pudo convertir el audio de edge-tts")
-    return wav_desde_pcm(pcm), len(pcm) / (SR * 2)
+    return wav_desde_pcm(pcm), len(pcm) / (SR * 2), marcas
+
+
+def sintetizar(texto, voz, idioma="es", velocidad=None):
+    """edge-tts: texto -> (wav_bytes, duracion), sin las marcas."""
+    wav, duracion, _ = sintetizar_con_marcas(texto, voz, idioma, velocidad)
+    return wav, duracion
 
 
 # ------------------------------------------------------ funciones puras
@@ -189,6 +204,31 @@ def _relleno_de_sala(pcm, desde_seg, hasta_seg, duracion):
     return bytes(relleno)
 
 
+def _punto_mas_callado(pcm, desde_seg, hasta_seg, holgura=0.12, ventana=0.01):
+    """El instante mas silencioso entre dos palabras, donde cortar sin oirse.
+
+    Las marcas pueden venir algo desviadas (el mp3 trae retardo de codificador,
+    y sin marcas reales son una estimacion): cortar en el punto medio a ciegas
+    puede partir una silaba. Se busca la ventana de 10 ms de menos energia en
+    el hueco, ampliado `holgura` por cada lado.
+    """
+    bytes_por_seg = SR * 2
+    paso = max(2, int(ventana * bytes_por_seg) & ~1)
+    ini = max(0, int((desde_seg - holgura) * bytes_por_seg) & ~1)
+    fin = min(len(pcm) - paso, int((hasta_seg + holgura) * bytes_por_seg) & ~1)
+    mejor, mejor_pos = None, None
+    for pos in range(ini, max(ini, fin), paso):
+        trozo = pcm[pos:pos + paso]
+        muestras = [int.from_bytes(trozo[i:i + 2], "little", signed=True)
+                    for i in range(0, len(trozo) - 1, 2)]
+        energia = sum(m * m for m in muestras)
+        if mejor is None or energia < mejor:
+            mejor, mejor_pos = energia, pos + paso // 2
+    if mejor_pos is None:
+        return desde_seg + (hasta_seg - desde_seg) / 2
+    return mejor_pos / bytes_por_seg
+
+
 def espaciar(wav, palabras, reparto, escenas, hueco_minimo=1.0):
     """Ensancha los silencios ENTRE escenas sin re-sintetizar nada."""
     pcm = _pcm_de_wav(wav)
@@ -200,7 +240,7 @@ def espaciar(wav, palabras, reparto, escenas, hueco_minimo=1.0):
         inicio = reparto[siguiente["id"]][0]["s"]
         falta = hueco_minimo - (inicio - fin)
         if falta > 0.01:
-            cortes.append((fin + (inicio - fin) / 2, falta, fin, inicio))
+            cortes.append((_punto_mas_callado(pcm, fin, inicio), falta, fin, inicio))
     if not cortes:
         return wav, []
     trozos = []

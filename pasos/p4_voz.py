@@ -793,11 +793,13 @@ def _sintetizar_edgetts(texto, cfg, progreso):
     limpio = marcas_tts.limpiar(texto)
     previstas = max(1, len(limpio.split()))
     avisa(0.3, f"sintetizando {previstas} palabras con edge-tts ({voz})")
-    wav, duracion = motor.sintetizar(limpio, voz, cfg.get("idioma") or "es",
-                                     cfg.get("velocidad"))
-    avisa(0.8, f"{duracion:.1f}s de voz; repartiendo marcas")
-    palabras = _marcas_proporcionales(limpio, duracion, cfg)
-    return wav, duracion, palabras
+    wav, duracion, palabras = motor.sintetizar_con_marcas(
+        limpio, voz, cfg.get("idioma") or "es", cfg.get("velocidad"))
+    if palabras:
+        avisa(0.8, f"{duracion:.1f}s de voz, {len(palabras)} marcas reales")
+        return wav, duracion, palabras
+    avisa(0.8, f"{duracion:.1f}s de voz; sin marcas, se reparten")
+    return wav, duracion, _marcas_proporcionales(limpio, duracion, cfg)
 
 
 def _toma_por_contexto(trozos, cfg, progreso):
