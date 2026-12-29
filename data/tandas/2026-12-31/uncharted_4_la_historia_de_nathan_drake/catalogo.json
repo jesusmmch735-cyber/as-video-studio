@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "nate": {
+      "nombre": "Nathan Drake",
+      "descripcion": "Nathan Drake, pelo castaño revuelto, barba de días, camisa blanca o henley arremangada, funda de pistola, sonrisa pícara"
+    },
+    "sam": {
+      "nombre": "Sam Drake",
+      "descripcion": "Sam Drake, hermano mayor, pelo castaño peinado hacia atrás, barba recortada, chaqueta de cuero, anillo"
+    },
+    "elena": {
+      "nombre": "Elena Fisher",
+      "descripcion": "Elena Fisher, rubia, periodista, camiseta y pantalón de aventura"
+    },
+    "rafe": {
+      "nombre": "Rafe Adler",
+      "descripcion": "Rafe Adler, rico arrogante, pelo engominado, chaqueta cara"
+    },
+    "hija": {
+      "nombre": "Cassie",
+      "descripcion": "Cassie, hija adolescente de Nate y Elena"
+    }
+  },
+  "sets": {
+    "casa": {
+      "nombre": "casa",
+      "descripcion": "casa de Nate y Elena con buhardilla de recuerdos"
+    },
+    "carcel": {
+      "nombre": "carcel",
+      "descripcion": "cárcel de Panamá de noche con focos"
+    },
+    "escocia": {
+      "nombre": "escocia",
+      "descripcion": "ruinas en Escocia con niebla"
+    },
+    "isla": {
+      "nombre": "isla",
+      "descripcion": "isla pirata con selva"
+    },
+    "barco": {
+      "nombre": "barco",
+      "descripcion": "barco pirata del tesoro lleno de oro y fuego"
+    },
+    "playa": {
+      "nombre": "playa",
+      "descripcion": "casa en la playa al atardecer"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "chell": {
+      "nombre": "Chell",
+      "descripcion": "Chell, mujer joven de pelo negro recogido en coleta, mono naranja atado a la cintura, camiseta blanca, prótesis en las piernas, pistola de portales blanca"
+    },
+    "glados": {
+      "nombre": "GLaDOS",
+      "descripcion": "GLaDOS, IA gigante colgada del techo, cuerpo blanco y negro mecánico con un ojo amarillo, módulos esféricos de colores"
+    },
+    "torreta": {
+      "nombre": "torretas blancas con un ojo rojo (voz infantil)",
+      "descripcion": "torretas blancas con un ojo rojo (voz infantil)"
+    },
+    "cubo": {
+      "nombre": "cubo de compañía con corazones rosas",
+      "descripcion": "cubo de compañía con corazones rosas"
+    }
+  },
+  "sets": {
+    "celda": {
+      "nombre": "celda",
+      "descripcion": "celda de cristal blanca y estéril"
+    },
+    "sala_prueba": {
+      "nombre": "sala_prueba",
+      "descripcion": "sala de pruebas blanca con paneles y portales azul y naranja"
+    },
+    "trastienda": {
+      "nombre": "trastienda",
+      "descripcion": "pasillos oxidados detrás de los paneles con pintadas"
+    },
+    "horno": {
+      "nombre": "horno",
+      "descripcion": "horno de fuego al final de una plataforma"
+    },
+    "camara_glados": {
+      "nombre": "camara_glados",
+      "descripcion": "cámara de GLaDOS"
+    },
+    "superficie": {
+      "nombre": "superficie",
+      "descripcion": "aparcamiento exterior con trigo y cielo"
+    }
+  }
+}

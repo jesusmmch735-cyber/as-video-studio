@@ -1,0 +1,242 @@
+{
+  "proyecto": "halo_la_historia_del_jefe_maestro",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/halo_la_historia_del_jefe_maestro",
+  "hojas": [
+    "cortana",
+    "jefe"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.46,
+      "texto": "La única que conocía de verdad al Jefe Maestro",
+      "set": null,
+      "personajes": [
+        "jefe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.46,
+      "duracion_s": 2.18,
+      "texto": "era una inteligencia artificial",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.64,
+      "duracion_s": 3.45,
+      "texto": "John-117 fue secuestrado de niño por el ejército",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.09,
+      "duracion_s": 2.39,
+      "texto": "para convertirlo en supersoldado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.48,
+      "duracion_s": 3.72,
+      "texto": "Con armadura y casco nunca muestra la cara Para",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.19,
+      "duracion_s": 2.36,
+      "texto": "todos es solo el Jefe Maestro",
+      "set": null,
+      "personajes": [
+        "jefe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 16.56,
+      "duracion_s": 3.33,
+      "texto": "En la guerra contra los alienígenas le asignan a Cortana",
+      "set": "guerra",
+      "personajes": [
+        "cortana"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 19.89,
+      "duracion_s": 2.65,
+      "texto": "una IA que vive dentro de su casco",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.53,
+      "duracion_s": 3.18,
+      "texto": "Juntos descubren Halo un anillo gigante que es en",
+      "set": "halo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.72,
+      "duracion_s": 3.38,
+      "texto": "realidad un arma capaz de borrar la vida de la galaxia",
+      "set": "halo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.09,
+      "duracion_s": 3.43,
+      "texto": "Lo destruyen salvan la Tierra y ganan la guerra",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.52,
+      "duracion_s": 2.36,
+      "texto": "Pero las IA caducan a los siete años",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.89,
+      "duracion_s": 2.24,
+      "texto": "empiezan a perder la cabeza",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.12,
+      "duracion_s": 3.73,
+      "texto": "Cortana se está apagando y el Jefe promete salvarla",
+      "set": null,
+      "personajes": [
+        "cortana"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.85,
+      "duracion_s": 2.3,
+      "texto": "No puede Cortana se sacrifica para",
+      "set": null,
+      "personajes": [
+        "cortana"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 43.15,
+      "duracion_s": 2.36,
+      "texto": "salvarlo a él y desaparece",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 45.51,
+      "duracion_s": 2.42,
+      "texto": "Por primera vez al quitarle la armadura",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 47.93,
+      "duracion_s": 3.42,
+      "texto": "vemos sus ojos Y están rotos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 51.35,
+      "duracion_s": 2.72,
+      "texto": "Meses después Cortana vuelve",
+      "set": null,
+      "personajes": [
+        "cortana"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 54.07,
+      "duracion_s": 2.84,
+      "texto": "Sobrevivió pero ya no es la misma",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 56.91,
+      "duracion_s": 3.44,
+      "texto": "Toma el control de las máquinas de la galaxia y se convierte en su",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 60.35,
+      "duracion_s": 3.82,
+      "texto": "enemiga Tú habrías podido enfrentarte a ella",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "proyecto": "days_gone_la_historia_de_deacon",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/days_gone_la_historia_de_deacon",
+  "hojas": [
+    "boozer",
+    "coronel",
+    "deacon",
+    "sarah"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.4,
+      "texto": "Deacon pasó dos años llorando a su esposa Ella estaba viva",
+      "set": null,
+      "personajes": [
+        "deacon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.4,
+      "duracion_s": 3.42,
+      "texto": "Cuando estalla la plaga que convierte a la gente en monstruos Deacon",
+      "set": null,
+      "personajes": [
+        "deacon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.82,
+      "duracion_s": 2.34,
+      "texto": "huye con su esposa Sarah herida",
+      "set": null,
+      "personajes": [
+        "sarah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.16,
+      "duracion_s": 2.42,
+      "texto": "Un helicóptero solo tiene sitio para ella",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.58,
+      "duracion_s": 2.98,
+      "texto": "y Deacon se queda en tierra con su amigo Boozer",
+      "set": null,
+      "personajes": [
+        "boozer"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.56,
+      "duracion_s": 3.49,
+      "texto": "Le promete que la encontrará en el campamento del gobierno",
+      "set": "campamento",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.05,
+      "duracion_s": 2.45,
+      "texto": "Pero poco después le dicen que ese campamento",
+      "set": "campamento",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.5,
+      "duracion_s": 3.16,
+      "texto": "ha caído Que no hay supervivientes",
+      "set": "campamento",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.66,
+      "duracion_s": 2.42,
+      "texto": "Dos años después Deacon es un motero",
+      "set": null,
+      "personajes": [
+        "deacon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.08,
+      "duracion_s": 3.69,
+      "texto": "cazarrecompensas sobreviviendo entre hordas de infectados",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.77,
+      "duracion_s": 4.03,
+      "texto": "Hasta que ve un helicóptero igual que aquel y le vuelve la esperanza",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 34.81,
+      "duracion_s": 3.45,
+      "texto": "Sigue la pista hasta una milicia que controla la zona",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 38.26,
+      "duracion_s": 2.25,
+      "texto": "Y allí la encuentra Sarah está viva",
+      "set": null,
+      "personajes": [
+        "sarah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.51,
+      "duracion_s": 2.84,
+      "texto": "trabajando como científica para ellos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 43.35,
+      "duracion_s": 2.76,
+      "texto": "Ella también creía que él había muerto",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 46.11,
+      "duracion_s": 2.42,
+      "texto": "Sarah busca una cura y el coronel de la",
+      "set": null,
+      "personajes": [
+        "coronel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.53,
+      "duracion_s": 3.19,
+      "texto": "milicia quiere usar su trabajo para fabricar un arma",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 51.73,
+      "duracion_s": 2.41,
+      "texto": "Deacon la rescata y juntos empiezan",
+      "set": null,
+      "personajes": [
+        "deacon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 54.14,
+      "duracion_s": 3.46,
+      "texto": "de nuevo Tú habrías dejado de buscarla",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

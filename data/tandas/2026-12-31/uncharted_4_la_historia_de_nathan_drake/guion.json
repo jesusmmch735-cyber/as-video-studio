@@ -1,0 +1,70 @@
+{
+  "titulo": "Uncharted 4: la mentira de Sam",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Nathan Drake dejó la aventura por amor, hasta que volvió su hermano muerto.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Nate fue cazador de tesoros, pero se retiró y se casó con Elena.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Un día aparece Sam, su hermano mayor, al que creía muerto desde hacía quince años.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Huyendo de una cárcel en Panamá, Nate lo había visto caer bajo los disparos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Sam le cuenta que sobrevivió, y que un capo le exige el tesoro del pirata Henry Avery, o lo matará.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Así que Nate le miente a Elena, y se va con Sam a buscar el tesoro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Recorren Escocia, Madagascar y una isla perdida, perseguidos por Rafe, su antiguo socio, rico y celoso.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Elena los encuentra, y descubre la mentira de Nate.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero la mentira más grande era de Sam: no había ningún capo. Se lo inventó para que Nate volviera.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Llevaba quince años obsesionado con el tesoro, y no quería buscarlo solo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "En el barco del tesoro, Nate vence a Rafe y salva a su hermano.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Nate y Elena vuelven a casa juntos, y años después, le cuentan la historia a su hija.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a Sam?",
+      "abre_seccion": false
+    }
+  ]
+}

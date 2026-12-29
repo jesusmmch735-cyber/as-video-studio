@@ -1,0 +1,231 @@
+{
+  "proyecto": "uncharted_4_la_historia_de_nathan_drake",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/uncharted_4_la_historia_de_nathan_drake",
+  "hojas": [
+    "elena",
+    "hija",
+    "nate",
+    "rafe",
+    "sam"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.38,
+      "texto": "Nathan Drake dejó la aventura por amor hasta que volvió su hermano muerto",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.38,
+      "duracion_s": 4.39,
+      "texto": "Nate fue cazador de tesoros pero se retiró y se casó con Elena",
+      "set": null,
+      "personajes": [
+        "elena"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 8.76,
+      "duracion_s": 2.34,
+      "texto": "Un día aparece Sam su hermano mayor",
+      "set": null,
+      "personajes": [
+        "sam"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 11.1,
+      "duracion_s": 3.15,
+      "texto": "al que creía muerto desde hacía quince años",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 14.25,
+      "duracion_s": 2.45,
+      "texto": "Huyendo de una cárcel en Panamá Nate lo",
+      "set": "carcel",
+      "personajes": [
+        "nate"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.7,
+      "duracion_s": 2.39,
+      "texto": "había visto caer bajo los disparos",
+      "set": "carcel",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.09,
+      "duracion_s": 3.64,
+      "texto": "Sam le cuenta que sobrevivió y que un capo le exige el tesoro del",
+      "set": "carcel",
+      "personajes": [
+        "sam"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 22.73,
+      "duracion_s": 2.44,
+      "texto": "pirata Henry Avery o lo matará",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 25.17,
+      "duracion_s": 4.34,
+      "texto": "Así que Nate le miente a Elena y se va con Sam a buscar el tesoro",
+      "set": null,
+      "personajes": [
+        "elena"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 29.51,
+      "duracion_s": 3.94,
+      "texto": "Recorren Escocia Madagascar y una isla perdida perseguidos",
+      "set": "escocia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 33.45,
+      "duracion_s": 3.22,
+      "texto": "por Rafe su antiguo socio rico y celoso",
+      "set": "escocia",
+      "personajes": [
+        "rafe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 36.67,
+      "duracion_s": 3.64,
+      "texto": "Elena los encuentra y descubre la mentira de Nate",
+      "set": "escocia",
+      "personajes": [
+        "elena",
+        "nate"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 40.31,
+      "duracion_s": 3.14,
+      "texto": "Pero la mentira más grande era de Sam no había ningún",
+      "set": null,
+      "personajes": [
+        "sam"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 43.44,
+      "duracion_s": 3.53,
+      "texto": "capo Se lo inventó para que Nate volviera",
+      "set": null,
+      "personajes": [
+        "nate"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 46.98,
+      "duracion_s": 2.57,
+      "texto": "Llevaba quince años obsesionado con el tesoro",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 49.55,
+      "duracion_s": 2.2,
+      "texto": "y no quería buscarlo solo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 51.75,
+      "duracion_s": 4.14,
+      "texto": "En el barco del tesoro Nate vence a Rafe y salva a su hermano",
+      "set": "barco",
+      "personajes": [
+        "nate",
+        "rafe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 55.89,
+      "duracion_s": 3.61,
+      "texto": "Nate y Elena vuelven a casa juntos y años después le",
+      "set": "casa",
+      "personajes": [
+        "elena",
+        "nate"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 59.5,
+      "duracion_s": 4.39,
+      "texto": "cuentan la historia a su hija Tú habrías perdonado a Sam",
+      "set": "casa",
+      "personajes": [
+        "hija",
+        "sam"
+      ],
+      "hecho": false
+    }
+  ]
+}

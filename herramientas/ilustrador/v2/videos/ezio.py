@@ -105,8 +105,16 @@ def _pelo_delante(p, psi, o):
 
 def _capucha_atras(p, psi):
     s = math.sin(psi)
+    if math.cos(psi) < -0.3:                     # de espaldas: capucha en pico que cae sobre los hombros
+        d = ("M -168 196 C -112 150 -100 108 -112 26 C -122 -86 -56 -142 4 -186 C 62 -142 124 -86 114 26 "
+             "C 102 108 114 150 170 196 Q 70 210 4 282 Q -68 210 -168 196 Z")
+        costura = "M 4 -182 Q -10 -40 4 120 Q 8 200 4 274 M -84 -62 Q -62 30 -80 112 M 88 -60 Q 68 30 86 112"
+        ribete = "M -164 196 Q -68 210 4 280 Q 70 210 166 196"
+        return G(N("path", d=d, fill=p.color, stroke=TINTA, stroke_width=7, stroke_linejoin="round"),
+                 N("path", d=costura, fill="none", stroke=oscuro(p.color, 0.3), stroke_width=7, stroke_linecap="round"),
+                 N("path", d=ribete, fill="none", stroke=ROJO, stroke_width=13, stroke_linecap="round", stroke_linejoin="round"))
     d = (f"M {f(-132 - 10 * s)} 112 C {f(-156)} -30 {f(-104)} -150 {f(10 * s)} -178 "
-         f"C {f(104)} -150 {f(156)} -30 {f(132 - 10 * s)} 112 Q {f(0)} 150 {f(-132 - 10 * s)} 112 Z")
+         f"C {f(104)} -150 {f(156)} -30 {f(132 - 10 * s)} 112 Q 0 150 {f(-132 - 10 * s)} 112 Z")
     return N("path", d=d, fill=oscuro(p.color, 0.24), stroke=TINTA, stroke_width=7, stroke_linejoin="round")
 
 
@@ -140,8 +148,8 @@ def _accesorios(p, psi, o):
                  stroke_linejoin="round", opacity=op)
 
     if "cicatriz_labio" in ac:
-        extra.append(linea(f"M {f(cx + 13)} 45 Q {f(cx + 22)} 58 {f(cx + 17)} 76", "#8e3f38", o * 0.95, frente))
-        extra.append(linea(f"M {f(cx + 12)} 54 l 14 -3", "#8e3f38", o * 0.6, frente))
+        extra.append(linea(f"M {f(cx + 13)} 45 Q {f(cx + 20)} 56 {f(cx + 17)} 70", "#a8685a", o * 0.7, frente))
+        extra.append(linea(f"M {f(cx + 12)} 52 l 13 -3", "#a8685a", o * 0.45, frente))
     if "cicatriz_ojo" in ac:
         x, k, vis = cara._proy(0.5, psi, 92)
         extra.append(linea(f"M {f(x - 8 * k)} -56 L {f(x + 12 * k)} 34", "#8e4a3c", o * 0.9, vis))
@@ -257,7 +265,6 @@ def _torso(esq, uid, o, luz):
     p = esq.p
     base = _torso_base(esq, uid, o, luz)
     t = p.superior
-    frente = 1 if math.cos(math.radians(esq.vista.giro)) > 0.2 else 0
     if t == "jubon":
         falda = _falda(esq, p.color, 1, -2, o) if p.nombre == "giovanni" else _corto(esq, p.color, o)
         det = [rig._forma(esq, [(196, -0.6), (188, 0), (196, 0.6), (150, 0.02)], p.interior, o),
@@ -296,7 +303,7 @@ def _torso(esq, uid, o, luz):
     if t == "sotana":
         muceta = rig._forma(esq, [(200, -0.9), (192, 0), (200, 0.9), (172, 1.45), (112, 1.2), (96, 0.5), (90, 0),
                                   (96, -0.5), (112, -1.2), (172, -1.45)],
-                            claro(p.color, 0.08) if p.nombre != "rodrigo" or p.color != "#f4efe2" else "#c02832", o * 1.2)
+                            claro(p.color, 0.08), o * 1.2)
         det = [muceta, rig._trazo(esq, [(190, 0), (140, 0), (94, 0)], p.interior, 7)]
         if "nariz_grande" in p.accesorios:
             det += [rig._trazo(esq, [(186, -0.5), (130, -0.2), (112, 0), (130, 0.2), (186, 0.5)], ORO, 7),
@@ -308,7 +315,7 @@ def _torso(esq, uid, o, luz):
         det = [rig._trazo(esq, [(192, -0.8), (156, 0), (192, 0.8)], p.interior, 14),
                rig._trazo(esq, [(78, -1.5), (70, 0), (78, 1.5)], ORO, 12)]
         return G(_falda(esq, p.color, 2, 40, o), base, *det)
-    return base if frente else base
+    return base
 
 
 def _corto(esq, color, o):
@@ -352,7 +359,7 @@ def _brazo(esq, n, o, luz):
                              stroke=ACERO, stroke_width=6, stroke_linecap="round", fill="none"))
         else:
             despues.append(cap(lerp(C, M, 0.68), 28 * anc, lerp(C, M, 0.76), 28 * anc,
-                               p.interior if t == "sotana" else ORO, 0.8))
+                               oscuro(p.color, 0.18) if t == "sotana" else ORO, 0.8))
     return G(base, *despues)
 
 
@@ -722,7 +729,7 @@ def S002():
     uid, dur = "S002", DUR["S002"]
     fondo = (cielo(uid, 1000, [(0, "#2a1a48"), (0.6, "#8a3240"), (1, "#f0934a")], (512, 720), "#6a2a48")
              + casas(12, 900, 180, 330, 0.55, "#4a1c3a", esc.X0, 230) + casas(14, 900, 180, 330, 0.55, "#4a1c3a", 800)
-             + cupula(540, 900, 0.55, True))
+             )
     medio = (r(esc.X0, 930, esc.X1 - esc.X0, 800, "#3a1c30", 6)
              + estandarte(96, 450, 320, fase=0.3) + estandarte(840, 470, 300, fase=1.1)
              + zoom(patibulo(512, 900, 1.0, uid=uid + "p"), 512, 800, [0, dur], [1.0, 1.1], dur, "0.3 0.1 0.6 1"))
@@ -771,7 +778,7 @@ def S004():
     rv = Actor(RIVAL, firme, Vista(giro=-38), "desprecio", (-0.5, 0), luz=1, fase=0.8,
                claves=[(0.55, {}), (0.9, {"pose": cae, "expresion": "dolor"})])
     env = encuadrar("americano", rv.esqueleto(), x=780, ajuste=0.74, dy=270)
-    atras = anim("translate", [0, 0.56, 1.0], ["-60 0", "-60 0", "36 0"], dur, actor_suelto(uid, 1, rv, env, dur))
+    atras = anim("translate", [0, 0.56, 1.0], ["-60 0", "-60 0", "36 0"], dur, actor_suelto(uid, 5, rv, env, dur))
     ex, ey = 620, 800
     estalla = (f'<g transform="translate({ex} {ey})"><g>' + transforma("scale", [0, 0.58, 0.72, 0.95], ["0", "0", "1.15", "0.9"], dur, LLEGA)
                + p_("M 0 -110 L 26 -38 L 104 -62 L 52 4 L 112 58 L 30 48 L 8 120 L -28 46 L -104 70 L -56 2 L -108 -58 L -30 -36 Z", "#ffe27a", 9)
@@ -809,13 +816,13 @@ def S005():
 
     def alabarda(lado, t):
         x = 512 + lado * 430
-        g = (p_(f"M {x} 1500 L {x - lado * 250} 620", borde=34) + p_(f"M {x} 1500 L {x - lado * 250} 620", borde=20, color=MADERA)
-             + f'<g transform="translate({x - lado * 250} 620) rotate({-lado * 16})">'
+        g = (p_(f"M {x} 1500 L {x - lado * 170} 540", borde=34) + p_(f"M {x} 1500 L {x - lado * 170} 540", borde=20, color=MADERA)
+             + f'<g transform="translate({x - lado * 170} 540) rotate({-lado * 10})">'
              + p_(f"M -12 0 L 0 -150 L 12 0 Z M 8 -20 C {lado * -90} -60 {lado * -96} 40 8 50 Z", "#cfd6e4", 8) + "</g>")
         return anim("translate", [0, t, t + 0.3], [f"{lado * 420} 120", f"{lado * 420} 120", "0 0"], dur, g)
 
     return Plano(uid, dur, esc.Capas(fondo, medio, ""), actores=[(gio, enc)],
-                 delante=alabarda(-1, 0.55) + alabarda(1, 0.75), atmosfera=atm.polvo(9, 20, "#fff0c0", 300, 1200, 0.5),
+                 detras=alabarda(-1, 0.55) + alabarda(1, 0.75), atmosfera=atm.polvo(9, 20, "#fff0c0", 300, 1200, 0.5),
                  rotulos=[rotulo("GIOVANNI", 320, 84, t=0.3)], vineta=0.55, t_foto=2.3)
 
 
@@ -841,7 +848,7 @@ def S006():
             grilletes += f'<circle cx="{f(px)}" cy="{f(py - 6)}" r="{f(24 * s)}" fill="none" stroke="{TINTA}" stroke-width="{f(20 * s)}"/>'
             grilletes += f'<circle cx="{f(px)}" cy="{f(py - 6)}" r="{f(24 * s)}" fill="none" stroke="{ACERO}" stroke-width="{f(10 * s)}"/>'
         d = f"M {f(ax)} {f(ay)} Q {f((ax + bx) / 2)} {f(ay + 60 * s)} {f(bx)} {f(by)}"
-        grilletes += p_(d, borde=16) + p_(d, borde=8, color=ACERO, extra="")
+        grilletes += p_(d, borde=16) + p_(d, borde=8, color=ACERO)
     g1 = Actor(GUARDIA, guard, Vista(giro=30), "desprecio", (0.6, 0), fase=0.4)
     g2 = Actor(GUARDIA.con(nombre="guardia2", piel="#e0ac8a"), guard, Vista(giro=-30), "desprecio", (-0.6, 0), fase=1.1, luz=1)
     lanza = lambda x: (p_(f"M {x} 1180 V 520", borde=26) + p_(f"M {x} 1180 V 520", borde=14, color=MADERA)
@@ -860,36 +867,40 @@ def S006():
 
 
 def S007():
-    """Picado: Ezio corre por la calle empedrada con los documentos en la mano."""
+    """General lateral: Ezio corre de noche por las calles con los documentos en la mano."""
     uid, dur = "S007", DUR["S007"]
-    fondo = r(esc.X0, -200, esc.X1 - esc.X0, H + 400, "#8a5a58")
+    fondo = (cielo(uid, 900, [(0, "#14163c"), (0.6, "#46305e"), (1, "#b4604a")], None, "#6a3a62", 14)
+             + f'<circle cx="190" cy="470" r="70" fill="#fdf0c8" stroke="{TINTA}" stroke-width="5"/>')
+    fondo += anim("translate", [0, dur], ["0 0", "-220 0"], dur,
+                  casas(42, 900, 140, 330, 0.55, "#2a1a48", -200, 1500) + cupula(820, 880, 0.55, True), "0.3 0.1 0.7 0.9")
+    fachadas = casas(41, 1040, 130, 300, 0.2, "#3a2048", ancho=(180, 280), x0=-200, x1=2300)
+    for x in (260, 900, 1540):
+        fachadas += antorcha(f"{uid}{x}", x, 860, 0.8)
+    medio = anim("translate", [0, dur], ["0 0", "-900 0"], dur, fachadas, "0.3 0.1 0.7 0.9")
+    medio += r(esc.X0, 1040, esc.X1 - esc.X0, 700, "#6a4050", 8)
     rnd = random.Random(14)
     losas = ""
-    for fila in range(-4, 30):
-        for i in range(-2, 12):
-            x = i * 130 + (65 if fila % 2 else 0) + rnd.uniform(-6, 6)
-            losas += r(x, fila * 82, 118 + rnd.uniform(-6, 6), 70, mezcla("#b98468", "#7a4a50", rnd.random()), 5, 22)
-    fondo += anim("translate", [0, dur], ["0 0", f"{-650} {0}"], dur, anim("translate", [0, dur], ["0 0", "0 0"], dur, losas),
-                  "0.3 0.1 0.7 0.9")
-    muros = (casas(41, 250, 200, 360, 0.0, ancho=(170, 260), x0=-200, x1=2100))
-    medio = anim("translate", [0, dur], ["0 0", "-700 0"], dur, muros + antorcha(uid + "a", 560, 250, 0.8) + antorcha(uid + "b", 1230, 250, 0.8), "0.3 0.1 0.7 0.9")
+    for i in range(150):
+        y = 1062 + rnd.random() ** 1.2 * 460
+        k = 0.5 + (y - 1040) / 340
+        losas += r(rnd.uniform(-200, 2500), y, 86 * k, 24 * k, mezcla("#8a5660", "#54304a", rnd.random()), 0, 11)
+    medio += anim("translate", [0, dur], ["0 0", "-1300 0"], dur, losas, "0.3 0.1 0.7 0.9")
     corre = POSES["correr"].con(mano_b="sujeta")
     otra = corre.con(brazo_a=corre.brazo_b, brazo_b=corre.brazo_a, pierna_a=corre.pierna_b, pierna_b=corre.pierna_a)
     pasos = [(0.3 * k, {"pose": otra if k % 2 else corre}) for k in range(1, int(dur / 0.3) + 1)]
-    ez = Actor(EZIO, corre, Vista(giro=62, picado=18), "miedo", (0.7, 0), parpadeos=(1.6,), respira=False, claves=pasos)
-    esq = rig.Esqueleto(EZIO, corre, ez.vista)
-    s = 0.98
-    enc = Encuadre(520, 1150, s)
+    ez = Actor(EZIO, corre, Vista(giro=62, picado=8), "miedo", (0.7, 0), parpadeos=(1.6,), respira=False, claves=pasos)
+    s = 1.14
+    enc = Encuadre(540, 1185, s)
     bote = transforma("translate", [0.15 * k for k in range(int(dur / 0.15) + 1)],
                       ["0 -22" if k % 2 else "0 0" for k in range(int(dur / 0.15) + 1)], dur, SUAVE)
     estela = "".join(p_(f"M {x} {y} h {w}", borde=12, color="#fff0d0", op=0.7) for x, y, w in ((60, 700, 150), (20, 820, 200), (80, 960, 130), (40, 1060, 170)))
     estela = f'<g>{ciclo("translate", ["40 0", "-60 0"], 0.35)}{estela}</g>'
     hojas = ""
-    for i, (x, y) in enumerate(((330, 560), (230, 640), (150, 520))):
+    for i, (x, y) in enumerate(((390, 700), (290, 780), (200, 660))):
         papel = r(-34, -44, 68, 88, CREMA, 6, 4) + p_("M -20 -20 H 20 M -20 -2 H 20 M -20 16 H 6", borde=5, color="#8a6a4a")
         hojas += (f'<g transform="translate({x} {y})">' + aparece(anim("translate", [0, 0.5 + i * 0.3, dur], ["90 90", "90 90", f"{-120 - i * 30} {-40 + i * 30}"], dur,
                   f'<g>{ciclo("rotate", ["-30", "40", "-30"], 1.2, i * 0.4)}{papel}</g>'), 0.5 + i * 0.3, 0.1) + "</g>")
-    return Plano(uid, dur, esc.Capas(fondo, medio, ""), detras=sombra(530, 1160, 190, 0.45) + estela,
+    return Plano(uid, dur, esc.Capas(fondo, medio, ""), detras=sombra(550, 1185, 190, 0.45) + estela,
                  actores=[(ez, enc, bote)], delante=hojas, vineta=0.6, camara=0, t_foto=1.22)
 
 
@@ -902,7 +913,7 @@ def S008():
     fondo += atm.brillo(uid + "v", 512, 430, 480, 520, "#e0803a", 0.5)
     for x in (10, 910):
         fondo += r(x, -100, 110, 1300, "#7a4a3a", 8) + r(x + 30, -100, 18, 1300, "#9a6a4a")
-    base = POSES["de_pie"].con(brazo_b=((20, 30), (10, 70)), mano_a="senala", mano_b="sujeta", cabeza_baja=6)
+    base = POSES["de_pie"].con(brazo_b=((28, 36), (116, 44)), mano_a="senala", mano_b="sujeta", cabeza_baja=6)
     senala = base.con(brazo_a=((30, 60), (40, 82)), cabeza_baja=12, torso=6)
     juez = Actor(JUEZ, base, Vista(giro=-6, picado=-14), "neutral", (0, 0.5), luz=1, borde="#ffb060", claves=[
         (0.35, {}), (0.9, {"expresion": "desprecio", "mirada": (0.2, 0.6)}),
@@ -959,9 +970,10 @@ def S010():
     for x in (132, 862):
         caja += r(x, 570, 30, 620, ORO, 7, 8)
     tunica = (p_("M 300 700 C 380 660 640 660 722 700 L 790 900 L 700 932 L 688 1100 Q 512 1132 336 1100 L 326 932 L 234 900 Z", "#f4f0e6", 9)
-              + p_("M 400 742 C 392 640 450 596 512 588 C 574 596 632 640 624 742 Q 512 800 400 742 Z", "#e4ded0", 9)
-              + p_("M 512 600 L 512 700 L 488 736 M 512 700 L 536 736", borde=8, color="#a89e8c")
-              + p_("M 448 724 Q 512 668 576 724 Q 512 760 448 724 Z", "#8a8076", 7)
+              + p_("M 388 748 C 380 662 446 600 512 556 C 578 600 644 662 636 748 Q 512 806 388 748 Z", "#e4ded0", 9)
+              + p_("M 434 746 C 436 682 476 650 512 690 C 548 650 588 682 590 746 Q 512 782 434 746 Z", "#6a5e62", 8)
+              + p_("M 512 566 L 512 678", borde=7, color="#a89e8c")
+              + p_("M 434 746 C 436 682 476 650 512 690 C 548 650 588 682 590 746", borde=9, color=ROJO)
               + p_("M 340 940 Q 512 976 684 940 L 686 1010 Q 512 1046 338 1010 Z", ROJO, 9)
               + p_("M 470 970 L 452 1110 L 500 1090 L 540 1116 L 548 972 Z", "#9a1e24", 8)
               + f'<circle cx="512" cy="984" r="44" fill="{ACERO}" stroke="{TINTA}" stroke-width="8"/>'
@@ -987,7 +999,7 @@ def S010():
         g = (p_(capsula(codo, 82, muneca, 44), EZIO.color, 9)
              + p_(capsula(lerp(codo, muneca, 0.84), 52, muneca, 48), EZIO.interior, 8)
              + escribir([manos.mano("abierta", muneca, ang, -lado, 2.2, EZIO.piel, 7, oscuro(EZIO.piel, 0.2))]))
-        return anim("translate", [0, t, t + 0.6], [f"{lado * 130} 420", f"{lado * 130} 420", "0 0"], dur, g)
+        return anim("translate", [0, t, t + 0.6], [f"{lado * 160} 640", f"{lado * 160} 640", "0 0"], dur, g)
 
     contenido = zoom(caja + luz + tunica + brazal + chispa + tapa, 512, 860, [0, dur], [1.0, 1.08], dur, "0.3 0.1 0.6 1")
     return Plano(uid, dur, esc.Capas(fondo, contenido, ""), delante=mano(270, -1, 1.1) + mano(754, 1, 1.35),
@@ -1000,18 +1012,36 @@ def S011():
     fondo = (r(esc.X0, -200, esc.X1 - esc.X0, H + 300, "#2a1832")
              + atm.brillo(uid + "a", 700, 640, 560, 620, "#d8803a", 0.45))
     padre = GIOVANNI.con(superior="tunica", color="#f2eee4", pantalon="#4a3b36", accesorios=("capucha", "bigote"))
-    fantasma = figura(padre, POSES["brazos_cruzados"], 730, 1440, 1.5, uid + "g", -14, "determinacion")
+    fantasma = figura(padre, POSES["brazos_cruzados"], 690, 1400, 1.5, uid + "g", -14, "determinacion")
     fantasma = aparece(anim("translate", [0, 0.7, 1.9], ["80 0", "80 0", "0 0"], dur,
                             silueta(fantasma, uid + "s", "#e8b878", 0.62, 0.55)), 0.7, 1.0)
-    base = POSES["de_pie"].con(cabeza_baja=4)
-    ez = Actor(EZIO, base, Vista(giro=24), "sorpresa", (-0.5, 0.2), luz=-1, borde="#ffc46a", claves=[
-        (0.5, {}), (1.1, {"expresion": "miedo"}), (2.0, {"expresion": "determinacion", "mirada": (-0.7, 0)})])
-    enc = encuadrar("medio", ez.esqueleto(), x=610, ajuste=0.8, dy=300)
-    brazo = anim("translate", [0, 0.35], ["-60 260", "0 0"], dur,
-                 guantelete(uid, 250, 800, 4, 0.92, dur, t=0.45, codo=560))
+    base = POSES["de_pie"].con(cabeza_baja=4, mano_a="puno")
+    alza = base.con(brazo_a=((58, 34), (162, 26)), cabeza_giro=-14, cabeza_baja=8)
+    ez = Actor(EZIO, base, Vista(giro=18), "sorpresa", (-0.5, 0.3), luz=-1, borde="#ffc46a", claves=[
+        (0.1, {}), (0.65, {"pose": alza, "expresion": "miedo", "mirada": (-0.8, 0)}), (1.3, {}),
+        (2.0, {"expresion": "determinacion"})])
+    enc = encuadrar("medio", ez.esqueleto(), x=590, ajuste=0.86, dy=300)
+    codos, angulos, largos, ts = [], [], [], []
+    for t, est in ez.estados():
+        e_ = ez.esqueleto(est)
+        c, m = enc.punto(e_.xy(e_.brazos3["a"][1])), enc.punto(e_.xy(e_.brazos3["a"][2]))
+        ts.append(t)
+        codos.append(f"{f(m[0])} {f(m[1])}")
+        angulos.append(f(math.degrees(math.atan2(m[1] - c[1], m[0] - c[0])) + 90))
+        largos.append(math.hypot(m[0] - c[0], m[1] - c[1]))
+    largo = largos[-1]
+    k = enc.s
+    brazal = (p_(capsula((0, largo * 0.82), 30 * k, (0, 20 * k), 23 * k), CUERO, 8)
+              + p_(f"M {-24 * k} {largo * 0.3} h {48 * k} M {-27 * k} {largo * 0.6} h {54 * k}", borde=14, color="#3a2216")
+              + r(14 * k, 6 * k, 18 * k, largo * 0.55, ACERO, 6, 8))
+    hoja = (f'<clipPath id="{uid}h"><rect x="-60" y="-420" width="120" height="420"/></clipPath>'
+            f'<g transform="translate({f(30 * k)} {f(-4 * k)})"><g clip-path="url(#{uid}h)">'
+            + anim("translate", [0, 0.85, 1.0], ["0 280", "0 280", "0 0"], dur, hoja_cuchilla(230)) + "</g></g>")
+    arma = anim("translate", ts, codos, dur, anim("rotate", ts, angulos, dur, brazal + hoja, SUAVE), SUAVE)
+    brillo_ = aparece(se_va(atm.brillo(uid + "h", float(codos[-1].split()[0]), float(codos[-1].split()[1]) - 130, 220, 260, "#eaf6ff", 0.9), 1.5, 0.5), 0.98, 0.1)
     return Plano(uid, dur, esc.Capas(fondo, fantasma, ""), actores=[(ez, enc)],
-                 delante=brazo + destello(0.55, "#eaf2ff", 0.5, 0.25),
-                 atmosfera=atm.polvo(19, 30, "#ffe9b8", 200, 1200, 0.7), vineta=0.8, t_foto=2.3)
+                 delante=arma + brillo_ + destello(1.0, "#eaf2ff", 0.35, 0.25),
+                 atmosfera=atm.polvo(19, 30, "#ffe9b8", 200, 1200, 0.7), vineta=0.8, camara=0, t_foto=2.3)
 
 
 def S012():
@@ -1037,8 +1067,8 @@ def S012():
     raya = aparece(raya, 0.3, 0.2) + destello(0.6, "#fff0c0", 0.5)
     return Plano(uid, dur, esc.Capas(), actores=[(escena + raya, None)],
                  atmosfera=atm.polvo(21, 26, "#ffe9b8", 200, 1300, 0.6),
-                 rotulos=[rotulo("ASESINOS", 300, 58, color=TINTA, caja="#f4f0e6", t=1.8, x=292),
-                          rotulo("TEMPLARIOS", 300, 56, caja=ROJO, t=2.5, x=730)],
+                 rotulos=[rotulo("ASESINOS", 300, 58, caja="#2f5a86", t=1.8, x=292),
+                          rotulo("TEMPLARIOS", 300, 56, caja=ROJO, t=2.5, x=718)],
                  vineta=0.6, camara=0, t_foto=3.4)
 
 
@@ -1107,7 +1137,7 @@ def S013():
     dos = m2 + sombra(262, 1188, 130) + sombra(770, 1188, 160) + con_espada(3, ez, e1, "mano_b") + con_espada(4, mario, e2, "mano_a") + choque
     dos = aparece(zoom(dos, 512, 860, [0, corte, dur], [1.12, 1.12, 1.0], dur), corte, 0.2)
     return Plano(uid, dur, esc.Capas(uno + dos), atmosfera=atm.polvo(23, 24, "#fff0c0", 500, 1200, 0.6),
-                 rotulos=[rotulo("TÍO MARIO", 330, 80, t=corte + 0.25)], vineta=0.45, camara=0, t_foto=3.5)
+                 vineta=0.45, camara=0, t_foto=3.5)
 
 
 def S014():
@@ -1140,8 +1170,8 @@ def S014():
         pluma_pos += [f"{x - 124} {y - 138}", f"{x + 124} {y + 138}", f"{x + 124} {y - 138}", f"{x - 124} {y + 138}"]
     from v2 import manos
     mano = (p_(capsula((420, 620), 92, (130, 190), 50), "#f2eee4", 9) + p_(capsula((270, 410), 66, (110, 165), 50), CUERO, 9)
-            + espada(0, 0, 40, 40).replace("#dfe6f2", "#dfe6f2")
-            + p_("M 0 0 L 16 36 C 120 40 190 110 200 210 C 130 180 70 140 34 70 Z", "#f4f0e6", 8)
+            + p_("M 0 0 L 120 170", borde=14) + p_("M 0 0 L 120 170", borde=6, color=CREMA)
+            + p_("M 30 44 C 140 40 250 90 270 200 C 180 190 90 150 60 86 Z", "#f4f0e6", 8)
             + escribir([manos.mano("sujeta", (112, 162), math.radians(236), 1, 2.3, EZIO.piel, 7, oscuro(EZIO.piel, 0.2))]))
     mano = anim("translate", [0] + pluma_t, ["700 1500"] + pluma_pos, dur, mano, "0.4 0 0.6 1")
     vela = antorcha(uid + "v", 920, 300, 0.9).replace(MADERA, CREMA)
@@ -1168,18 +1198,19 @@ def S015():
     cuerpo = zoom(cuerpo, 512, 700, [0, dur], [0.96, 1.06], dur, "0.3 0.1 0.6 1")
     q = [enc.punto(rod.esqueleto().marca(m)) for m in ("mano_a", "mano_b")]
     hilos, titeres = "", ""
-    for i, (x, y, mano) in enumerate(((140, 1090, 0), (300, 1190, 0), (724, 1190, 1), (884, 1090, 1))):
+    for i, (x, y, mano) in enumerate(((170, 1100, 0), (330, 1230, 0), (694, 1230, 1), (854, 1100, 1))):
         sube = ["0 0", f"0 {-50 if i % 2 == 0 else 24}", f"0 {24 if i % 2 == 0 else -50}", "0 0"]
-        mu = (p_("M -36 -46 C -40 -96 40 -96 36 -46 C 34 -10 -34 -10 -36 -46 Z", "#120814", 6)
-              + p_("M -62 110 C -60 10 -30 -12 0 -12 C 30 -12 60 10 62 110 Z", "#120814", 6)
-              + p_("M -20 -48 h 12 M 8 -48 h 12", borde=8, color="#ff8a5a"))
+        hombre = (RIVAL, JUEZ, GUARDIA, FEDERICO.con(nombre="c4", color="#2f5a42", barba="completa"))[i]
+        mu = silueta(figura(hombre, POSES["de_pie"].con(cabeza_baja=12, brazo_a=((40, 10), (60, 20)), brazo_b=((40, 10), (60, 20))),
+                            0, 130, 0.36, f"{uid}t{i}", 10 if x < 512 else -10, "neutral", respira=False),
+                     f"{uid}s{i}", "#e8a070", 1, 0.45)
         titeres += f'<g transform="translate({x} {y})">' + anim("translate", [0, 0.9, 1.7, 2.6], sube, dur, mu, SUAVE) + "</g>"
         hx, hy = q[mano]
-        base_d = f"M {f(hx)} {f(hy)} L {x} {y - 84}"
-        vals = ";".join(f"M {f(hx)} {f(hy)} L {x} {y - 84 + int(v.split()[1])}" for v in sube)
-        hilos += (f'<path d="{base_d}" stroke="#f2d8a8" stroke-width="4" fill="none" opacity="0.85">'
+        base_d = f"M {f(hx)} {f(hy)} L {x} {y - 125}"
+        vals = ";".join(f"M {f(hx)} {f(hy)} L {x} {y - 125 + int(v.split()[1])}" for v in sube)
+        hilos += (f'<path d="{base_d}" stroke="#ffe8b8" stroke-width="6" fill="none">'
                   f'<animate attributeName="d" dur="{f(dur)}s" fill="freeze" keyTimes="0;{0.9 / dur:.3f};{1.7 / dur:.3f};{2.6 / dur:.3f};1" '
-                  f'values="{vals};M {f(hx)} {f(hy)} L {x} {y - 84}"/></path>')
+                  f'values="{vals};M {f(hx)} {f(hy)} L {x} {y - 125}"/></path>')
     return Plano(uid, dur, esc.Capas(fondo), actores=[(cuerpo, None)], delante=hilos + titeres,
                  atmosfera=atm.humo(uid + "h", 160, 1400, "#6a2a44", 8, 700, 3.4, 2.0) + atm.humo(uid + "i", 880, 1400, "#6a2a44", 8, 700, 3.0, 2.0),
                  rotulos=[rotulo("RODRIGO\nBORGIA", 360, 80, caja=ROJO, t=0.45)], vineta=0.85, t_foto=2.0)
@@ -1203,17 +1234,10 @@ def S016():
     psi = math.radians(10)
     tiara = escribir([_accesorios(PAPA.con(accesorios=("tiara",)), psi, 6 / s * 1.4)])
     tiara = (f'<g transform="translate({f(px)} {f(py)})">'
-             + anim("translate", [0, 1.2], [f"0 {-260}", "0 0"], dur, f'<g transform="scale({f(s)})">{tiara}</g>') + "</g>")
-    manos_ = ""
-    for lado in (-1, 1):
-        g = (p_(capsula((lado * 330, -520), 70, (lado * 92, -170), 36), "#8a1a22", 8)
-             + p_(capsula((lado * 110, -188), 46, (lado * 92, -168), 44), CREMA, 7)
-             + f'<circle cx="{lado * 84}" cy="-150" r="36" fill="#e2ab85" stroke="{TINTA}" stroke-width="7"/>')
-        manos_ += (f'<g transform="translate({f(px)} {f(py)}) scale({f(s)})">'
-                   + anim("translate", [0, 1.2, 1.8, 2.4], [f"0 {f(-260 / s)}", "0 0", "0 0", f"{lado * 260} -420"], dur, g, SUAVE) + "</g>")
+             + anim("translate", [0, 1.2], ["0 -260", "0 0"], dur, f'<g transform="scale({f(s)})">{tiara}</g>') + "</g>")
     cetro = (p_("M 850 1420 L 850 560", borde=34) + p_("M 850 1420 L 850 560", borde=20, color=ORO)
              + p_("M 850 560 V 420 M 796 470 H 904 M 812 524 H 888", borde=30) + p_("M 850 560 V 420 M 796 470 H 904 M 812 524 H 888", borde=16, color=ORO))
-    return Plano(uid, dur, esc.Capas(fondo), actores=[(rod, enc)], delante=tiara + manos_ + destello(1.2, "#fffbe0", 0.55),
+    return Plano(uid, dur, esc.Capas(fondo), actores=[(rod, enc)], delante=tiara + destello(1.2, "#fffbe0", 0.55),
                  detras=anim("translate", [0, 1.4, 2.0], ["260 0", "260 0", "0 0"], dur, cetro),
                  atmosfera=atm.polvo(27, 44, "#fffbe0", 200, 1300, 0.95), vineta=0.55, t_foto=2.3)
 
@@ -1236,8 +1260,8 @@ def S017():
     er = Encuadre(742, 1180, 0.9)
     ts, pos, ang = [], [], []
     for t, est in ez.estados():
-        q = ee.punto(ez.esqueleto(est).marca("mano_b"))
         e_ = ez.esqueleto(est)
+        q = ee.punto(e_.marca("mano_b"))
         c = ee.punto(e_.xy(e_.brazos3["b"][1]))
         ts.append(t)
         pos.append(f"{f(q[0])} {f(q[1])}")
@@ -1258,9 +1282,9 @@ def S018():
     fondo = (r(esc.X0, -200, esc.X1 - esc.X0, H + 300, "#24344e")
              + atm.brillo(uid + "a", 512, 620, 600, 600, "#ffc070", 0.6))
     quieto = POSES["de_pie"]
-    familia = (figura(GIOVANNI, quieto, 190, 1010, 0.82, uid + "g", 14, "feliz")
-               + figura(FEDERICO, quieto, 850, 1010, 0.78, uid + "f", -14, "feliz")
-               + figura(PETRUCCIO, quieto, 700, 1030, 0.55, uid + "p", -10, "feliz"))
+    familia = (figura(GIOVANNI, quieto, 196, 900, 0.82, uid + "g", 14, "feliz")
+               + figura(FEDERICO, quieto, 830, 880, 0.78, uid + "f", -14, "feliz")
+               + figura(PETRUCCIO, quieto, 866, 1150, 0.55, uid + "p", -10, "feliz"))
     familia = silueta(familia, uid + "s", "#ffd9a0", 0.85, 0.55)
     recuerdo = se_va(anim("translate", [0, dur], ["0 0", "0 -90"], dur, familia, "0.4 0 0.8 0.6"), 2.0, 1.8)
     base = POSES["de_pie"]
@@ -1269,7 +1293,7 @@ def S018():
         (0.3, {}), (1.1, {"expresion": "tristeza", "mirada": (0, 0.4), "pose": base.con(cabeza_baja=8)}),
         (2.0, {"expresion": cerrados, "pose": base.con(cabeza_baja=14, cabeza_ladeo=4)}),
         (3.1, {}), (3.8, {"expresion": "neutral", "mirada": (0, 0), "pose": base.con(cabeza_baja=0)})])
-    enc = encuadrar("primer", ez.esqueleto(), x=512, ajuste=0.68, dy=420)
+    enc = encuadrar("primer", ez.esqueleto(), x=512, ajuste=0.64, dy=500)
     cuerpo = zoom(actor_suelto(uid, 0, ez, enc, dur), 512, 850, [0, dur], [1.0, 1.1], dur, "0.3 0.1 0.6 1")
     return Plano(uid, dur, esc.Capas(fondo, recuerdo, ""), actores=[(cuerpo, None)],
                  atmosfera=atm.polvo(31, 40, "#ffd9a0", 200, 1300, 0.85), vineta=0.7, t_foto=1.5)
@@ -1284,8 +1308,8 @@ def S019():
     rod = Actor(PAPA, suplica, Vista(giro=-14, picado=14), "miedo", (-0.5, -0.6), claves=[
         (1.0, {}), (1.7, {"mirada": (-0.3, -0.7), "expresion": "tristeza"}), (2.6, {"expresion": "sorpresa"})])
     er = Encuadre(610, 1190, 1.02)
-    ez = Actor(ASESINO, POSES["de_pie"], Vista(giro=162), "neutral", luz=-1, parpadeos=(), penumbra=0.42)
-    ee = Encuadre(170, 1900, 1.85)
+    ez = Actor(ASESINO, POSES["de_pie"], Vista(giro=152), "neutral", luz=-1, parpadeos=(), penumbra=0.12)
+    ee = Encuadre(225, 1690, 1.42)
     brazo = guantelete(uid, 290, 1150, 26, 0.72, dur, t=0.25, retrae=2.3)
     brazo = anim("translate", [0, 0.3, 1.8, 2.6], ["-40 80", "0 0", "0 0", "-20 50"], dur, brazo, SUAVE)
     return Plano(uid, dur, esc.Capas(fondo, medio, ""), detras=sombra(610, 1196, 180) + atm.brillo(uid + "f", 610, 860, 330, 420, "#fff0c0", 0.4),

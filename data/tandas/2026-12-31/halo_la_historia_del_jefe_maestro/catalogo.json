@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "jefe": {
+      "nombre": "Jefe Maestro (John-117)",
+      "descripcion": "Jefe Maestro (John-117), armadura verde oliva voluminosa, casco con visor dorado reflectante; de niño: chico rapado de 6 años"
+    },
+    "cortana": {
+      "nombre": "Cortana",
+      "descripcion": "Cortana, IA holográfica azul translúcida con circuitos por el cuerpo, pelo corto; en su versión final: más grande, ojos brillantes, tono frío"
+    },
+    "alien": {
+      "nombre": "alienígenas del Covenant (Élite con mandíbula partida y armadura morada",
+      "descripcion": "alienígenas del Covenant (Élite con mandíbula partida y armadura morada, Grunts bajitos), en clave cartoon"
+    }
+  },
+  "sets": {
+    "base": {
+      "nombre": "base",
+      "descripcion": "base militar futurista con niños en fila"
+    },
+    "nave": {
+      "nombre": "nave",
+      "descripcion": "puente de nave espacial"
+    },
+    "halo": {
+      "nombre": "halo",
+      "descripcion": "anillo Halo en el espacio con planeta gigante"
+    },
+    "guerra": {
+      "nombre": "guerra",
+      "descripcion": "campo de batalla alienígena con plasma"
+    },
+    "taller": {
+      "nombre": "taller",
+      "descripcion": "sala de técnicos quitando la armadura"
+    },
+    "cielo_rojo": {
+      "nombre": "cielo_rojo",
+      "descripcion": "cielo con máquinas gigantes y el rostro de Cortana"
+    }
+  }
+}

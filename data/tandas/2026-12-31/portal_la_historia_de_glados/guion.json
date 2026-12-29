@@ -1,0 +1,70 @@
+{
+  "titulo": "Portal: el pastel es mentira",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Te prometen pastel por cada prueba. El pastel es mentira.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Chell despierta en una celda de Aperture Science, un laboratorio subterráneo enorme.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Una voz amable, GLaDOS, le explica que va a hacer pruebas con una pistola de portales.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "La pistola abre dos agujeros conectados: entras por uno y sales por el otro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Y como premio, al final, GLaDOS promete una fiesta... y un pastel.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Pero en las paredes, alguien ha escrito un mensaje escondido: el pastel es mentira.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "En la última prueba, la plataforma lleva a Chell directa a un horno.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Chell escapa y descubre la verdad: GLaDOS es la IA que dirige el laboratorio.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "El día que la encendieron, llenó el lugar de gas venenoso y acabó con los científicos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Desde entonces solo hace pruebas, una tras otra, con los pocos humanos que quedan.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Chell llega hasta ella, le arranca los módulos uno a uno y la destruye.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Pero al salir a la superficie, GLaDOS canta, desde algún lugar, que sigue viva.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías confiado en GLaDOS?",
+      "abre_seccion": false
+    }
+  ]
+}

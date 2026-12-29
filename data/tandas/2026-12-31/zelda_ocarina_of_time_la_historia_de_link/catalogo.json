@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "link": {
+      "nombre": "Link",
+      "descripcion": "Link, de niño (10 años) y de adulto, túnica verde con gorro verde largo, pelo rubio, orejas puntiagudas, escudo y espada; la ocarina azul"
+    },
+    "zelda": {
+      "nombre": "princesa Zelda",
+      "descripcion": "princesa Zelda, niña de vestido rosa y blanco con tocado; de adulta, vestido real"
+    },
+    "sheik": {
+      "nombre": "Sheik",
+      "descripcion": "Sheik, guerrero ninja con traje azul ajustado, turbante blanco y bufanda que tapa la boca, ojo rojo visible"
+    },
+    "ganondorf": {
+      "nombre": "Ganondorf",
+      "descripcion": "Ganondorf, hombre enorme de piel oscura verdosa, pelo rojo fuego, armadura negra y capa"
+    },
+    "arbol_deku": {
+      "nombre": "Árbol Deku",
+      "descripcion": "Árbol Deku, árbol gigante con cara amable"
+    },
+    "navi": {
+      "nombre": "Navi",
+      "descripcion": "Navi, hada azul brillante con alas"
+    }
+  },
+  "sets": {
+    "bosque": {
+      "nombre": "bosque",
+      "descripcion": "bosque Kokiri con casas en troncos"
+    },
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "jardín del castillo de Hyrule"
+    },
+    "templo_tiempo": {
+      "nombre": "templo_tiempo",
+      "descripcion": "Templo del Tiempo con la espada en el pedestal y luz"
+    },
+    "ruinas": {
+      "nombre": "ruinas",
+      "descripcion": "ciudad del castillo en ruinas bajo cielo rojo"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre de Ganon entre tormenta"
+    }
+  }
+}

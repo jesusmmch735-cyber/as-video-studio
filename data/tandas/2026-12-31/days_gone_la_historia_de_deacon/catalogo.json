@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "deacon": {
+      "nombre": "Deacon St. John",
+      "descripcion": "Deacon St. John, motero, barba castaña, gorra de béisbol hacia atrás, chaleco de cuero con parche, chaqueta vaquera"
+    },
+    "sarah": {
+      "nombre": "Sarah Whitaker",
+      "descripcion": "Sarah Whitaker, pelo castaño a media melena, científica con bata en la segunda parte"
+    },
+    "boozer": {
+      "nombre": "Boozer",
+      "descripcion": "Boozer, amigo de Deacon, barba larga, gorro de lana, chaleco de motero"
+    },
+    "coronel": {
+      "nombre": "coronel de la milicia",
+      "descripcion": "coronel de la milicia, uniforme militar, gorra, cara dura"
+    },
+    "freaker": {
+      "nombre": "infectados («engendros») en clave cartoon",
+      "descripcion": "infectados («engendros») en clave cartoon, piel gris y ojos blancos, en horda (no gore)"
+    }
+  },
+  "sets": {
+    "ciudad_caos": {
+      "nombre": "ciudad_caos",
+      "descripcion": "ciudad en caos la noche del brote con helicóptero"
+    },
+    "carretera": {
+      "nombre": "carretera",
+      "descripcion": "carretera de Oregón entre pinos con moto"
+    },
+    "campamento": {
+      "nombre": "campamento",
+      "descripcion": "campamento de supervivientes con alambradas"
+    },
+    "base_milicia": {
+      "nombre": "base_milicia",
+      "descripcion": "base militar de la milicia en una presa"
+    },
+    "atardecer": {
+      "nombre": "atardecer",
+      "descripcion": "camino al atardecer con dos en moto"
+    }
+  }
+}
