@@ -1,0 +1,70 @@
+{
+  "titulo": "Silent Hill 2: la carta de Mary",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "James Sunderland recibió una carta de su esposa muerta.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Mary murió de una enfermedad hace tres años. Pero la carta dice: te espero en nuestro lugar especial, en Silent Hill.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "James viaja al pueblo y lo encuentra vacío, cubierto de niebla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Y lleno de criaturas deformes que salen de la niebla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Lo persigue un monstruo enorme con un casco de pirámide, que no lo deja en paz.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Conoce a María, una mujer idéntica a Mary, pero distinta: atrevida y coqueta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Y María muere una y otra vez delante de él, y vuelve a aparecer.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "En un hotel junto al lago, James encuentra una cinta de vídeo de su último viaje con Mary.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y ve la verdad: Mary no murió de la enfermedad. Fue James quien acabó con su vida.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Ella sufría, él estaba agotado, y no pudo soportarlo más.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "El pueblo, la niebla y los monstruos son su culpa hecha carne. Silent Hill lo llamó para castigarlo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Al final, James lee la última carta de Mary: ella lo perdonaba.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú te habrías perdonado?",
+      "abre_seccion": false
+    }
+  ]
+}

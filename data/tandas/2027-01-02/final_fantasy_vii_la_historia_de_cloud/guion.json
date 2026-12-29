@@ -1,0 +1,70 @@
+{
+  "titulo": "Final Fantasy VII: la historia de Cloud",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Cloud Strife vivía recuerdos que no eran suyos.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Cloud es un mercenario que dice haber sido de Soldado, la élite del ejército de la empresa Shinra.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Se une a Avalancha, que lucha contra Shinra porque le está robando la energía al planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Conoce a Aerith, una florista que es la última de un pueblo antiguo, los Cetra.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Y reaparece Sefirot, el mayor héroe de Soldado, que años atrás quemó el pueblo natal de Cloud.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Sefirot descubrió que lo crearon en un laboratorio con células de un ser alienígena, y enloqueció.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Ahora quiere herir al planeta con un meteorito, para convertirse en un dios.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "En un templo antiguo, Aerith reza para invocar la magia que puede salvar el planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y Sefirot baja del cielo y la atraviesa con su espada, delante de Cloud.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Después, Cloud descubre la verdad: nunca fue de Soldado. Esos recuerdos eran de su amigo Zack.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Con la ayuda de su amiga Tifa, recupera quién es de verdad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Y derrota a Sefirot, mientras la oración de Aerith detiene el meteorito.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú sabías que Cloud nunca fue de Soldado?",
+      "abre_seccion": false
+    }
+  ]
+}

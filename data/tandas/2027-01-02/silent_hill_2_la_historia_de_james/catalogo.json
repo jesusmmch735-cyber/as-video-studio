@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "james": {
+      "nombre": "James Sunderland",
+      "descripcion": "James Sunderland, hombre de 30 años, pelo rubio oscuro corto, chaqueta militar verde oliva, camisa blanca, cara cansada"
+    },
+    "mary": {
+      "nombre": "Mary",
+      "descripcion": "Mary, esposa de James, pelo castaño corto, vestido sencillo; enferma en la cama del hospital en el recuerdo (pálida, sin heridas)"
+    },
+    "maria": {
+      "nombre": "María",
+      "descripcion": "María, idéntica a Mary pero con pelo rubio con mechas, top rosa y falda corta, tatuaje de mariposa, actitud coqueta"
+    },
+    "piramide": {
+      "nombre": "monstruo enorme con un casco triangular de metal oxidado y una espada gigante (cartoon",
+      "descripcion": "monstruo enorme con un casco triangular de metal oxidado y una espada gigante (cartoon, sin gore)"
+    },
+    "criatura": {
+      "nombre": "criaturas deformes sin cara envueltas en piel tirante",
+      "descripcion": "criaturas deformes sin cara envueltas en piel tirante, en clave cartoon"
+    }
+  },
+  "sets": {
+    "coche": {
+      "nombre": "coche",
+      "descripcion": "coche aparcado en un mirador sobre el lago con niebla"
+    },
+    "pueblo_niebla": {
+      "nombre": "pueblo_niebla",
+      "descripcion": "calle de Silent Hill vacía cubierta de niebla espesa"
+    },
+    "apartamentos": {
+      "nombre": "apartamentos",
+      "descripcion": "pasillo de apartamentos oxidado y oscuro"
+    },
+    "hotel": {
+      "nombre": "hotel",
+      "descripcion": "habitación de hotel junto al lago con televisor antiguo"
+    },
+    "hospital": {
+      "nombre": "hospital",
+      "descripcion": "habitación de hospital con luz blanca"
+    },
+    "lago": {
+      "nombre": "lago",
+      "descripcion": "muelle del lago Toluca al amanecer"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "isaac": {
+      "nombre": "Isaac Clarke",
+      "descripcion": "Isaac Clarke, ingeniero espacial con traje de minero voluminoso y casco con visor de rejilla iluminado en azul, columna de luz verde en la espalda (vida); sin casco: pelo corto castaño, barba corta"
+    },
+    "nicole": {
+      "nombre": "Nicole",
+      "descripcion": "Nicole, médica de pelo castaño recogido, uniforme médico, en pantalla de vídeo holográfica; como alucinación, translúcida"
+    },
+    "necromorfo": {
+      "nombre": "necromorfos en clave cartoon: piel pálida",
+      "descripcion": "necromorfos en clave cartoon: piel pálida, brazos con cuchillas, sin sangre"
+    },
+    "efigie": {
+      "nombre": "la Efigie",
+      "descripcion": "la Efigie, obelisco alienígena retorcido rojo y negro con runas brillantes"
+    }
+  },
+  "sets": {
+    "espacio": {
+      "nombre": "espacio",
+      "descripcion": "nave minera gigante Ishimura sobre un planeta partido"
+    },
+    "pasillo": {
+      "nombre": "pasillo",
+      "descripcion": "pasillo oscuro de nave con luces parpadeantes"
+    },
+    "puente": {
+      "nombre": "puente",
+      "descripcion": "puente de mando vacío con pantallas"
+    },
+    "planeta": {
+      "nombre": "planeta",
+      "descripcion": "superficie roja del planeta con la Efigie en su pedestal"
+    },
+    "lanzadera": {
+      "nombre": "lanzadera",
+      "descripcion": "cabina de una nave pequeña en el espacio"
+    }
+  }
+}

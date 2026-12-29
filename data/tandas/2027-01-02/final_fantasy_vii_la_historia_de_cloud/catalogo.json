@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "cloud": {
+      "nombre": "Cloud Strife",
+      "descripcion": "Cloud Strife, joven rubio con pelo en puntas exageradas, ojos azules brillantes, uniforme morado oscuro sin mangas con hombrera, espada gigante a la espalda"
+    },
+    "aerith": {
+      "nombre": "Aerith",
+      "descripcion": "Aerith, pelo castaño trenzado con lazo rosa, vestido rosa largo con chaqueta roja corta, cesta de flores, sonrisa dulce"
+    },
+    "sefirot": {
+      "nombre": "Sefirot",
+      "descripcion": "Sefirot, hombre alto de pelo plateado larguísimo, abrigo negro largo, espada katana larguísima, ojos verdes de serpiente, un ala negra"
+    },
+    "tifa": {
+      "nombre": "Tifa",
+      "descripcion": "Tifa, pelo negro largo, camiseta blanca de tirantes, falda negra, guantes de pelea"
+    },
+    "zack": {
+      "nombre": "Zack",
+      "descripcion": "Zack, pelo negro en puntas, sonrisa, uniforme de Soldado y la misma espada gigante (en recuerdos)"
+    },
+    "barret": {
+      "nombre": "Barret",
+      "descripcion": "Barret, hombretón con brazo-ametralladora, chaleco, líder de Avalancha"
+    }
+  },
+  "sets": {
+    "midgar": {
+      "nombre": "midgar",
+      "descripcion": "ciudad industrial de Midgar con reactores verdes de noche"
+    },
+    "iglesia": {
+      "nombre": "iglesia",
+      "descripcion": "iglesia en ruinas con flores amarillas"
+    },
+    "nibelheim": {
+      "nombre": "nibelheim",
+      "descripcion": "pueblo de montaña en llamas"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio con tubos verdes"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "Ciudad Olvidada, templo de cristal azul con un altar en el agua"
+    },
+    "meteorito": {
+      "nombre": "meteorito",
+      "descripcion": "cielo rojo con un meteorito gigante sobre la ciudad"
+    }
+  }
+}

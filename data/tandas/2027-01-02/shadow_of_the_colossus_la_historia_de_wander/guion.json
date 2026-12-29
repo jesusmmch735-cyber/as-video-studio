@@ -1,0 +1,70 @@
+{
+  "titulo": "Shadow of the Colossus: la historia de Wander",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Wander mató a dieciséis gigantes para salvar a una chica, y se volvió el monstruo.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Wander llega a una tierra prohibida a caballo, con el cuerpo de una joven, Mono.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "En un templo, una voz misteriosa, Dormin, le hace una promesa: puede devolverle la vida.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "El precio: matar a los dieciséis colosos, gigantes de piedra que viven en esas tierras.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Wander solo tiene una espada, un arco y su caballo, Agro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Escala a cada coloso como una montaña, y le clava la espada en su punto débil.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Pero cada coloso que cae suelta unas sombras negras que se le meten en el cuerpo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Con cada victoria, Wander está más pálido y con la mirada más vacía.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Camino del último, pierde a Agro, que cae a un abismo para salvarlo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Cuando cae el último coloso, llegan unos guerreros: su pueblo, que lo venía siguiendo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Y descubren la verdad: los colosos encerraban a Dormin, un demonio. Wander lo ha liberado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Dormin se apodera del cuerpo de Wander. Lo encierran para siempre. Y Mono despierta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías pagado ese precio?",
+      "abre_seccion": false
+    }
+  ]
+}

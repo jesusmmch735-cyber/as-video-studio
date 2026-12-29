@@ -1,0 +1,70 @@
+{
+  "titulo": "Dead Space: la historia de Isaac Clarke",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Isaac Clarke cruzó el espacio para salvar a su novia, y ella ya no estaba.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Isaac es ingeniero. Lo mandan a reparar la Ishimura, una nave minera gigante que dejó de responder.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "A bordo trabaja su novia, Nicole, que le había mandado un mensaje de vídeo llorando.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Al llegar, la nave está vacía, y llena de necromorfos: tripulantes transformados en monstruos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Isaac pelea cortándoles las extremidades con sus herramientas de minero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Descubre el origen: un artefacto alienígena, la Efigie, que la tripulación sacó de un planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Durante todo el viaje, Nicole se le aparece y lo guía para devolver la Efigie al planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Isaac lo consigue, y frena la plaga.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Entonces ve el mensaje completo: no pedía ayuda, se despedía. Nicole murió antes de que él llegara.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "La Nicole que lo guiaba era una alucinación de la Efigie, que lo usó para volver al planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Isaac escapa solo, en una nave pequeña.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Se quita el casco, respira, y un monstruo con la cara de Nicole se le lanza encima.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías ido a buscarla?",
+      "abre_seccion": false
+    }
+  ]
+}

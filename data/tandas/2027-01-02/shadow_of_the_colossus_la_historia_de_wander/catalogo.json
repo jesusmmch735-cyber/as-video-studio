@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "wander": {
+      "nombre": "Wander",
+      "descripcion": "Wander, joven delgado de pelo castaño revuelto, túnica marrón clara con pantalón, espada que refleja la luz; se va oscureciendo (piel gris, ojeras, pelo más negro, pequeños cuernos al final)"
+    },
+    "mono": {
+      "nombre": "Mono",
+      "descripcion": "Mono, joven de pelo negro corto, vestido blanco largo, dormida sobre el altar"
+    },
+    "agro": {
+      "nombre": "Agro",
+      "descripcion": "Agro, yegua negra de crin larga, leal"
+    },
+    "dormin": {
+      "nombre": "Dormin",
+      "descripcion": "Dormin, voz de luz desde el techo del templo; al final, una sombra gigante con cuernos"
+    },
+    "emon": {
+      "nombre": "Lord Emon",
+      "descripcion": "Lord Emon, chamán con máscara y túnica, con guerreros detrás"
+    },
+    "coloso": {
+      "nombre": "colosos gigantes de piedra cubiertos de pelo",
+      "descripcion": "colosos gigantes de piedra cubiertos de pelo, con runas que brillan en sus puntos débiles"
+    }
+  },
+  "sets": {
+    "puente": {
+      "nombre": "puente",
+      "descripcion": "puente de piedra interminable hacia la tierra prohibida"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "templo enorme con altar y rayo de luz cenital"
+    },
+    "llanura": {
+      "nombre": "llanura",
+      "descripcion": "llanura verde inmensa con niebla"
+    },
+    "desierto": {
+      "nombre": "desierto",
+      "descripcion": "desierto con un coloso gigante"
+    },
+    "abismo": {
+      "nombre": "abismo",
+      "descripcion": "puente roto sobre un abismo"
+    },
+    "templo_final": {
+      "nombre": "templo_final",
+      "descripcion": "templo con estanque y sombras"
+    }
+  }
+}

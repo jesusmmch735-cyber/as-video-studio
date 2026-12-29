@@ -1,0 +1,16 @@
+{
+  "nombre": "life_is_strange_la_historia_de_max",
+  "voz": {
+    "voz_id": "es-MX-JorgeNeural",
+    "velocidad": "fast",
+    "hueco_minimo": 0.4
+  },
+  "planos": {
+    "min_s": 2.5,
+    "max_s": 4.5
+  },
+  "brief": {
+    "duracion_objetivo_s": 55,
+    "instrucciones": "Short vertical viral, un plano por latido."
+  }
+}

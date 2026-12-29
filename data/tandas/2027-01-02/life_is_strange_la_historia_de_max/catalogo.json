@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "max": {
+      "nombre": "Max Caulfield",
+      "descripcion": "Max Caulfield, chica de 18 años, pelo castaño a la altura del hombro, pecas, camiseta con dibujo, chaqueta gris con capucha, cámara instantánea"
+    },
+    "chloe": {
+      "nombre": "Chloe Price",
+      "descripcion": "Chloe Price, pelo corto azul, gorro negro, chaqueta, tatuajes en el brazo, actitud rebelde, sonrisa pícara"
+    },
+    "rachel": {
+      "nombre": "Rachel Amber",
+      "descripcion": "Rachel Amber, rubia, sonrisa, pendiente de pluma (solo en carteles de desaparecida)"
+    },
+    "jefferson": {
+      "nombre": "profesor Jefferson",
+      "descripcion": "profesor Jefferson, gafas de pasta, barba de días, chaqueta elegante, sonrisa falsa"
+    },
+    "nathan": {
+      "nombre": "Nathan",
+      "descripcion": "Nathan, chico rico con chaqueta roja, pistola temblorosa"
+    }
+  },
+  "sets": {
+    "aula": {
+      "nombre": "aula",
+      "descripcion": "aula de fotografía con fotos en la pared"
+    },
+    "bano": {
+      "nombre": "bano",
+      "descripcion": "baño del instituto con azulejos y una mariposa azul"
+    },
+    "faro": {
+      "nombre": "faro",
+      "descripcion": "faro en el acantilado frente al mar"
+    },
+    "pueblo": {
+      "nombre": "pueblo",
+      "descripcion": "pueblo costero de Arcadia Bay"
+    },
+    "tormenta": {
+      "nombre": "tormenta",
+      "descripcion": "tornado gigante sobre el pueblo visto desde el faro"
+    },
+    "camion": {
+      "nombre": "camion",
+      "descripcion": "camioneta de Chloe por dentro"
+    }
+  }
+}
