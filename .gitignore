@@ -49,3 +49,4 @@ por_subir/
 data/ilustraciones/
 .DS_Store
 data/tandas/**/*.log
+data/tandas/**/qa.png
