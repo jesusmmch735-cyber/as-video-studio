@@ -24,9 +24,11 @@ import io
 import json
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from types import SimpleNamespace
 from unittest import mock
@@ -54,6 +56,7 @@ import p8_render  # noqa: E402
 import presets_canal  # noqa: E402
 import presets_light  # noqa: E402
 import recetas  # noqa: E402
+import transiciones  # noqa: E402
 
 FALLOS = []
 
@@ -460,6 +463,158 @@ def prueba_material_escrito():
           "y la barra ya no dice «Extrayendo el vídeo»")
 
 
+# -------------------------------------------- el navegador que se cae o se calla
+
+def _tarea_de_prueba(nombre, sid, frames=14, transicion=None):
+    """Un plano pequeno pero completo: zoom, capa animada y, si se pide, corte."""
+    base = os.path.join(CARPETA, "caidas", nombre)
+    hyper = os.path.join(base, "hyper.png")
+    os.makedirs(base, exist_ok=True)
+    lienzo = Image.new("RGB", (480, 270), "navy")
+    for x in range(0, 480, 24):
+        lienzo.paste((200, 170, 60), (x, 0, x + 8, 270))
+    lienzo.save(hyper)
+    capa = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">'
+            '<circle cx="40" cy="135" r="30" fill="red">'
+            '<animate attributeName="cx" from="40" to="440" dur="1s" '
+            'fill="freeze"/></circle></svg>')
+    anterior = corte = pagina = None
+    if transicion:
+        anterior = _png(os.path.join(base, "anterior.png"), "green", (320, 180))
+        corte = {"tipo": transicion, "shader": transiciones.frag_de(transicion),
+                 "duracion": 0.5}
+        pagina = transiciones.pagina(os.path.join(base, "transicion.html"),
+                                     320, 180)
+    return {"id": sid, "escena": {"id": sid, "t_in": 0.0, "t_out": frames / 12.0},
+            "mov": {"ventana_ini": [0.0, 0.0, 1.0, 1.0],
+                    "ventana_fin": [0.2, 0.2, 0.6, 0.6],
+                    "hyperframe_px": [480, 270]},
+            "capa": capa, "hyper": hyper, "frames": frames, "fps": 12,
+            "resolucion": [320, 180], "calidad": "baja",
+            "carpeta": os.path.join(base, "frames", sid),
+            "clip": os.path.join(base, f"{sid}.mp4"),
+            "ultimo": os.path.join(base, f"{sid}.png"), "desde": 0,
+            "anterior": anterior, "previo": "S000" if anterior else None,
+            "corte": corte or {}, "pagina_trans": pagina,
+            "conservar_frames": True}
+
+
+def _pixeles(tarea):
+    salida = []
+    for numero in range(tarea["frames"]):
+        ruta = os.path.join(tarea["carpeta"], f"f{numero + 1:05d}.png")
+        with Image.open(ruta) as imagen:
+            salida.append(imagen.convert("RGB").tobytes())
+    return salida
+
+
+def _con_averia(tarea, en_captura, senal, siempre=False):
+    """Renderiza mandando `senal` al Chrome justo antes de esa captura."""
+    original = p8_render.Navegador.capturar
+    cuenta, navegadores = [0], set()
+
+    def capturar(navegador, destino):
+        cuenta[0] += 1
+        navegadores.add(navegador.proceso.pid)
+        if cuenta[0] == en_captura or (siempre and cuenta[0] % en_captura == 0):
+            os.kill(navegador.proceso.pid, senal)
+        return original(navegador, destino)
+
+    with mock.patch.object(p8_render.Navegador, "capturar", capturar):
+        fichas = p8_render.correr_lote([tarea])
+    return fichas, navegadores
+
+
+def prueba_navegador_caido():
+    seccion("10] el navegador que se cae o se calla a mitad de un plano")
+    try:
+        medios.edge()
+    except Exception:                                          # noqa: BLE001
+        print("  (sin navegador en esta maquina: no se prueba)")
+        return
+    if os.name == "nt":
+        print("  (las averias se provocan con senales: no se prueba en Windows)")
+        return
+
+    limpio = _tarea_de_prueba("limpio", "S001", transicion="fundido")
+    p8_render.correr_lote([limpio])
+    referencia = _pixeles(limpio)
+    comprobar(len(set(referencia)) > 5, "el plano de prueba se mueve de verdad")
+
+    for nombre, captura, senal, que in (
+            ("muerto", 8, signal.SIGKILL, "Chrome muerto en la captura 8"),
+            ("colgado", 8, signal.SIGSTOP, "Chrome colgado en la captura 8"),
+            ("corte", 17, signal.SIGKILL, "Chrome muerto durante la transicion")):
+        tarea = _tarea_de_prueba(nombre, "S001", transicion="fundido")
+        with mock.patch.object(p8_render, "PLAZO_CDP_S", 4.0):
+            fichas, navegadores = _con_averia(tarea, captura, senal)
+        igual(len(navegadores), 2, f"{que}: se abre un navegador nuevo")
+        igual(fichas[0]["frames"], tarea["frames"], f"{que}: el plano se completa")
+        comprobar(_pixeles(tarea) == referencia,
+                  f"{que}: los fotogramas salen identicos a los de sin averia")
+        comprobar(os.path.getsize(tarea["clip"]) > 0, f"{que}: hay clip")
+        comprobar(all(_muerto(pid) for pid in navegadores),
+                  f"{que}: no queda ningun navegador suelto")
+
+    tarea = _tarea_de_prueba("siempre", "S007")
+    try:
+        _con_averia(tarea, 3, signal.SIGKILL, siempre=True)
+        comprobar(False, "un plano que siempre tumba el navegador tiene que fallar")
+    except RuntimeError as fallo:
+        comprobar("S007" in str(fallo) and "4 veces" in str(fallo),
+                  "tras los reintentos se rinde nombrando el plano")
+
+
+def _muerto(pid):
+    try:
+        os.kill(pid, 0)
+    except OSError:
+        return True
+    return False
+
+
+def prueba_lote_mudo():
+    seccion("11] el lote que deja de avanzar")
+    if os.name == "nt":
+        print("  (se provoca con senales: no se prueba en Windows)")
+        return
+    try:
+        medios.edge()
+    except Exception:                                          # noqa: BLE001
+        print("  (sin navegador en esta maquina: no se prueba)")
+        return
+    tareas = [_tarea_de_prueba("mudo", sid, frames=30) for sid in ("S001", "S002")]
+    trabajo = os.path.join(CARPETA, "caidas", "mudo")
+    parados, hijos = [], []
+
+    def parar_un_lote():
+        # se congela el PRIMER proceso de lote en cuanto lleva unos fotogramas
+        limite = time.time() + 60
+        while time.time() < limite:
+            if os.path.exists(os.path.join(tareas[0]["carpeta"], "f00005.png")):
+                for pid in p8_render._descendientes(os.getpid()):
+                    orden = subprocess.run(["ps", "-o", "command=", "-p", str(pid)],
+                                           capture_output=True, text=True).stdout
+                    if "lote00.json" in orden:
+                        hijos.extend(p8_render._descendientes(pid))
+                        os.kill(pid, signal.SIGSTOP)
+                        parados.append(pid)
+                        return
+            time.sleep(0.05)
+
+    averia = threading.Thread(target=parar_un_lote, daemon=True)
+    averia.start()
+    with mock.patch.object(p8_render, "SILENCIO_LOTE_S", 8.0), \
+            mock.patch.object(p8_render, "PLAZO_CDP_S", 4.0):
+        fichas = p8_render._correr_lotes_en_procesos(
+            [[tareas[0]], [tareas[1]]], trabajo, lambda *a: None, 2)
+    averia.join(timeout=5)
+    comprobar(bool(parados), "se llego a congelar un lote a mitad de plano")
+    igual(sorted(fichas), ["S001", "S002"], "el padre lo relanza y salen los dos")
+    comprobar(all(_muerto(pid) for pid in parados + hijos),
+              "y del lote congelado no queda ni su navegador")
+
+
 def main():
     try:
         prueba_motor_sin_adjuntos()
@@ -471,6 +626,8 @@ def main():
         prueba_previa()
         prueba_lotes()
         prueba_material_escrito()
+        prueba_navegador_caido()
+        prueba_lote_mudo()
     finally:
         shutil.rmtree(CARPETA, ignore_errors=True)
     print()

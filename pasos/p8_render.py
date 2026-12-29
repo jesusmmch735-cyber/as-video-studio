@@ -34,6 +34,7 @@ import json
 import math
 import os
 import shutil
+import signal
 import socket
 import subprocess
 import sys
@@ -132,7 +133,114 @@ def _con_defectos(params):
     return p
 
 
+# ---------------------------------------------------------------- plazos
+
+def _segundos_de(variable, defecto):
+    """Un plazo en segundos sacado del entorno; lo ilegible o <= 0 no cuenta."""
+    try:
+        valor = float(os.environ.get(variable) or 0)
+    except ValueError:
+        return float(defecto)
+    return valor if valor > 0 else float(defecto)
+
+
+#: Lo mas que puede tardar UNA llamada al navegador. Sin tope, un Chrome que
+#: deja de contestar tiene al lote esperando para siempre con 0 % de CPU (visto
+#: en un Mac de 8 GB: 26 minutos parado en el fotograma 17). Holgado a
+#: proposito: una captura en una maquina lenta y con la memoria justa tarda
+#: segundos, no un minuto.
+PLAZO_CDP_S = _segundos_de("ESTUDIO_CDP_PLAZO_S", 60)
+
+#: Cuantas veces se vuelve a empezar un plano con un navegador nuevo.
+REINTENTOS_PLANO = 3
+
+#: Cuanto puede estar un lote sin dar señales antes de que el padre lo mate, y
+#: cuantas veces lo relanza. Es la red por si lo que se atasca no es una llamada
+#: al navegador, que ya tiene su plazo.
+SILENCIO_LOTE_S = _segundos_de("ESTUDIO_LOTE_SILENCIO_S", 600)
+RELANZAMIENTOS_LOTE = 2
+
+#: El fichero donde un proceso de lote deja sus señales. None cuando no hay
+#: padre vigilando (un solo plano, en fila).
+_LATIDO = None
+
+
+def _latir(margen=0):
+    """Dice al padre que este lote sigue avanzando.
+
+    `margen` es el silencio extra que hay que perdonar a lo que viene: ffmpeg
+    puede codificar un plano largo durante muchos minutos sin decir nada.
+    """
+    if _LATIDO:
+        try:
+            medios.escribir_texto(_LATIDO, str(int(margen)))
+        except OSError:
+            pass          # sin señal el peor caso es un relanzamiento de mas
+
+
+def _descendientes(pid):
+    """Los PID de los hijos, nietos... de un proceso (Linux y Mac)."""
+    try:
+        listado = subprocess.run(["ps", "-axo", "pid=,ppid="], capture_output=True,
+                                 text=True, timeout=15).stdout
+    except Exception:                                         # noqa: BLE001
+        return []
+    hijos = {}
+    for linea in listado.splitlines():
+        partes = linea.split()
+        if len(partes) == 2:
+            hijos.setdefault(int(partes[1]), []).append(int(partes[0]))
+    salida, cola = [], [int(pid)]
+    while cola:
+        for hijo in hijos.get(cola.pop(), []):
+            salida.append(hijo)
+            cola.append(hijo)
+    return salida
+
+
+def _matar_arbol(proceso, gracia=10):
+    """Cierra un proceso Y TODOS SUS HIJOS.
+
+    Primero se le pide salir y, pase lo que pase, a lo que quede se le mata: un
+    navegador colgado no atiende a la peticion y sus renderizadores se quedarian
+    ocupando memoria. La lista de hijos se toma ANTES, porque al morir el padre
+    dejan de colgar de el y ya no hay forma de saber cuales eran.
+    """
+    hijos = []
+    if proceso.poll() is None:
+        if os.name == "nt":
+            try:
+                subprocess.run(["taskkill", "/PID", str(proceso.pid), "/T", "/F"],
+                               capture_output=True, timeout=15, **medios.SIN_VENTANA)
+            except Exception:                                 # noqa: BLE001
+                pass
+        else:
+            hijos = _descendientes(proceso.pid)
+        proceso.terminate()
+        try:
+            proceso.wait(timeout=gracia)
+        except subprocess.TimeoutExpired:
+            proceso.kill()
+            try:
+                proceso.wait(timeout=gracia)
+            except subprocess.TimeoutExpired:
+                pass
+    for pid in hijos:
+        try:
+            os.kill(pid, signal.SIGKILL)
+        except OSError:
+            pass          # ya se habia ido
+
+
 # --------------------------------------------------------------- navegador
+
+class NavegadorCaido(RuntimeError):
+    """El navegador se ha muerto o ha perdido la conexion: hay que abrir otro."""
+
+
+class NavegadorMudo(NavegadorCaido):
+    """El navegador sigue ahi pero no contesta dentro del plazo."""
+
 
 class Navegador:
     """Edge headless manejado por CDP: una pestana que se pinta y se captura."""
@@ -171,21 +279,27 @@ class Navegador:
             stdout=subprocess.DEVNULL, stderr=self._registro,
             **medios.SIN_VENTANA)
         try:
-            self.ws = websocket.create_connection(self._url_pestana(), timeout=60)
+            self.ws = websocket.create_connection(self._url_pestana(),
+                                                  timeout=PLAZO_CDP_S)
             self._id = 0
             self.rAF = True
+            self._raf_visto = False
+            # con esto el navegador avisa si se le muere la pestaña
+            self.llamar("Inspector.enable")
             self.llamar("Page.enable")
             self.llamar("Emulation.setDeviceMetricsOverride",
                         width=int(ancho), height=int(alto), deviceScaleFactor=1,
                         mobile=False)
-        except Exception:
+        except Exception as fallo:
             # UN NAVEGADOR QUE NO LLEGA A NACER TAMBIEN SE RECOGE. Sin esto,
             # cada intento fallido dejaba el proceso suelto y un perfil temporal
             # en disco -- y son DIECISEIS por tanda, asi que el sintoma de la
             # noche del 28-08 habria ido dejando carpetas de perfil cada vez.
             self.ws = None
             self.cerrar()
-            raise
+            if isinstance(fallo, NavegadorCaido):
+                raise
+            raise NavegadorCaido(str(fallo)) from fallo
 
     def _url_pestana(self, espera=30):
         """La pestana que se va a pilotar, esperando a que Edge abra el puerto.
@@ -232,15 +346,46 @@ class Navegador:
         return ("\n" + "\n".join(sueltas[-lineas:])) if sueltas else ""
 
     def llamar(self, metodo, **params):
+        """Una orden CDP y su respuesta, con plazo para el conjunto.
+
+        El plazo es de LA LLAMADA y no de cada lectura del socket: un navegador
+        atascado que siga mandando eventos renovaria el de la lectura para
+        siempre.
+        """
         self._id += 1
-        self.ws.send(json.dumps({"id": self._id, "method": metodo, "params": params}))
-        while True:
-            mensaje = json.loads(self.ws.recv())
-            if mensaje.get("id") != self._id:
-                continue                       # los eventos no interesan aqui
-            if "error" in mensaje:
-                raise RuntimeError(f"{metodo}: {mensaje['error']}")
-            return mensaje.get("result", {})
+        limite = time.monotonic() + PLAZO_CDP_S
+        mudo = f"{metodo}: el navegador no contesta en {PLAZO_CDP_S:.0f} s"
+        try:
+            self.ws.settimeout(PLAZO_CDP_S)
+            self.ws.send(json.dumps({"id": self._id, "method": metodo,
+                                     "params": params}))
+            while True:
+                resta = limite - time.monotonic()
+                if resta <= 0:
+                    raise NavegadorMudo(mudo)
+                self.ws.settimeout(resta)
+                crudo = self.ws.recv()
+                if not crudo:
+                    raise NavegadorCaido(f"{metodo}: el navegador cerro la conexion")
+                mensaje = json.loads(crudo)
+                if mensaje.get("method") == "Inspector.targetCrashed":
+                    raise NavegadorCaido(f"{metodo}: se ha caido la pestaña")
+                if mensaje.get("id") != self._id:
+                    continue                   # el resto de eventos no interesan
+                if "error" in mensaje:
+                    texto = f"{metodo}: {mensaje['error']}"
+                    # una captura que falla o una pestaña perdida se arreglan
+                    # con un navegador nuevo; lo demas es un error de verdad
+                    if (metodo == "Page.captureScreenshot"
+                            or any(p in texto.lower()
+                                   for p in ("crash", "closed", "detached"))):
+                        raise NavegadorCaido(texto)
+                    raise RuntimeError(texto)
+                return mensaje.get("result", {})
+        except (websocket.WebSocketTimeoutException, socket.timeout) as fallo:
+            raise NavegadorMudo(mudo) from fallo
+        except (websocket.WebSocketException, OSError, ValueError) as fallo:
+            raise NavegadorCaido(f"{metodo}: {type(fallo).__name__}: {fallo}") from fallo
 
     def abrir(self, ruta_html):
         url = "file:///" + os.path.abspath(ruta_html).replace("\\", "/")
@@ -252,7 +397,7 @@ class Navegador:
             if listo:
                 return
             time.sleep(0.1)
-        raise RuntimeError(f"la pagina no acabo de cargar: {ruta_html}")
+        raise NavegadorCaido(f"la pagina no acabo de cargar: {ruta_html}")
 
     def evaluar(self, expresion, esperar=False):
         resultado = self.llamar("Runtime.evaluate", expression=expresion,
@@ -275,6 +420,15 @@ class Navegador:
         try:
             self.evaluar("new Promise(r=>requestAnimationFrame("
                          "()=>requestAnimationFrame(()=>r(1))))", esperar=True)
+            self._raf_visto = True
+        except NavegadorMudo:
+            # si este navegador ya habia servido rAF, que calle ahora es un
+            # cuelgue; si no lo ha servido nunca, es que no lo da (abajo)
+            if self._raf_visto:
+                raise
+            self.rAF = False
+        except NavegadorCaido:
+            raise
         except Exception:
             # sin ventana visible el navegador puede no servir rAF; el propio
             # captureScreenshot fuerza un frame, asi que se sigue sin esperar
@@ -292,11 +446,7 @@ class Navegador:
             self.ws.close()
         except Exception:
             pass
-        self.proceso.terminate()
-        try:
-            self.proceso.wait(timeout=10)
-        except subprocess.TimeoutExpired:
-            self.proceso.kill()
+        _matar_arbol(self.proceso)
         try:
             self._registro.close()
         except Exception:
@@ -717,6 +867,7 @@ def _cocer_transicion(navegador, pagina_trans, anterior, carpeta, total, fps,
         marco = os.path.join(carpeta, f"f{indice + 1:05d}.png")
         transiciones.componer(navegador, anterior, marco, progreso,
                               corte["shader"], marco)
+        _latir()
     return cuantos
 
 
@@ -978,6 +1129,7 @@ def _esperar(ruta, desde, limite=ESPERA_ANTERIOR_S):
     while time.time() < fin:
         if _fresco(ruta, desde):
             return True
+        _latir()      # esperar al plano de antes no es estar colgado
         time.sleep(0.2)
     return _fresco(ruta, desde)
 
@@ -1033,6 +1185,7 @@ def renderizar_plano(tarea, navegador=None):
     for numero in range(total):
         navegador.pintar(numero / float(fps))
         navegador.capturar(os.path.join(carpeta, f"f{numero + 1:05d}.png"))
+        _latir()
     # El ultimo fotograma se guarda ANTES de la transicion: es el que mira el
     # plano siguiente, y lo que tiene que mirar es este plano limpio, no este
     # plano mezclado con el anterior.
@@ -1061,7 +1214,9 @@ def renderizar_plano(tarea, navegador=None):
             pintados = _cocer_transicion(navegador, tarea["pagina_trans"],
                                          anterior, carpeta, total, fps, corte)
 
+    _latir(3600)          # el plazo propio de ffmpeg en `_codificar`
     _codificar(carpeta, tarea["clip"], fps, tarea["calidad"])
+    _latir()
     medios.borrar(pagina)
     if not tarea.get("conservar_frames"):
         shutil.rmtree(carpeta, ignore_errors=True)
@@ -1073,7 +1228,7 @@ def renderizar_plano(tarea, navegador=None):
             "origen": "renderizado"}
 
 
-def correr_lote(tareas, senal_vivo=None):
+def correr_lote(tareas, senal_vivo=None, al_terminar_plano=None):
     """Un tramo de planos con UN navegador. -> [ficha por plano].
 
     Arrancar Edge cuesta medio segundo y abrir su pagina otra decima; con un
@@ -1086,20 +1241,54 @@ def correr_lote(tareas, senal_vivo=None):
     los pasaba en silencio (PENDIENTE 37). Va por FICHERO y no por stdout porque
     el padre recoge cada hijo con `communicate()`, que no devuelve nada hasta que
     el proceso termina.
+
+    SI EL NAVEGADOR SE CAE O SE CALLA, se cierra, se abre otro y el plano se
+    empieza OTRA VEZ DESDE SU PRIMER FOTOGRAMA. No desde el que fallo: la
+    pagina lleva `will-change: transform` y Chrome conserva la escala con la que
+    rasterizo al principio, asi que entrar a mitad de un zoom en un navegador
+    nuevo podria dar pixeles distintos. Desde el principio es la misma pasada
+    que sin fallo.
+
+    `al_terminar_plano` recibe las fichas hechas hasta ese momento.
     """
     if not tareas:
         return []
     ancho, alto = [int(v) for v in tareas[0]["resolucion"]]
-    navegador = Navegador(ancho, alto)
-    if senal_vivo:
-        try:
-            medios.escribir_texto(senal_vivo, "1")
-        except Exception:                                      # noqa: BLE001
-            pass          # una barra que no avanza no puede tumbar un render
+    navegador = None
+    fichas = []
     try:
-        return [renderizar_plano(tarea, navegador) for tarea in tareas]
+        for tarea in tareas:
+            for intento in range(REINTENTOS_PLANO + 1):
+                try:
+                    _latir()
+                    if navegador is None:
+                        navegador = Navegador(ancho, alto)
+                        if senal_vivo:
+                            try:
+                                medios.escribir_texto(senal_vivo, "1")
+                            except Exception:                  # noqa: BLE001
+                                pass      # una barra quieta no tumba un render
+                    fichas.append(renderizar_plano(tarea, navegador))
+                    break
+                except NavegadorCaido as fallo:
+                    if navegador is not None:
+                        navegador.cerrar()
+                        navegador = None
+                    if intento >= REINTENTOS_PLANO:
+                        raise RuntimeError(
+                            f"{tarea['id']}: el navegador ha fallado "
+                            f"{intento + 1} veces seguidas en este plano. "
+                            f"Ultimo fallo: {fallo}") from fallo
+                    print(f"[render] {tarea['id']}: navegador caido ({fallo}); "
+                          f"se abre otro y se repite el plano "
+                          f"(reintento {intento + 1} de {REINTENTOS_PLANO})",
+                          flush=True)
+            if al_terminar_plano:
+                al_terminar_plano(fichas)
+        return fichas
     finally:
-        navegador.cerrar()
+        if navegador is not None:
+            navegador.cerrar()
 
 
 #: Cada cuanto mira el padre lo que hay en disco para mover la barra. Un
@@ -1168,6 +1357,38 @@ def _vigilar_avance(dir_lotes, dir_clips, ids, cuantos_lotes, desde, avisar,
         parar.wait(LATIDO_S)
 
 
+def _esperar_lote(proceso, latido):
+    """Espera a que un lote acabe, vigilando que no se quede mudo.
+
+    -> (stderr, mudo). `communicate` por tramos: ademas de esperar, VACIA las
+    tuberias, y repetirlo tras un plazo vencido no pierde nada.
+    """
+    arranque = time.time()
+    # nunca por debajo de lo que tarda en vencer una llamada al navegador
+    limite = max(SILENCIO_LOTE_S, 2 * PLAZO_CDP_S)
+    while True:
+        try:
+            salida, error = proceso.communicate(timeout=min(5.0, limite / 4.0))
+            break
+        except subprocess.TimeoutExpired:
+            ultimo, margen = arranque, 0.0
+            try:
+                ultimo = max(arranque, os.path.getmtime(latido))
+                with open(latido, encoding="utf-8") as fh:
+                    margen = float(fh.read() or 0)
+            except (OSError, ValueError):
+                pass
+            if time.time() - ultimo > limite + margen:
+                _matar_arbol(proceso)
+                _, error = proceso.communicate()
+                return error, True
+    # los reintentos que ha hecho el lote, al registro del servidor
+    for linea in (salida or "").splitlines():
+        if linea.startswith("[render]"):
+            print(linea, flush=True)
+    return error, False
+
+
 def _correr_lotes_en_procesos(lotes, trabajo, avisar, total_planos,
                               dir_clips=None, desde=None):
     """Lanza un proceso por lote y recoge sus fichas. -> {sid: ficha}.
@@ -1179,14 +1400,21 @@ def _correr_lotes_en_procesos(lotes, trabajo, avisar, total_planos,
     """
     dir_lotes = os.path.join(trabajo, "lotes")
     os.makedirs(dir_lotes, exist_ok=True)
+
+    def lanzar(ficha, tareas):
+        medios.escribir_json(ficha, {"tareas": tareas})
+        # lo que quede de un intento anterior no puede pasar por señal de este
+        for sobra in (ficha + ".hecho", ficha + ".latido"):
+            medios.borrar(sobra)
+        return subprocess.Popen(
+            [_python(), os.path.abspath(__file__), "--lote", ficha],
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+            encoding="utf-8", errors="replace", **medios.SIN_VENTANA)
+
     procesos = []
     for numero, tareas in enumerate(lotes):
         ficha = os.path.join(dir_lotes, f"lote{numero:02d}.json")
-        medios.escribir_json(ficha, {"tareas": tareas})
-        procesos.append((ficha, subprocess.Popen(
-            [_python(), os.path.abspath(__file__), "--lote", ficha],
-            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
-            encoding="utf-8", errors="replace", **medios.SIN_VENTANA)))
+        procesos.append((ficha, tareas, lanzar(ficha, tareas)))
     avisar(0.02, f"{total_planos} planos en {len(lotes)} procesos: "
                  f"arrancando los navegadores")
 
@@ -1212,22 +1440,42 @@ def _correr_lotes_en_procesos(lotes, trabajo, avisar, total_planos,
     salida, fallos, hechos = {}, [], 0
 
     def recoger(par):
-        ficha, proceso = par
-        _, error = proceso.communicate()
-        return ficha, proceso.returncode, error
+        """Espera un lote, y lo mata y relanza si se queda mudo.
+
+        -> (fichas de sus planos, fallo o None)
+        """
+        ficha, tareas, proceso = par
+        planos, relanzado = {}, 0
+        while True:
+            error, mudo = _esperar_lote(proceso, ficha + ".latido")
+            for plano in (medios.leer_json(ficha + ".hecho", {}) or {}).get("planos") or []:
+                planos[plano["id"]] = plano
+            quedan = [t for t in tareas if t["id"] not in planos]
+            if not mudo:
+                fallo = None
+                if proceso.returncode != 0 or quedan:
+                    fallo = ((error or "").strip()[-600:]
+                             or f"el proceso del lote salio con {proceso.returncode}")
+                return planos, fallo
+            if not quedan:
+                return planos, None
+            nombres = ", ".join(t["id"] for t in quedan[:6])
+            if relanzado >= RELANZAMIENTOS_LOTE:
+                return planos, (f"el lote de {nombres} se ha quedado sin avanzar "
+                                f"{relanzado + 1} veces")
+            relanzado += 1
+            print(f"[render] un lote lleva demasiado sin avanzar ({nombres}); "
+                  f"se relanza ({relanzado} de {RELANZAMIENTOS_LOTE})", flush=True)
+            proceso = lanzar(ficha, quedan)
 
     try:
         with ThreadPoolExecutor(max_workers=max(1, len(procesos))) as pool:
             for tarea in as_completed([pool.submit(recoger, p) for p in procesos]):
-                ficha, codigo, error = tarea.result()
-                resultado = medios.leer_json(ficha + ".hecho", {})
-                if codigo != 0 or not resultado.get("planos"):
-                    fallos.append((error or "").strip()[-600:]
-                                  or f"el proceso del lote salio con {codigo}")
-                    continue
-                for plano in resultado["planos"]:
-                    salida[plano["id"]] = plano
-                    hechos += 1
+                planos, fallo = tarea.result()
+                salida.update(planos)
+                hechos += len(planos)
+                if fallo:
+                    fallos.append(fallo)
     finally:
         parar.set()
         if vigilante:
@@ -1591,9 +1839,18 @@ def _main(argv=None):
                            help="ficha JSON con las tareas del lote")
     args = aparcador.parse_args(argv)
     ficha = medios.leer_json(args.lote, {}) or {}
-    planos = correr_lote(ficha.get("tareas") or [],
-                         senal_vivo=args.lote + ".vivo")
-    medios.escribir_json(args.lote + ".hecho", {"planos": planos})
+    global _LATIDO
+    _LATIDO = args.lote + ".latido"
+
+    def apuntar(planos):
+        # plano a plano y de golpe: si el padre tiene que matar este lote, los
+        # terminados no se repiten
+        medios.escribir_json(args.lote + ".parcial", {"planos": planos})
+        medios.reemplazar(args.lote + ".parcial", args.lote + ".hecho")
+
+    apuntar(correr_lote(ficha.get("tareas") or [],
+                        senal_vivo=args.lote + ".vivo",
+                        al_terminar_plano=apuntar))
     return 0
 
 
