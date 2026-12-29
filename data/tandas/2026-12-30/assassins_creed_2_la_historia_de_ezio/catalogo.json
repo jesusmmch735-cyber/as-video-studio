@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "ezio": {
+      "nombre": "Ezio Auditore",
+      "descripcion": "Ezio Auditore, joven de pelo castaño recogido en coleta, cicatriz en el labio; de joven: ropa noble renacentista; de asesino: túnica blanca con capucha puntiaguda, faja roja"
+    },
+    "giovanni": {
+      "nombre": "Giovanni Auditore",
+      "descripcion": "Giovanni Auditore, padre de Ezio, barba, ropa noble oscura"
+    },
+    "hermanos": {
+      "nombre": "Federico (mayor) y Petruccio (niño)",
+      "descripcion": "Federico (mayor) y Petruccio (niño), hermanos de Ezio"
+    },
+    "mario": {
+      "nombre": "tío Mario",
+      "descripcion": "tío Mario, mercenario corpulento con barba y armadura"
+    },
+    "rodrigo": {
+      "nombre": "Rodrigo Borgia",
+      "descripcion": "Rodrigo Borgia, hombre mayor, túnica roja de cardenal y luego blanca de papa, nariz grande"
+    },
+    "madre_hermana": {
+      "nombre": "María y Claudia",
+      "descripcion": "María y Claudia, madre y hermana de Ezio"
+    }
+  },
+  "sets": {
+    "florencia": {
+      "nombre": "florencia",
+      "descripcion": "tejados de Florencia al atardecer con la cúpula de la catedral"
+    },
+    "plaza": {
+      "nombre": "plaza",
+      "descripcion": "plaza de Florencia con multitud y patíbulo (sin mostrar la ejecución)"
+    },
+    "villa": {
+      "nombre": "villa",
+      "descripcion": "villa de Monteriggioni en la Toscana"
+    },
+    "vaticano": {
+      "nombre": "vaticano",
+      "descripcion": "salón del Vaticano con frescos"
+    }
+  }
+}

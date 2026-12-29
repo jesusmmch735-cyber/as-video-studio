@@ -1,0 +1,239 @@
+{
+  "proyecto": "bioshock_la_historia_de_jack",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/bioshock_la_historia_de_jack",
+  "hojas": [
+    "atlas",
+    "jack",
+    "ryan"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.75,
+      "texto": "Durante todo el juego Jack obedeció una frase sin saberlo",
+      "set": null,
+      "personajes": [
+        "jack"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.75,
+      "duracion_s": 2.53,
+      "texto": "1960 Jack sobrevive a un",
+      "set": null,
+      "personajes": [
+        "jack"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.28,
+      "duracion_s": 2.47,
+      "texto": "accidente de avión en mitad del océano",
+      "set": "oceano",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.75,
+      "duracion_s": 2.68,
+      "texto": "Nada hasta un faro y baja en una batiesfera a",
+      "set": "faro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.43,
+      "duracion_s": 2.64,
+      "texto": "Rapture una ciudad secreta bajo el mar.",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.07,
+      "duracion_s": 2.4,
+      "texto": "La fundó Andrew Ryan un millonario",
+      "set": "rapture",
+      "personajes": [
+        "ryan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 16.48,
+      "duracion_s": 3.92,
+      "texto": "que quería una sociedad sin reyes sin dioses y sin leyes",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.4,
+      "duracion_s": 2.9,
+      "texto": "Pero está en ruinas sus habitantes se volvieron locos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.3,
+      "duracion_s": 2.26,
+      "texto": "por una sustancia que da poderes",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.56,
+      "duracion_s": 2.49,
+      "texto": "Por la radio un hombre amable Atlas",
+      "set": null,
+      "personajes": [
+        "atlas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.05,
+      "duracion_s": 3.56,
+      "texto": "le guía y le pide ayuda para salvar a su familia",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.6,
+      "duracion_s": 3.35,
+      "texto": "Y siempre le pide las cosas con la misma frase amable",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.95,
+      "duracion_s": 2.5,
+      "texto": "Atlas lo lleva hasta Andrew Ryan",
+      "set": null,
+      "personajes": [
+        "atlas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.45,
+      "duracion_s": 2.27,
+      "texto": "Y Ryan le revela la verdad",
+      "set": null,
+      "personajes": [
+        "ryan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 39.73,
+      "duracion_s": 2.47,
+      "texto": "Jack nació en Rapture y lo condicionaron",
+      "set": "rapture",
+      "personajes": [
+        "jack"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 42.19,
+      "duracion_s": 2.9,
+      "texto": "obedece cualquier orden que lleve esa frase",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 45.09,
+      "duracion_s": 4.32,
+      "texto": "El avión no cayó por accidente Todo estaba planeado",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 49.41,
+      "duracion_s": 2.49,
+      "texto": "Y Atlas no existe es Frank Fontaine",
+      "set": null,
+      "personajes": [
+        "atlas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 51.9,
+      "duracion_s": 2.75,
+      "texto": "un mafioso que quiere quedarse con Rapture",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 54.65,
+      "duracion_s": 3.45,
+      "texto": "Ryan se lo demuestra con una última orden un hombre elige",
+      "set": "rapture",
+      "personajes": [
+        "ryan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 58.1,
+      "duracion_s": 4.11,
+      "texto": "un esclavo obedece Tú te habrías dado cuenta",
+      "set": "rapture",
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

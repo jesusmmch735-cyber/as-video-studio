@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "scorpion": {
+      "nombre": "Scorpion (Hanzo Hasashi)",
+      "descripcion": "Scorpion (Hanzo Hasashi), ninja con traje amarillo y negro, máscara, ojos blancos sin pupila, arpón con cuerda (kunai); como humano: pelo negro recogido"
+    },
+    "subzero": {
+      "nombre": "Sub-Zero",
+      "descripcion": "Sub-Zero, ninja con traje azul y negro, máscara, aura de hielo"
+    },
+    "subzero_joven": {
+      "nombre": "el nuevo Sub-Zero (Kuai Liang)",
+      "descripcion": "el nuevo Sub-Zero (Kuai Liang), más joven, traje azul con cicatriz"
+    },
+    "quan_chi": {
+      "nombre": "Quan Chi",
+      "descripcion": "Quan Chi, hechicero calvo de piel blanca, marcas negras en la cabeza, capa con hombreras de pinchos, magia verde"
+    },
+    "familia": {
+      "nombre": "esposa y niño pequeño de Hanzo (solo en recuerdo",
+      "descripcion": "esposa y niño pequeño de Hanzo (solo en recuerdo, siluetas)"
+    }
+  },
+  "sets": {
+    "aldea_ninja": {
+      "nombre": "aldea_ninja",
+      "descripcion": "aldea japonesa del clan Shirai Ryu"
+    },
+    "infierno": {
+      "nombre": "infierno",
+      "descripcion": "Netherrealm, infierno de fuego y rocas"
+    },
+    "torneo": {
+      "nombre": "torneo",
+      "descripcion": "arena del torneo con antorchas"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "templo en ruinas de noche"
+    }
+  }
+}

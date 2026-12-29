@@ -1,0 +1,70 @@
+{
+  "titulo": "Assassin's Creed II: la historia de Ezio",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "A los diecisiete años, Ezio Auditore vio ejecutar a su padre y a sus hermanos.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Florencia, 1476. Ezio es un joven rico que vive de fiestas y peleas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Hasta que su padre, Giovanni, es acusado de traición y arrestado con sus dos hermanos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Ezio corre a buscar ayuda, pero el juez que debía salvarlos los condena a la horca.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Desde la multitud, Ezio lo ve todo, sin poder hacer nada.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "En el baúl de su padre encuentra una túnica blanca y una cuchilla oculta: su padre era un asesino.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Así descubre una guerra secreta entre los Asesinos y los Templarios.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Huye con su madre y su hermana a la villa de su tío Mario, que lo entrena.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y uno a uno, caza a los conspiradores que traicionaron a su familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Detrás de todos está el más poderoso: Rodrigo Borgia, que llegará a ser papa.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Ezio lo vence en el Vaticano. Pero no lo mata.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Porque entiende que la venganza no le devolverá a su familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías dejado vivo a Rodrigo Borgia?",
+      "abre_seccion": false
+    }
+  ]
+}

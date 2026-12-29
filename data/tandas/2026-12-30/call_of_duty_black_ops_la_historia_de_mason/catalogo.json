@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "mason": {
+      "nombre": "Alex Mason",
+      "descripcion": "Alex Mason, pelo corto castaño, mandíbula cuadrada, chaleco militar, cara de cansancio"
+    },
+    "reznov": {
+      "nombre": "Viktor Reznov",
+      "descripcion": "Viktor Reznov, soldado ruso, barba gris, gorro de piel ushanka, abrigo militar"
+    },
+    "dragovich": {
+      "nombre": "general Dragovich",
+      "descripcion": "general Dragovich, ruso, ojo de cristal, uniforme con medallas, pelo canoso"
+    },
+    "interrogador": {
+      "nombre": "interrogadores con traje en sombra",
+      "descripcion": "interrogadores con traje en sombra"
+    }
+  },
+  "sets": {
+    "cuba": {
+      "nombre": "cuba",
+      "descripcion": "playa de Cuba de noche con humo"
+    },
+    "gulag": {
+      "nombre": "gulag",
+      "descripcion": "gulag nevado de Vorkuta con alambradas"
+    },
+    "interrogatorio": {
+      "nombre": "interrogatorio",
+      "descripcion": "sala de interrogatorio con silla eléctrica y pantallas de números"
+    },
+    "barco": {
+      "nombre": "barco",
+      "descripcion": "barco de la estación de los números en el mar"
+    },
+    "despacho_oval": {
+      "nombre": "despacho_oval",
+      "descripcion": "despacho presidencial en penumbra"
+    }
+  }
+}

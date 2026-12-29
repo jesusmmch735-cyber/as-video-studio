@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "arthur": {
+      "nombre": "Arthur Morgan",
+      "descripcion": "Arthur Morgan, 36 años, barba corta castaña, sombrero vaquero gris, camisa azul clara, chaleco, revólver"
+    },
+    "dutch": {
+      "nombre": "Dutch van der Linde",
+      "descripcion": "Dutch van der Linde, pelo negro engominado con raya, bigote fino, chaleco elegante, carismático"
+    },
+    "micah": {
+      "nombre": "Micah Bell",
+      "descripcion": "Micah Bell, rubio sucio con pelo largo, bigote, sombrero blanco, sonrisa de rata"
+    },
+    "john": {
+      "nombre": "John Marston",
+      "descripcion": "John Marston, pelo negro largo, cicatrices en la cara, sombrero negro"
+    },
+    "abigail_jack": {
+      "nombre": "Abigail y Jack",
+      "descripcion": "Abigail y Jack, mujer y hijo pequeño de John"
+    },
+    "pinkerton": {
+      "nombre": "detective de Pinkerton con bombín y bigote",
+      "descripcion": "detective de Pinkerton con bombín y bigote"
+    }
+  },
+  "sets": {
+    "campamento": {
+      "nombre": "campamento",
+      "descripcion": "campamento de la banda en el bosque con fogata"
+    },
+    "pueblo_oeste": {
+      "nombre": "pueblo_oeste",
+      "descripcion": "pueblo del Oeste polvoriento"
+    },
+    "pradera": {
+      "nombre": "pradera",
+      "descripcion": "pradera al atardecer con caballos"
+    },
+    "medico": {
+      "nombre": "medico",
+      "descripcion": "consulta de médico antigua"
+    },
+    "montana": {
+      "nombre": "montana",
+      "descripcion": "cima de montaña al amanecer"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "proyecto": "mortal_kombat_la_historia_de_scorpion",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/mortal_kombat_la_historia_de_scorpion",
+  "hojas": [
+    "familia",
+    "quan_chi",
+    "scorpion"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.27,
+      "texto": "Scorpion pasó años vengándose del hombre equivocado",
+      "set": null,
+      "personajes": [
+        "scorpion"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.27,
+      "duracion_s": 2.34,
+      "texto": "Hanzo Hasashi era un ninja del clan Shirai",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.61,
+      "duracion_s": 2.39,
+      "texto": "Ryu con una esposa y un hijo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.0,
+      "duracion_s": 2.39,
+      "texto": "Un día Sub-Zero guerrero del",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.39,
+      "duracion_s": 2.83,
+      "texto": "clan rival Lin Kuei lo mata en combate",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.22,
+      "duracion_s": 2.27,
+      "texto": "Pero el hechicero Quan Chi lo trae de vuelta del",
+      "set": null,
+      "personajes": [
+        "quan_chi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 15.49,
+      "duracion_s": 2.38,
+      "texto": "infierno convertido en espectro",
+      "set": "infierno",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 17.86,
+      "duracion_s": 2.45,
+      "texto": "Y le cuenta que mientras moría los",
+      "set": "infierno",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 20.32,
+      "duracion_s": 3.77,
+      "texto": "Lin Kuei asesinaron a su mujer a su hijo y a todo su clan",
+      "set": "infierno",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 24.09,
+      "duracion_s": 2.74,
+      "texto": "Hanzo se convierte en Scorpion un ninja de fuego",
+      "set": null,
+      "personajes": [
+        "scorpion"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 26.83,
+      "duracion_s": 2.45,
+      "texto": "con un arpón y una sola idea",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 29.28,
+      "duracion_s": 3.19,
+      "texto": "En el torneo mata a Sub-Zero Pero",
+      "set": "torneo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 32.48,
+      "duracion_s": 2.44,
+      "texto": "su clan sigue sin descansar en paz",
+      "set": "torneo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 34.92,
+      "duracion_s": 2.82,
+      "texto": "Durante años trabaja para Quan Chi convencido",
+      "set": "torneo",
+      "personajes": [
+        "quan_chi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 37.74,
+      "duracion_s": 2.2,
+      "texto": "de que el enemigo son los Lin Kuei",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 39.94,
+      "duracion_s": 4.1,
+      "texto": "Hasta que descubre la verdad quien mató a su familia fue Quan Chi",
+      "set": null,
+      "personajes": [
+        "familia"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 44.05,
+      "duracion_s": 3.78,
+      "texto": "Lo hizo para tener a su lado al guerrero más rabioso del mundo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 47.83,
+      "duracion_s": 4.3,
+      "texto": "Scorpion se lanza contra Quan Chi y por fin se cobra su venganza",
+      "set": null,
+      "personajes": [
+        "quan_chi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 52.12,
+      "duracion_s": 3.47,
+      "texto": "Y hace las paces con el nuevo Sub-Zero el hermano del hombre",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 55.59,
+      "duracion_s": 3.78,
+      "texto": "al que mató Tú habrías perdonado a Sub-Zero",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

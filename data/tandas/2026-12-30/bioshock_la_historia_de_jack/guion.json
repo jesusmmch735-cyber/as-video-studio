@@ -1,0 +1,70 @@
+{
+  "titulo": "BioShock: la frase que lo controlaba todo",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Durante todo el juego, Jack obedeció una frase sin saberlo.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1960. Jack sobrevive a un accidente de avión en mitad del océano.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Nada hasta un faro, y baja en una batiesfera a Rapture: una ciudad secreta bajo el mar.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "La fundó Andrew Ryan, un millonario que quería una sociedad sin reyes, sin dioses y sin leyes.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Pero está en ruinas: sus habitantes se volvieron locos por una sustancia que da poderes.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Por la radio, un hombre amable, Atlas, le guía, y le pide ayuda para salvar a su familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Y siempre le pide las cosas con la misma frase amable.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Atlas lo lleva hasta Andrew Ryan. Y Ryan le revela la verdad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Jack nació en Rapture, y lo condicionaron: obedece cualquier orden que lleve esa frase.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "El avión no cayó por accidente. Todo estaba planeado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Y Atlas no existe: es Frank Fontaine, un mafioso que quiere quedarse con Rapture.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Ryan se lo demuestra con una última orden: un hombre elige, un esclavo obedece.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú te habrías dado cuenta?",
+      "abre_seccion": false
+    }
+  ]
+}

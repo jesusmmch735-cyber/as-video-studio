@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "jack": {
+      "nombre": "Jack",
+      "descripcion": "Jack, joven con pelo corto oscuro, jersey de punto claro y pantalón, tatuajes de cadenas en las muñecas"
+    },
+    "ryan": {
+      "nombre": "Andrew Ryan",
+      "descripcion": "Andrew Ryan, hombre de mediana edad, bigote fino, traje elegante años 40, mirada fría, palo de golf"
+    },
+    "atlas": {
+      "nombre": "Atlas (voz de radio)",
+      "descripcion": "Atlas (voz de radio), hombre de gorra de obrero y bigote (solo en la foto o en el altavoz)"
+    },
+    "fontaine": {
+      "nombre": "Frank Fontaine",
+      "descripcion": "Frank Fontaine, mafioso de traje y sombrero, sonrisa cruel"
+    },
+    "splicer": {
+      "nombre": "habitante loco de Rapture con máscara de carnaval (no gore)",
+      "descripcion": "habitante loco de Rapture con máscara de carnaval (no gore)"
+    }
+  },
+  "sets": {
+    "oceano": {
+      "nombre": "oceano",
+      "descripcion": "océano de noche con avión hundiéndose en llamas"
+    },
+    "faro": {
+      "nombre": "faro",
+      "descripcion": "faro en mitad del mar"
+    },
+    "rapture": {
+      "nombre": "rapture",
+      "descripcion": "ciudad art déco bajo el mar con luces de neón y peces"
+    },
+    "despacho_ryan": {
+      "nombre": "despacho_ryan",
+      "descripcion": "despacho de Andrew Ryan con escritorio y palo de golf"
+    }
+  }
+}

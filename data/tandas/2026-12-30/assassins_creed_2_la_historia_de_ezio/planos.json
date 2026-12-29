@@ -1,0 +1,225 @@
+{
+  "proyecto": "assassins_creed_2_la_historia_de_ezio",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/assassins_creed_2_la_historia_de_ezio",
+  "hojas": [
+    "ezio",
+    "giovanni",
+    "hermanos",
+    "mario",
+    "rodrigo"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.4,
+      "texto": "A los diecisiete años Ezio Auditore vio",
+      "set": null,
+      "personajes": [
+        "ezio"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.4,
+      "duracion_s": 2.52,
+      "texto": "ejecutar a su padre y a sus hermanos",
+      "set": null,
+      "personajes": [
+        "hermanos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.92,
+      "duracion_s": 3.33,
+      "texto": "Florencia 1476",
+      "set": "florencia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.25,
+      "duracion_s": 3.46,
+      "texto": "Ezio es un joven rico que vive de fiestas y peleas",
+      "set": "florencia",
+      "personajes": [
+        "ezio"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.71,
+      "duracion_s": 2.33,
+      "texto": "Hasta que su padre Giovanni es",
+      "set": "florencia",
+      "personajes": [
+        "giovanni"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.03,
+      "duracion_s": 3.23,
+      "texto": "acusado de traición y arrestado con sus dos hermanos",
+      "set": null,
+      "personajes": [
+        "hermanos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.26,
+      "duracion_s": 2.44,
+      "texto": "Ezio corre a buscar ayuda pero el juez que",
+      "set": null,
+      "personajes": [
+        "ezio"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 19.7,
+      "duracion_s": 2.57,
+      "texto": "debía salvarlos los condena a la horca",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.27,
+      "duracion_s": 4.08,
+      "texto": "Desde la multitud Ezio lo ve todo sin poder hacer nada",
+      "set": null,
+      "personajes": [
+        "ezio"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.35,
+      "duracion_s": 3.32,
+      "texto": "En el baúl de su padre encuentra una túnica blanca y una cuchilla",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.67,
+      "duracion_s": 2.55,
+      "texto": "oculta su padre era un asesino",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.22,
+      "duracion_s": 4.25,
+      "texto": "Así descubre una guerra secreta entre los Asesinos y los Templarios",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.47,
+      "duracion_s": 4.33,
+      "texto": "Huye con su madre y su hermana a la villa de su tío Mario que lo entrena",
+      "set": "villa",
+      "personajes": [
+        "mario"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.8,
+      "duracion_s": 4.45,
+      "texto": "Y uno a uno caza a los conspiradores que traicionaron a su familia",
+      "set": "villa",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 45.25,
+      "duracion_s": 2.77,
+      "texto": "Detrás de todos está el más poderoso Rodrigo",
+      "set": "villa",
+      "personajes": [
+        "rodrigo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 48.02,
+      "duracion_s": 2.36,
+      "texto": "Borgia que llegará a ser papa",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 50.39,
+      "duracion_s": 3.88,
+      "texto": "Ezio lo vence en el Vaticano Pero no lo mata",
+      "set": "vaticano",
+      "personajes": [
+        "ezio"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.26,
+      "duracion_s": 3.6,
+      "texto": "Porque entiende que la venganza no le devolverá a su familia",
+      "set": "vaticano",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 57.86,
+      "duracion_s": 3.0,
+      "texto": "Tú habrías dejado vivo a Rodrigo Borgia",
+      "set": "vaticano",
+      "personajes": [
+        "rodrigo"
+      ],
+      "hecho": false
+    }
+  ]
+}

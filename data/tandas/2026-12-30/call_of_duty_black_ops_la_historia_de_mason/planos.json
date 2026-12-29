@@ -1,0 +1,252 @@
+{
+  "proyecto": "call_of_duty_black_ops_la_historia_de_mason",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/call_of_duty_black_ops_la_historia_de_mason",
+  "hojas": [
+    "dragovich",
+    "mason",
+    "reznov"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.46,
+      "texto": "Alex Mason obedeció durante años a un hombre que solo existía en su cabeza",
+      "set": null,
+      "personajes": [
+        "mason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.46,
+      "duracion_s": 3.39,
+      "texto": "1961 Mason agente de la CIA",
+      "set": null,
+      "personajes": [
+        "mason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.84,
+      "duracion_s": 3.34,
+      "texto": "cae preso en Cuba y acaba en un gulag soviético",
+      "set": "cuba",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 11.18,
+      "duracion_s": 2.5,
+      "texto": "Allí conoce a Viktor Reznov un soldado",
+      "set": "cuba",
+      "personajes": [
+        "reznov"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.68,
+      "duracion_s": 2.36,
+      "texto": "ruso que odia al general Dragovich",
+      "set": "cuba",
+      "personajes": [
+        "dragovich"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.05,
+      "duracion_s": 3.78,
+      "texto": "Pero antes Dragovich le ha lavado el cerebro cuando escuche unos",
+      "set": null,
+      "personajes": [
+        "dragovich"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.83,
+      "duracion_s": 2.43,
+      "texto": "números matará a quien le ordenen",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 22.26,
+      "duracion_s": 3.12,
+      "texto": "Mason se fuga del gulag con la ayuda de Reznov",
+      "set": "gulag",
+      "personajes": [
+        "mason",
+        "reznov"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 25.39,
+      "duracion_s": 3.31,
+      "texto": "Años después despierta atado a una silla",
+      "set": "gulag",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 28.69,
+      "duracion_s": 3.02,
+      "texto": "Le gritan qué significan los números",
+      "set": "gulag",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 31.72,
+      "duracion_s": 2.58,
+      "texto": "Dragovich prepara un ataque con gas sobre Estados",
+      "set": null,
+      "personajes": [
+        "dragovich"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 34.3,
+      "duracion_s": 2.47,
+      "texto": "Unidos y los números son la señal",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.76,
+      "duracion_s": 2.12,
+      "texto": "Mason recuerda en cada misión",
+      "set": null,
+      "personajes": [
+        "mason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.89,
+      "duracion_s": 2.75,
+      "texto": "Reznov estaba a su lado guiándolo",
+      "set": null,
+      "personajes": [
+        "reznov"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 41.64,
+      "duracion_s": 4.02,
+      "texto": "Pero Reznov nunca salió del gulag Murió allí",
+      "set": "gulag",
+      "personajes": [
+        "reznov"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.66,
+      "duracion_s": 2.48,
+      "texto": "Era una voz en su cabeza Reznov le había",
+      "set": "gulag",
+      "personajes": [
+        "reznov"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.14,
+      "duracion_s": 2.99,
+      "texto": "reprogramado la mente para que matara a Dragovich",
+      "set": "gulag",
+      "personajes": [
+        "dragovich"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 51.12,
+      "duracion_s": 2.8,
+      "texto": "Con esa pista Mason encuentra la estación de los",
+      "set": null,
+      "personajes": [
+        "mason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.92,
+      "duracion_s": 3.07,
+      "texto": "números frena el ataque y mata a Dragovich",
+      "set": null,
+      "personajes": [
+        "dragovich"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 56.99,
+      "duracion_s": 4.02,
+      "texto": "Pero queda la duda a quién más le ordenaron matar los números",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 61.01,
+      "duracion_s": 3.04,
+      "texto": "Tú crees que Mason disparó al presidente",
+      "set": null,
+      "personajes": [
+        "mason"
+      ],
+      "hecho": false
+    }
+  ]
+}

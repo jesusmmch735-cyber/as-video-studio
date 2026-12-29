@@ -1,0 +1,70 @@
+{
+  "titulo": "Red Dead Redemption 2: la historia de Arthur Morgan",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Arthur Morgan dio su vida por la banda que lo traicionó.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1899. La banda de Dutch van der Linde huye tras un robo que salió mal.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Arthur es su pistolero de confianza: Dutch lo recogió cuando era un niño.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Dutch les promete un último golpe, y después, una vida libre lejos de la ley.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Pero cada golpe sale peor, y los detectives de Pinkerton les pisan los talones.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "En un cobro de deudas, un hombre enfermo le tose encima a Arthur.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Meses después llega el diagnóstico: tuberculosis. Le queda poco.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Y descubre la verdad: Micah, el nuevo favorito de Dutch, es un soplón de los Pinkerton.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Dutch no le cree. Elige a Micah y va dejando atrás a sus amigos, uno a uno.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Arthur, enfermo, decide gastar lo que le queda en salvar a John Marston y a su familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Le da su dinero a John y se queda atrás, para cubrir su huida.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Se enfrenta a Micah, y muere en la montaña, mirando el amanecer.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías hecho lo mismo por tus amigos?",
+      "abre_seccion": false
+    }
+  ]
+}

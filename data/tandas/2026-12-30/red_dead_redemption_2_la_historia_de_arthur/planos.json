@@ -1,0 +1,241 @@
+{
+  "proyecto": "red_dead_redemption_2_la_historia_de_arthur",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/red_dead_redemption_2_la_historia_de_arthur",
+  "hojas": [
+    "arthur",
+    "dutch",
+    "john",
+    "micah",
+    "pinkerton"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.25,
+      "texto": "Arthur Morgan dio su vida por la banda que lo traicionó",
+      "set": null,
+      "personajes": [
+        "arthur"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.25,
+      "duracion_s": 2.36,
+      "texto": "1899 La banda de",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.61,
+      "duracion_s": 3.16,
+      "texto": "Dutch van der Linde huye tras un robo que salió mal",
+      "set": null,
+      "personajes": [
+        "dutch"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.77,
+      "duracion_s": 4.44,
+      "texto": "Arthur es su pistolero de confianza Dutch lo recogió cuando era un niño",
+      "set": null,
+      "personajes": [
+        "arthur"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.22,
+      "duracion_s": 2.28,
+      "texto": "Dutch les promete un último golpe y",
+      "set": null,
+      "personajes": [
+        "dutch"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.5,
+      "duracion_s": 2.82,
+      "texto": "después una vida libre lejos de la ley",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.32,
+      "duracion_s": 2.62,
+      "texto": "Pero cada golpe sale peor y los detectives",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.94,
+      "duracion_s": 2.38,
+      "texto": "de Pinkerton les pisan los talones",
+      "set": null,
+      "personajes": [
+        "pinkerton"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.32,
+      "duracion_s": 4.17,
+      "texto": "En un cobro de deudas un hombre enfermo le tose encima a Arthur",
+      "set": null,
+      "personajes": [
+        "arthur"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.49,
+      "duracion_s": 1.99,
+      "texto": "Meses después llega el diagnóstico",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.48,
+      "duracion_s": 3.19,
+      "texto": "tuberculosis Le queda poco",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.67,
+      "duracion_s": 2.39,
+      "texto": "Y descubre la verdad Micah el",
+      "set": null,
+      "personajes": [
+        "micah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.06,
+      "duracion_s": 3.44,
+      "texto": "nuevo favorito de Dutch es un soplón de los Pinkerton",
+      "set": null,
+      "personajes": [
+        "dutch"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.5,
+      "duracion_s": 2.36,
+      "texto": "Dutch no le cree Elige a",
+      "set": null,
+      "personajes": [
+        "dutch"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.86,
+      "duracion_s": 3.36,
+      "texto": "Micah y va dejando atrás a sus amigos uno a uno",
+      "set": null,
+      "personajes": [
+        "micah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.23,
+      "duracion_s": 2.98,
+      "texto": "Arthur enfermo decide gastar lo que le queda",
+      "set": null,
+      "personajes": [
+        "arthur"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.2,
+      "duracion_s": 2.45,
+      "texto": "en salvar a John Marston y a su familia",
+      "set": null,
+      "personajes": [
+        "john"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 49.66,
+      "duracion_s": 4.09,
+      "texto": "Le da su dinero a John y se queda atrás para cubrir su huida",
+      "set": null,
+      "personajes": [
+        "john"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.75,
+      "duracion_s": 4.47,
+      "texto": "Se enfrenta a Micah y muere en la montaña mirando el amanecer",
+      "set": "montana",
+      "personajes": [
+        "micah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 58.22,
+      "duracion_s": 3.03,
+      "texto": "Tú habrías hecho lo mismo por tus amigos",
+      "set": "montana",
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

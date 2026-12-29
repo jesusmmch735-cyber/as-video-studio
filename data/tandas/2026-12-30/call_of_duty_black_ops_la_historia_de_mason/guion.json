@@ -1,0 +1,70 @@
+{
+  "titulo": "Call of Duty Black Ops: la historia de Alex Mason",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Alex Mason obedeció durante años a un hombre que solo existía en su cabeza.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1961. Mason, agente de la CIA, cae preso en Cuba y acaba en un gulag soviético.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Allí conoce a Viktor Reznov, un soldado ruso que odia al general Dragovich.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero antes, Dragovich le ha lavado el cerebro: cuando escuche unos números, matará a quien le ordenen.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Mason se fuga del gulag con la ayuda de Reznov.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Años después, despierta atado a una silla. Le gritan: ¿qué significan los números?",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Dragovich prepara un ataque con gas sobre Estados Unidos, y los números son la señal.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Mason recuerda: en cada misión, Reznov estaba a su lado, guiándolo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero Reznov nunca salió del gulag. Murió allí.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Era una voz en su cabeza: Reznov le había reprogramado la mente para que matara a Dragovich.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Con esa pista, Mason encuentra la estación de los números, frena el ataque y mata a Dragovich.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Pero queda la duda: ¿a quién más le ordenaron matar los números?",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú crees que Mason disparó al presidente?",
+      "abre_seccion": false
+    }
+  ]
+}
