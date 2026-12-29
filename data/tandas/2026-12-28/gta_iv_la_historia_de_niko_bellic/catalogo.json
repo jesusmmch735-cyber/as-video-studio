@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "niko": {
+      "nombre": "Niko Bellic",
+      "descripcion": "Niko Bellic, serbio, pelo corto castaño, barba de días, chaqueta de cuero marrón y chándal gris debajo"
+    },
+    "roman": {
+      "nombre": "Roman",
+      "descripcion": "Roman, primo de Niko, rizado, gordito, camisa hawaiana, sonriente"
+    },
+    "florian": {
+      "nombre": "Florian Cravic",
+      "descripcion": "Florian Cravic, antiguo compañero de unidad, bien vestido, inocente"
+    },
+    "darko": {
+      "nombre": "Darko Brevic",
+      "descripcion": "Darko Brevic, el traidor, flaco, demacrado, pelo gris revuelto, ropa sucia"
+    },
+    "soldados": {
+      "nombre": "soldados de la unidad de Niko en los Balcanes",
+      "descripcion": "soldados de la unidad de Niko en los Balcanes"
+    }
+  },
+  "sets": {
+    "puerto": {
+      "nombre": "puerto",
+      "descripcion": "puerto de Liberty City de noche"
+    },
+    "piso": {
+      "nombre": "piso",
+      "descripcion": "piso pobre con cucarachas"
+    },
+    "almacen": {
+      "nombre": "almacen",
+      "descripcion": "almacén de la mafia"
+    },
+    "guerra": {
+      "nombre": "guerra",
+      "descripcion": "bosque de los Balcanes en guerra, tono sepia"
+    },
+    "callejon": {
+      "nombre": "callejon",
+      "descripcion": "callejón bajo la lluvia, de noche"
+    }
+  }
+}

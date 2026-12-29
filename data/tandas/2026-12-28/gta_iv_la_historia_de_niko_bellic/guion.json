@@ -1,0 +1,70 @@
+{
+  "titulo": "GTA IV: la historia de Niko Bellic",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Niko Bellic no vino a América a triunfar: vino a cazar a un hombre.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Su primo Roman le había prometido mansiones, coches y mujeres en Liberty City.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "La realidad: un piso con cucarachas y las deudas de Roman.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Así que Niko paga trabajando para la mafia rusa, la irlandesa y la italiana.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Pero en cada encargo pregunta por alguien.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Años antes, en la guerra de los Balcanes, su unidad de quince hombres cayó en una emboscada.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Solo sobrevivieron tres. Alguien los había vendido al enemigo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Niko sospecha de dos: Florian y Darko. Encuentra primero a Florian, y Florian es inocente.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Hasta que unos contactos del gobierno, para los que hace trabajos, le entregan a Darko.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "No es un monstruo: es un adicto destrozado, que vendió a sus compañeros por mil dólares.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Niko lo tiene delante, pistola en mano, tras diez años buscándolo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Y descubre que la venganza no le devuelve a nadie.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías apretado el gatillo?",
+      "abre_seccion": false
+    }
+  ]
+}

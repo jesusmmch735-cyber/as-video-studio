@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "tommy": {
+      "nombre": "Tommy Vercetti",
+      "descripcion": "Tommy Vercetti, pelo castaño peinado hacia atrás, camisa hawaiana azul y vaqueros"
+    },
+    "sonny": {
+      "nombre": "Sonny Forelli",
+      "descripcion": "Sonny Forelli, mafioso italiano mayor, traje caro, pelo gris engominado"
+    },
+    "ken": {
+      "nombre": "Ken Rosenberg",
+      "descripcion": "Ken Rosenberg, abogado nervioso, rizado, traje claro"
+    },
+    "lance": {
+      "nombre": "Lance Vance",
+      "descripcion": "Lance Vance, traje blanco, camisa abierta, pelo moreno, gafas de sol"
+    },
+    "diaz": {
+      "nombre": "Ricardo Díaz",
+      "descripcion": "Ricardo Díaz, narco, pelo largo y bigote, camisa abierta"
+    }
+  },
+  "sets": {
+    "prision": {
+      "nombre": "prision",
+      "descripcion": "puerta de la prisión al amanecer"
+    },
+    "muelle": {
+      "nombre": "muelle",
+      "descripcion": "muelle de Vice City, trato con maletines"
+    },
+    "oficina": {
+      "nombre": "oficina",
+      "descripcion": "despacho del abogado con persianas"
+    },
+    "mansion": {
+      "nombre": "mansion",
+      "descripcion": "mansión de Vice City con escalera grande"
+    },
+    "noche_neon": {
+      "nombre": "noche_neon",
+      "descripcion": "calle de Vice City de noche con neones rosas y azules"
+    }
+  }
+}

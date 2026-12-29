@@ -1,0 +1,222 @@
+{
+  "proyecto": "gta_v_la_historia_de_franklin",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/gta_v_la_historia_de_franklin",
+  "hojas": [
+    "franklin",
+    "michael",
+    "simeon",
+    "trevor"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.01,
+      "texto": "Franklin pasó del barrio a una mansión por robar el coche equivocado",
+      "set": "coche",
+      "personajes": [
+        "franklin"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.01,
+      "duracion_s": 3.94,
+      "texto": "Los Santos Franklin recupera coches para Simeon un",
+      "set": "coche",
+      "personajes": [
+        "franklin",
+        "simeon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.96,
+      "duracion_s": 2.39,
+      "texto": "vendedor que estafa a sus clientes",
+      "set": "coche",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.34,
+      "duracion_s": 2.26,
+      "texto": "Un día Simeon lo manda a llevarse",
+      "set": null,
+      "personajes": [
+        "simeon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.6,
+      "duracion_s": 2.31,
+      "texto": "el coche del hijo de un hombre rico",
+      "set": "coche",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.91,
+      "duracion_s": 2.43,
+      "texto": "Pero en el asiento de atrás hay alguien escondido",
+      "set": "coche",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.34,
+      "duracion_s": 3.69,
+      "texto": "el padre Michael furioso con una pistola",
+      "set": "coche",
+      "personajes": [
+        "michael"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.03,
+      "duracion_s": 4.17,
+      "texto": "Michael le obliga a estrellar el coche contra el concesionario de Simeon",
+      "set": "concesionario",
+      "personajes": [
+        "michael",
+        "simeon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 25.2,
+      "duracion_s": 3.75,
+      "texto": "Franklin se queda sin trabajo pero Michael ve algo en él",
+      "set": "concesionario",
+      "personajes": [
+        "franklin",
+        "michael"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 28.95,
+      "duracion_s": 3.74,
+      "texto": "Michael es un atracador retirado y le enseña el oficio",
+      "set": "concesionario",
+      "personajes": [
+        "michael"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 32.69,
+      "duracion_s": 3.14,
+      "texto": "Juntos asaltan una joyería luego se suma Trevor",
+      "set": "joyeria",
+      "personajes": [
+        "trevor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 35.83,
+      "duracion_s": 3.4,
+      "texto": "el antiguo socio de Michael y los golpes crecen",
+      "set": "joyeria",
+      "personajes": [
+        "michael"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 39.23,
+      "duracion_s": 3.93,
+      "texto": "Con su parte Franklin se compra una casa en Vinewood Hills",
+      "set": "vinewood",
+      "personajes": [
+        "franklin"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 43.16,
+      "duracion_s": 3.5,
+      "texto": "Pero al final llega la factura unos agentes federales le ordenan",
+      "set": "vinewood",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 46.66,
+      "duracion_s": 3.25,
+      "texto": "matar a Trevor y un millonario matar a Michael",
+      "set": "vinewood",
+      "personajes": [
+        "michael",
+        "trevor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 49.91,
+      "duracion_s": 2.45,
+      "texto": "Franklin no elige a ninguno junta a los",
+      "set": null,
+      "personajes": [
+        "franklin"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 52.36,
+      "duracion_s": 2.57,
+      "texto": "tres y acaban con todos sus enemigos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.93,
+      "duracion_s": 4.52,
+      "texto": "Tú a quién habrías elegido a Michael a Trevor o a ninguno",
+      "set": null,
+      "personajes": [
+        "michael"
+      ],
+      "hecho": false
+    }
+  ]
+}

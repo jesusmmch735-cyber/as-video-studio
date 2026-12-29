@@ -1,0 +1,238 @@
+{
+  "proyecto": "gta_iv_la_historia_de_niko_bellic",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/gta_iv_la_historia_de_niko_bellic",
+  "hojas": [
+    "darko",
+    "florian",
+    "niko",
+    "roman"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.16,
+      "texto": "Niko Bellic no vino a América a triunfar vino a cazar a un hombre",
+      "set": null,
+      "personajes": [
+        "niko"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.16,
+      "duracion_s": 2.49,
+      "texto": "Su primo Roman le había prometido mansiones",
+      "set": null,
+      "personajes": [
+        "roman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.65,
+      "duracion_s": 2.45,
+      "texto": "coches y mujeres en Liberty City",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.1,
+      "duracion_s": 4.05,
+      "texto": "La realidad un piso con cucarachas y las deudas de Roman",
+      "set": "piso",
+      "personajes": [
+        "roman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.15,
+      "duracion_s": 2.34,
+      "texto": "Así que Niko paga trabajando para la mafia",
+      "set": "piso",
+      "personajes": [
+        "niko"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.49,
+      "duracion_s": 2.59,
+      "texto": "rusa la irlandesa y la italiana",
+      "set": "piso",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.08,
+      "duracion_s": 2.66,
+      "texto": "Pero en cada encargo pregunta por alguien",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.74,
+      "duracion_s": 2.42,
+      "texto": "Años antes en la guerra de los Balcanes",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.16,
+      "duracion_s": 3.24,
+      "texto": "su unidad de quince hombres cayó en una emboscada",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.4,
+      "duracion_s": 2.17,
+      "texto": "Solo sobrevivieron tres",
+      "set": "guerra",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.57,
+      "duracion_s": 2.53,
+      "texto": "Alguien los había vendido al enemigo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.1,
+      "duracion_s": 3.14,
+      "texto": "Niko sospecha de dos Florian y Darko",
+      "set": null,
+      "personajes": [
+        "darko"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.24,
+      "duracion_s": 3.51,
+      "texto": "Encuentra primero a Florian y Florian es inocente",
+      "set": null,
+      "personajes": [
+        "florian"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.75,
+      "duracion_s": 2.42,
+      "texto": "Hasta que unos contactos del gobierno para",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.17,
+      "duracion_s": 2.81,
+      "texto": "los que hace trabajos le entregan a Darko",
+      "set": null,
+      "personajes": [
+        "darko"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 42.98,
+      "duracion_s": 3.32,
+      "texto": "No es un monstruo es un adicto destrozado que vendió",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 46.3,
+      "duracion_s": 2.32,
+      "texto": "a sus compañeros por mil dólares",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 48.61,
+      "duracion_s": 2.15,
+      "texto": "Niko lo tiene delante pistola en",
+      "set": null,
+      "personajes": [
+        "niko"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 50.76,
+      "duracion_s": 2.44,
+      "texto": "mano tras diez años buscándolo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 53.2,
+      "duracion_s": 2.23,
+      "texto": "Y descubre que la venganza no le devuelve a",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 55.43,
+      "duracion_s": 3.42,
+      "texto": "nadie Tú habrías apretado el gatillo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

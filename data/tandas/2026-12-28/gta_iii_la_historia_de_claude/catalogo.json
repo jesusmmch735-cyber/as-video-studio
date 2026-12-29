@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "claude": {
+      "nombre": "Claude",
+      "descripcion": "Claude, pelo corto castaño, chaqueta de cuero negra, pantalón verde, serio, nunca habla"
+    },
+    "catalina": {
+      "nombre": "Catalina",
+      "descripcion": "Catalina, latina, pelo largo negro, chaqueta roja, mirada fría"
+    },
+    "miguel": {
+      "nombre": "Miguel",
+      "descripcion": "Miguel, socio de Catalina, bigote, camisa abierta"
+    },
+    "maria": {
+      "nombre": "María",
+      "descripcion": "María, rubia, vestido, habladora"
+    }
+  },
+  "sets": {
+    "banco": {
+      "nombre": "banco",
+      "descripcion": "callejón trasero de un banco con sacos de dinero"
+    },
+    "puente": {
+      "nombre": "puente",
+      "descripcion": "puente de noche con furgón policial y humo"
+    },
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "calles grises y lluviosas de Liberty City"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio y barco del cártel"
+    },
+    "presa": {
+      "nombre": "presa",
+      "descripcion": "presa al anochecer con helicóptero"
+    },
+    "negro": {
+      "nombre": "negro",
+      "descripcion": "pantalla oscura"
+    }
+  }
+}

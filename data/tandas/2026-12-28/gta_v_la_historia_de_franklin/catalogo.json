@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "franklin": {
+      "nombre": "Franklin Clinton",
+      "descripcion": "Franklin Clinton, joven negro, rapado, sudadera verde, vaqueros oscuros, zapatillas blancas"
+    },
+    "lamar": {
+      "nombre": "Lamar",
+      "descripcion": "Lamar, amigo de Franklin, delgado, gorra y camiseta"
+    },
+    "simeon": {
+      "nombre": "Simeon Yetarian",
+      "descripcion": "Simeon Yetarian, vendedor armenio, calvo, traje, sonrisa falsa"
+    },
+    "michael": {
+      "nombre": "Michael De Santa",
+      "descripcion": "Michael De Santa, 45 años, pelo engominado, traje gris o polo azul"
+    },
+    "trevor": {
+      "nombre": "Trevor Philips",
+      "descripcion": "Trevor Philips, calvo por arriba, cicatriz, camiseta sucia, mirada loca"
+    }
+  },
+  "sets": {
+    "barrio": {
+      "nombre": "barrio",
+      "descripcion": "Forum Drive, barrio de casas bajas"
+    },
+    "concesionario": {
+      "nombre": "concesionario",
+      "descripcion": "concesionario Autos de Lujo Simeon"
+    },
+    "coche": {
+      "nombre": "coche",
+      "descripcion": "coche de lujo por dentro"
+    },
+    "joyeria": {
+      "nombre": "joyeria",
+      "descripcion": "joyería con vitrinas rotas"
+    },
+    "vinewood": {
+      "nombre": "vinewood",
+      "descripcion": "casa en Vinewood Hills con vistas"
+    },
+    "colinas": {
+      "nombre": "colinas",
+      "descripcion": "colinas de noche, los tres juntos"
+    }
+  }
+}

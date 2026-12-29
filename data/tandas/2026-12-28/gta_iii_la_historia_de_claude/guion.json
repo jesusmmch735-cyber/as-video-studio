@@ -1,0 +1,70 @@
+{
+  "titulo": "GTA III: la historia de Claude",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Su novia le disparó y lo dejó por muerto. Él no dijo ni una palabra.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "2001, Liberty City. Claude atraca un banco con su novia Catalina y su socio Miguel.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "En la huida, Catalina le dispara y se va con Miguel y con el dinero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Claude sobrevive, pero lo detienen.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Y en el traslado, un comando ataca el furgón policial para llevarse a otro preso.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Claude escapa en el caos y empieza de cero trabajando para la mafia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Hasta que da con ella: Catalina ahora dirige un cártel que inunda las calles de droga.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Claude le revienta el negocio: el barco y el laboratorio.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Así que Catalina secuestra a María, que ahora está con Claude, y pide medio millón.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "El intercambio es en la presa de la ciudad. Catalina intenta escapar en helicóptero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Claude lo derriba. Catalina muere.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "María, libre, no para de hablar. Y de pronto, un disparo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "Claude no dice nada. Nunca lo hace. ¿Tú qué crees que pasó?",
+      "abre_seccion": false
+    }
+  ]
+}

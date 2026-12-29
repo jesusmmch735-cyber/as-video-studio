@@ -1,0 +1,256 @@
+{
+  "proyecto": "gta_vice_city_la_historia_de_tommy_vercetti",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/gta_vice_city_la_historia_de_tommy_vercetti",
+  "hojas": [
+    "diaz",
+    "ken",
+    "lance",
+    "sonny",
+    "tommy"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.54,
+      "texto": "A Tommy Vercetti lo traicionaron su jefe y su mejor socio",
+      "set": null,
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.54,
+      "duracion_s": 3.68,
+      "texto": "1986 Tommy sale de la cárcel tras quince",
+      "set": null,
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.23,
+      "duracion_s": 2.49,
+      "texto": "años por matar a once hombres",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.72,
+      "duracion_s": 3.26,
+      "texto": "Su jefe el mafioso Sonny Forelli lo manda a Vice",
+      "set": null,
+      "personajes": [
+        "sonny"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.98,
+      "duracion_s": 2.38,
+      "texto": "City a cerrar una compra de cocaína",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.35,
+      "duracion_s": 2.91,
+      "texto": "Pero en el trato los emboscan se llevan el dinero y la",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.26,
+      "duracion_s": 2.49,
+      "texto": "droga y Tommy escapa por poco",
+      "set": null,
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.75,
+      "duracion_s": 2.38,
+      "texto": "Sonny lo quiere todo de vuelta así que",
+      "set": null,
+      "personajes": [
+        "sonny"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.12,
+      "duracion_s": 2.82,
+      "texto": "Tommy busca al culpable con su abogado Ken",
+      "set": null,
+      "personajes": [
+        "ken"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.94,
+      "duracion_s": 2.27,
+      "texto": "Por el camino se le une Lance Vance que",
+      "set": null,
+      "personajes": [
+        "lance"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.22,
+      "duracion_s": 2.29,
+      "texto": "perdió a su hermano en esa emboscada",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 30.51,
+      "duracion_s": 2.28,
+      "texto": "El rastro lleva a Ricardo Díaz el",
+      "set": null,
+      "personajes": [
+        "diaz"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 32.8,
+      "duracion_s": 2.25,
+      "texto": "narco más poderoso de la ciudad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 35.05,
+      "duracion_s": 3.94,
+      "texto": "Tommy lo mata se queda con su mansión y levanta un imperio",
+      "set": "mansion",
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 38.99,
+      "duracion_s": 4.12,
+      "texto": "Entonces Sonny reclama su parte Tommy se niega",
+      "set": "mansion",
+      "personajes": [
+        "sonny",
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 43.11,
+      "duracion_s": 2.72,
+      "texto": "Y Sonny llega a la mansión con sus hombres y con",
+      "set": "mansion",
+      "personajes": [
+        "sonny"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 45.83,
+      "duracion_s": 2.48,
+      "texto": "Lance que se ha pasado a su bando",
+      "set": null,
+      "personajes": [
+        "lance"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 48.31,
+      "duracion_s": 3.5,
+      "texto": "Lance se sentía ninguneado Y Sonny confiesa",
+      "set": null,
+      "personajes": [
+        "lance"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 51.81,
+      "duracion_s": 2.38,
+      "texto": "que fue él quien mandó a Tommy a prisión",
+      "set": "prision",
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 54.18,
+      "duracion_s": 2.24,
+      "texto": "Tommy los mata a los dos y Vice City",
+      "set": "prision",
+      "personajes": [
+        "tommy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 56.42,
+      "duracion_s": 3.89,
+      "texto": "queda para él solo Tú habrías perdonado a Lance",
+      "set": "prision",
+      "personajes": [
+        "lance"
+      ],
+      "hecho": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "reparto": {
+    "cj": {
+      "nombre": "Carl Johnson",
+      "descripcion": "Carl Johnson, joven negro, rapado, camiseta blanca de tirantes y vaqueros, protagonista"
+    },
+    "sweet": {
+      "nombre": "Sweet",
+      "descripcion": "Sweet, hermano mayor de CJ, bigote fino, camiseta verde de Grove Street"
+    },
+    "smoke": {
+      "nombre": "Big Smoke",
+      "descripcion": "Big Smoke, corpulento, gafas, gorra y camiseta verde; el traidor"
+    },
+    "ryder": {
+      "nombre": "Ryder",
+      "descripcion": "Ryder, bajito, gorra roja y gafas, camiseta verde; el otro traidor"
+    },
+    "tenpenny": {
+      "nombre": "Frank Tenpenny",
+      "descripcion": "Frank Tenpenny, policía corrupto, uniforme, bigote, corpulento"
+    },
+    "pulaski": {
+      "nombre": "Pulaski",
+      "descripcion": "Pulaski, policía corrupto, blanco, calvo, uniforme"
+    },
+    "beverly": {
+      "nombre": "Beverly Johnson",
+      "descripcion": "Beverly Johnson, madre de CJ (solo en foto o lápida)"
+    }
+  },
+  "sets": {
+    "cementerio": {
+      "nombre": "cementerio",
+      "descripcion": "cementerio de Los Santos al atardecer"
+    },
+    "grove": {
+      "nombre": "grove",
+      "descripcion": "Grove Street, casas bajas y palmeras"
+    },
+    "coche_policia": {
+      "nombre": "coche_policia",
+      "descripcion": "coche patrulla por dentro, de noche"
+    },
+    "callejon": {
+      "nombre": "callejon",
+      "descripcion": "callejón con coche verde"
+    },
+    "fortaleza": {
+      "nombre": "fortaleza",
+      "descripcion": "edificio de Big Smoke lleno de humo y dinero"
+    },
+    "calle_fuego": {
+      "nombre": "calle_fuego",
+      "descripcion": "calle de Grove Street de noche con un camión de bomberos estrellado"
+    }
+  }
+}

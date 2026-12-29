@@ -1,0 +1,252 @@
+{
+  "proyecto": "gta_iii_la_historia_de_claude",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/gta_iii_la_historia_de_claude",
+  "hojas": [
+    "catalina",
+    "claude",
+    "maria",
+    "miguel"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.78,
+      "texto": "Su novia le disparó y lo dejó por muerto",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.78,
+      "duracion_s": 2.22,
+      "texto": "Él no dijo ni una palabra",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.0,
+      "duracion_s": 3.92,
+      "texto": "2001 Liberty City Claude atraca un banco con",
+      "set": "banco",
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.92,
+      "duracion_s": 2.46,
+      "texto": "su novia Catalina y su socio Miguel",
+      "set": "banco",
+      "personajes": [
+        "catalina",
+        "miguel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.38,
+      "duracion_s": 4.33,
+      "texto": "En la huida Catalina le dispara y se va con Miguel y con el dinero",
+      "set": "banco",
+      "personajes": [
+        "catalina",
+        "miguel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.71,
+      "duracion_s": 2.67,
+      "texto": "Claude sobrevive pero lo detienen",
+      "set": null,
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.38,
+      "duracion_s": 2.67,
+      "texto": "Y en el traslado un comando ataca el furgón",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.05,
+      "duracion_s": 2.42,
+      "texto": "policial para llevarse a otro preso",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.47,
+      "duracion_s": 4.09,
+      "texto": "Claude escapa en el caos y empieza de cero trabajando para la mafia",
+      "set": null,
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.56,
+      "duracion_s": 2.83,
+      "texto": "Hasta que da con ella Catalina ahora dirige un",
+      "set": null,
+      "personajes": [
+        "catalina"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.39,
+      "duracion_s": 2.43,
+      "texto": "cártel que inunda las calles de droga",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.82,
+      "duracion_s": 3.74,
+      "texto": "Claude le revienta el negocio el barco y el laboratorio",
+      "set": "laboratorio",
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.56,
+      "duracion_s": 2.47,
+      "texto": "Así que Catalina secuestra a María que",
+      "set": "laboratorio",
+      "personajes": [
+        "catalina",
+        "maria"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 39.02,
+      "duracion_s": 2.88,
+      "texto": "ahora está con Claude y pide medio millón",
+      "set": "laboratorio",
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 41.9,
+      "duracion_s": 2.88,
+      "texto": "El intercambio es en la presa de la ciudad",
+      "set": "presa",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.77,
+      "duracion_s": 2.83,
+      "texto": "Catalina intenta escapar en helicóptero",
+      "set": "presa",
+      "personajes": [
+        "catalina"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.6,
+      "duracion_s": 3.35,
+      "texto": "Claude lo derriba Catalina muere",
+      "set": "presa",
+      "personajes": [
+        "catalina",
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.95,
+      "duracion_s": 2.93,
+      "texto": "María libre no para de hablar",
+      "set": null,
+      "personajes": [
+        "maria"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.89,
+      "duracion_s": 2.33,
+      "texto": "Y de pronto un disparo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 56.22,
+      "duracion_s": 2.49,
+      "texto": "Claude no dice nada Nunca",
+      "set": null,
+      "personajes": [
+        "claude"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 58.7,
+      "duracion_s": 3.05,
+      "texto": "lo hace Tú qué crees que pasó",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

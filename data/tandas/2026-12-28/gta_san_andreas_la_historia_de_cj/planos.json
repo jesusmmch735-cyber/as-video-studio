@@ -1,0 +1,215 @@
+{
+  "proyecto": "gta_san_andreas_la_historia_de_cj",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/gta_san_andreas_la_historia_de_cj",
+  "hojas": [
+    "cj",
+    "pulaski",
+    "ryder",
+    "smoke",
+    "tenpenny"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.14,
+      "texto": "Su mejor amigo sabía quién iba a matar a su madre",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.14,
+      "duracion_s": 2.53,
+      "texto": "1992 CJ vuelve",
+      "set": null,
+      "personajes": [
+        "cj"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.67,
+      "duracion_s": 2.26,
+      "texto": "a Los Santos para enterrar a su madre",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 7.93,
+      "duracion_s": 4.02,
+      "texto": "La mataron a tiros desde un coche en un ataque de los Ballas",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.96,
+      "duracion_s": 3.65,
+      "texto": "Y al llegar dos policías corruptos Tenpenny y Pulaski",
+      "set": null,
+      "personajes": [
+        "pulaski"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.6,
+      "duracion_s": 3.19,
+      "texto": "lo chantajean con un asesinato que no cometió",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.8,
+      "duracion_s": 2.45,
+      "texto": "Así que se queda en Grove Street con su hermano",
+      "set": "grove",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.25,
+      "duracion_s": 3.33,
+      "texto": "Sweet y sus amigos Big Smoke y Ryder Pero",
+      "set": "grove",
+      "personajes": [
+        "ryder",
+        "smoke"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.58,
+      "duracion_s": 3.39,
+      "texto": "los Ballas siempre saben dónde va a estar la banda Hasta",
+      "set": "grove",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.97,
+      "duracion_s": 4.49,
+      "texto": "que en una emboscada CJ sigue un coche verde que huye y",
+      "set": null,
+      "personajes": [
+        "cj"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 32.46,
+      "duracion_s": 2.26,
+      "texto": "encuentra a Smoke y a Ryder con los Ballas y con",
+      "set": null,
+      "personajes": [
+        "ryder"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 34.72,
+      "duracion_s": 3.27,
+      "texto": "Tenpenny Los soplones eran ellos se",
+      "set": null,
+      "personajes": [
+        "tenpenny"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 38.0,
+      "duracion_s": 2.48,
+      "texto": "vendieron por dinero Y el ataque",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.47,
+      "duracion_s": 3.82,
+      "texto": "a su madre iba contra Sweet Sweet acaba preso y CJ",
+      "set": null,
+      "personajes": [
+        "cj"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 44.29,
+      "duracion_s": 3.81,
+      "texto": "desterrado Meses después vuelve y entra solo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 48.1,
+      "duracion_s": 4.12,
+      "texto": "en la fortaleza de Smoke Smoke no pide perdón eligió el",
+      "set": "fortaleza",
+      "personajes": [
+        "smoke"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 52.23,
+      "duracion_s": 4.39,
+      "texto": "dinero CJ dispara Y esa noche cae",
+      "set": "fortaleza",
+      "personajes": [
+        "cj"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 56.62,
+      "duracion_s": 4.11,
+      "texto": "también Tenpenny Tú habrías perdonado a Big Smoke",
+      "set": "fortaleza",
+      "personajes": [
+        "smoke",
+        "tenpenny"
+      ],
+      "hecho": false
+    }
+  ]
+}
