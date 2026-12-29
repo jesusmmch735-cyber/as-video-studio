@@ -148,6 +148,10 @@ class Navegador:
         self._registro = open(self.registro, "w", encoding="utf-8", errors="replace")
         self.proceso = subprocess.Popen(
             [medios.edge(), "--headless=new", "--disable-gpu", "--no-first-run",
+             # Sin GPU, las versiones nuevas de Chrome ya no caen solas a
+             # SwiftShader: la pagina de transiciones se queda sin WebGL, no da
+             # error y los primeros fotogramas de cada transicion salen NEGROS.
+             "--enable-unsafe-swiftshader",
              "--disable-extensions", "--hide-scrollbars", "--mute-audio",
              "--force-device-scale-factor=1", "--disable-lcd-text",
              f"--user-data-dir={self.perfil}",
@@ -314,6 +318,7 @@ html,body{margin:0;padding:0;background:#0b0c09;overflow:hidden}
 #camara{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 #fondo{display:block;width:__HW__px;height:__HH__px}
 #capa{position:absolute;left:0;top:0;width:__HW__px;height:__HH__px}
+#animado{position:absolute;left:0;top:0;width:__HW__px;height:__HH__px;border:0}
 /* SOLO EL HIJO DIRECTO (`>`), y no es estilo: en vertical la capa lleva la
    composicion de la cartela ANIDADA en un segundo <svg> escalado a la banda
    del medio (cartelas._svg). Con `#capa svg` esa regla alcanzaba tambien al
@@ -338,7 +343,7 @@ html,body{margin:0;padding:0;background:#0b0c09;overflow:hidden}
      pidio que no se moviera (PENDIENTE 38). -->
 <div id="lienzo">
   <div id="camara">
-    <img id="fondo" src="__FONDO__">
+    <img id="fondo" src="__FONDO__">__ANIMADO__
     <div id="capa">__CAPA__</div>
   </div>
   <div id="capafija">__CAPAFIJA__</div>
@@ -365,6 +370,25 @@ if (svg && svg.pauseAnimations) svg.pauseAnimations();
 // que hay que congelarla y moverla a mano igual que la otra: si corriera sola,
 // cada fotograma la pillaria donde le tocase por reloj de pared.
 if (svgFijo && svgFijo.pauseAnimations) svgFijo.pauseAnimations();
+
+// EL DIBUJO ANIMADO, si el plano lo trae, tapa la imagen quieta. Va como
+// documento aparte (<object>) para que sus ids y estilos no se mezclen con los
+// de la capa, y se congela y se mueve a mano como las otras dos. Se busca al
+// pedirlo porque cuando corre este script todavia no ha cargado.
+const animado = document.getElementById('animado');
+let raizAnimada = null;
+function dibujoAnimado(){
+  if (raizAnimada || !animado) return raizAnimada;
+  const doc = animado.contentDocument, r = doc && doc.documentElement;
+  if (!r || !r.setCurrentTime || doc.querySelector('parsererror')) return null;
+  r.pauseAnimations();
+  // llena el hueco del PNG: con su width en pixeles se quedaria a media caja
+  r.setAttribute('width', '100%');
+  r.setAttribute('height', '100%');
+  r.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+  raizAnimada = r;
+  return r;
+}
 
 function suavizar(u){ return u*u*(3-2*u); }
 
@@ -401,6 +425,8 @@ function pintar(t){
     'translate(' + (-v[0]*s).toFixed(3) + 'px,' + (-v[1]*s).toFixed(3) +
     'px) scale(' + s.toFixed(6) + ')';
   if (svg && svg.setCurrentTime) svg.setCurrentTime(t);
+  const d = dibujoAnimado();
+  if (d) d.setCurrentTime(__DESDE__ + t);
   if (svgFijo && svgFijo.setCurrentTime) svgFijo.setCurrentTime(t);
   // Sigue devolviendo 1 y no undefined: quien llama hace
   // `Promise.resolve(pintar(t))`, asi que un valor pelado vale igual.
@@ -414,11 +440,17 @@ def _url_local(ruta):
     return "file:///" + os.path.abspath(ruta).replace("\\", "/")
 
 
-def _pagina_de(escena, mov, capa_svg, hyper, p, destino, capa_fija="", fps=30):
+def _pagina_de(escena, mov, capa_svg, hyper, p, destino, capa_fija="", fps=30,
+               animado=None):
     ancho, alto = [int(v) for v in p["resolucion"]]
     hw, hh = mov.get("hyperframe_px") or [3072, 2048]
     duracion = float(escena["t_out"]) - float(escena["t_in"])
+    objeto = ("" if not animado else
+              f'\n    <object id="animado" type="image/svg+xml" '
+              f'data="{_url_local(animado["ruta"])}"></object>')
     html = (PAGINA
+            .replace("__ANIMADO__", objeto)
+            .replace("__DESDE__", f'{float((animado or {}).get("desde") or 0):.4f}')
             .replace("__W__", str(ancho)).replace("__H__", str(alto))
             .replace("__HW__", str(hw)).replace("__HH__", str(hh))
             .replace("__FONDO__", _url_local(hyper))
@@ -493,7 +525,10 @@ def _medir_mezcla(orden):
 #: Lo que se le anade al final: negro, DESPUES del ultimo plano. No es un
 #: fundido sobre los ultimos segundos --eso se comeria contenido--, es cola: el
 #: video termina tres segundos despues de la ultima silaba en vez de en ella.
-COLA_NEGRO_S = 3.0
+#: Se cambia con ESTUDIO_COLA_S porque no todo formato aguanta lo mismo: en un
+#: short, tres segundos de negro son tiempo de sobra para pasar al siguiente.
+#: De aqui salen el clip de negro y el largo de la banda, asi que van a una.
+COLA_NEGRO_S = max(0.0, float(os.environ.get("ESTUDIO_COLA_S") or 3.0))
 
 #: Y el negro ENTRA desde el ultimo fotograma en vez de aparecer de golpe. Es
 #: el mismo motivo por el que existe la cola: cortar en seco de un dibujo a
@@ -987,9 +1022,14 @@ def renderizar_plano(tarea, navegador=None):
     pagina = _pagina_de(tarea["escena"], tarea["mov"], tarea["capa"],
                         tarea["hyper"], {"resolucion": tarea["resolucion"]},
                         os.path.join(carpeta, "escena.html"),
-                        capa_fija=tarea.get("capa_fija") or "", fps=fps)
+                        capa_fija=tarea.get("capa_fija") or "", fps=fps,
+                        animado=tarea.get("animado"))
 
     navegador.abrir(pagina)
+    # un SVG roto no da error: saldria la imagen quieta sin que nadie lo diga
+    if tarea.get("animado") and not navegador.evaluar("!!dibujoAnimado()"):
+        raise RuntimeError(f"{sid}: no carga el SVG animado "
+                           f"{tarea['animado']['ruta']} (¿mal formado?)")
     for numero in range(total):
         navegador.pintar(numero / float(fps))
         navegador.capturar(os.path.join(carpeta, f"f{numero + 1:05d}.png"))
@@ -1299,6 +1339,8 @@ def ejecutar(proyecto, params, avisar=None, unidades=None, solo_montar=False):
     resultados = {}
     clips = []
     tareas = []
+    dir_escenas = os.path.join(os.path.dirname(ruta_plan), "escenas")
+    por_id = {e["id"]: e for e in escenas}
     for indice, escena in enumerate(escenas):
         sid = escena["id"]
         uid = f"escena:{sid}"
@@ -1343,8 +1385,18 @@ def ejecutar(proyecto, params, avisar=None, unidades=None, solo_montar=False):
                 with open(ruta_fija, "r", encoding="utf-8") as fh:
                     fija = fh.read()
 
+        # EL SVG ANIMADO lo dejo assets junto a la imagen del plano. La segunda
+        # mitad de una toma larga sigue la linea de tiempo donde la dejo la
+        # primera, en vez de volver a empezar el gesto.
+        animado = None
+        ruta_animado = os.path.join(dir_escenas, f"{sid}.svg")
+        if os.path.exists(ruta_animado):
+            hogar = por_id.get(escena.get("sigue_a")) or escena
+            animado = {"ruta": ruta_animado,
+                       "desde": float(escena["t_in"]) - float(hogar["t_in"])}
+
         tareas.append({
-            "id": sid, "escena": {"id": sid, "t_in": escena["t_in"],
+            "id": sid, "animado": animado, "escena": {"id": sid, "t_in": escena["t_in"],
                                   "t_out": escena["t_out"]},
             "mov": {"ventana_ini": mov["ventana_ini"],
                     "ventana_fin": mov["ventana_fin"],

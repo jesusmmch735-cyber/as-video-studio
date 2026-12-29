@@ -4465,6 +4465,25 @@ def prueba_subtitulos():
     igual(subtitulos.limpiar_texto("por ciento veinte euros".split(), "es"),
           "por 120 euros", "solo si la cola es todo el tramo: 120 sigue siendo 120")
 
+    # UN MULTIPLO SUELTO NO ES UNA CIFRA: «y pide medio millon» salia «y pide
+    # medio 1,000,000», con la cifra mal y con el separador en ingles. Van sin
+    # idioma, que es como llegan desde callouts.
+    titulo("subtitulos: «millon» suelto no arranca una cifra")
+    for dicho, escrito in (
+            ("medio millón", "medio millón"),
+            ("y pide medio millón.", "y pide medio millón."),
+            ("pide medio millón de dólares", "pide medio millón de dólares"),
+            ("el millón", "el millón"),
+            ("millón", "millón"),
+            ("un millón", "1 millón"),
+            ("mil dólares", "1000 dólares"),
+            ("quince años", "15 años"),
+            ("once hombres", "11 hombres"),
+            ("quinientos mil dólares", "500.000 dólares"),
+            ("five hundred thousand dollars", "500,000 dollars")):
+        igual(subtitulos.limpiar_texto(dicho.split(), None), escrito,
+              f"«{dicho}» se escribe «{escrito}»")
+
     # Y SIN IDIOMA, QUE ES EL CASO DE VERDAD. `subtitulos.de_escena` lo recibe
     # de `p7.p.get("idioma")` y los params de callouts NO tienen esa clave: al
     # dibujar el video llega None siempre. La primera version de esto miraba el

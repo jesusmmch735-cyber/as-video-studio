@@ -1025,6 +1025,18 @@ def probar_render(proyecto, estado, params):
     pintadas = {uid: f["frames_transicion"] for uid, f in resultado["unidades"].items()
                 if f.get("frames_transicion")}
     ok(pintadas, f"alguna transicion deberia haberse pintado: {pintadas}")
+    # pintadas no basta: sin WebGL la pasada escribe fotogramas NEGROS sin error
+    negras = []
+    for uid in pintadas:
+        clip = os.path.join(proyecto.ruta_trabajo("render", crear=False),
+                            "clips", f"{uid.split(':', 1)[1]}.mp4")
+        foto = os.path.join(CARPETA, "_transicion.png")
+        subprocess.run([medios.ffmpeg(), "-v", "error", "-y", "-i", clip,
+                        "-frames:v", "1", foto], check=True,
+                       **medios.SIN_VENTANA)
+        if np.asarray(Image.open(foto).convert("L")).mean() < 30:
+            negras.append(uid)
+    igual(negras, [], "ninguna transicion empieza en negro")
     malos = [c["tipo"] for c in cortes.values()
              if c["tipo"] != "corte" and c["tipo"] not in transiciones.CATALOGO]
     igual(malos, [], "todas las transiciones repartidas estan en el catalogo")
@@ -1109,6 +1121,112 @@ def probar_render(proyecto, estado, params):
     probar_planificar_no_encoge(proyecto, params)
     probar_rehacer_uno_rehace_uno(proyecto, estado, params)
     return resultado
+
+
+def probar_plano_animado(proyecto, estado):
+    """Un plano con SVG animado junto a su PNG sale moviendose, y solo el.
+
+    Recorre la cadena: assets recoge el SVG, su contenido entra en la firma de
+    SU plano, callouts le quita el zoom y el render corre su linea de tiempo.
+    Al retirar el SVG el plano vuelve a la firma que tenia.
+    """
+    print("\n  [un plano con SVG animado]")
+    params = estado.params("assets")
+    plan = p6_assets.plan_actual(proyecto)
+    escena = next(e for e in plan["escenas"][1:]
+                  if not (e.get("cartela") or e.get("componente")
+                          or e.get("sigue_a")))
+    sid, uid = escena["id"], f"escena:{escena['id']}"
+    dur = float(escena["t_out"]) - float(escena["t_in"])
+
+    dibujos = os.path.join(CARPETA, "_dibujos")
+    os.makedirs(dibujos, exist_ok=True)
+    _lamina(os.path.join(dibujos, f"{sid}.png"), 7)
+    svg = os.path.join(dibujos, f"{sid}.svg")
+    ancho, alto = LIENZO_ARTE
+    cabeza = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{ancho}" '
+              f'height="{alto}" viewBox="0 0 {ancho} {alto}">'
+              f'<rect width="{ancho}" height="{alto}" fill="#ffffff"/>')
+    cuadro = '<rect x="100" y="200" width="300" height="300" fill="#ff0000"'
+    medios.escribir_texto(svg, f"{cabeza}{cuadro}/></svg>")
+    igual(p6_assets.dibujo_animado(dibujos, sid), None,
+          "un SVG quieto no cuenta: ese plano sigue saliendo de su PNG")
+    medios.escribir_texto(svg, (
+        f'{cabeza}{cuadro}><animate attributeName="x" from="100" to="1100" '
+        f'dur="{dur:.3f}s" fill="freeze"/></rect></svg>'))
+
+    def assets():
+        hecho = p6_assets.ejecutar(proyecto, estado.params("assets"),
+                                   avisador("p6"), unidades=[uid], rehacer=True)
+        p6_assets.propagar_dependencias(estado, hecho["dependencias"])
+        p6_assets.sellar_animados(estado, hecho["unidades"])
+        estado.completar("assets", hecho["salidas"], hecho["unidades"])
+
+    def sucias(paso):
+        return set(estado.unidades_obsoletas(paso))
+
+    original = p6_assets._carpeta_de_dibujos
+    p6_assets._carpeta_de_dibujos = lambda _destino: dibujos
+    try:
+        def foto_de_firmas(paso):
+            return {u: estado.firma_unidad(paso, u)
+                    for u in estado.unidades_declaradas(paso)
+                    if u.startswith("escena:")}
+
+        # por firmas y no por «obsoletas»: lo anterior de la suite deja el
+        # render entero pendiente y ahi no se veria que se mueve
+        antes = {paso: foto_de_firmas(paso)
+                 for paso in ("assets", "callouts", "render")}
+        assets()
+        montado = os.path.join(proyecto.ruta_paso("assets"), "escenas",
+                               f"{sid}.svg")
+        ok(os.path.exists(montado), "el SVG va con la version de assets")
+        for paso, firmas in antes.items():
+            movidas = [u for u, f in foto_de_firmas(paso).items()
+                       if firmas.get(u) != f]
+            igual(movidas, [uid],
+                  f"en {paso}, el SVG mueve la firma de ese plano y ninguna mas")
+        ok(uid in estado.unidades_obsoletas("callouts"),
+           "y su capa queda obsoleta")
+
+        capas = p7_callouts.ejecutar(proyecto, estado.params("callouts"),
+                                     avisador("p7"), unidades=[uid])
+        estado.completar("callouts", capas["salidas"], capas["unidades"])
+        base = proyecto.ruta_paso("callouts")
+        mov = medios.leer_json(os.path.join(base, "movimiento", f"{sid}.json"), {})
+        igual((mov.get("ventana_ini"), mov.get("ventana_fin")),
+              ([0.0, 0.0, 1.0, 1.0], [0.0, 0.0, 1.0, 1.0]),
+              "el plano animado no lleva zoom encima")
+
+        render = p8_render.ejecutar(proyecto, estado.params("render"),
+                                    avisador("p8"), unidades=[uid])
+        clip = os.path.join(proyecto.ruta_trabajo("render", crear=False),
+                            "clips", f"{sid}.mp4")
+
+        def centro_rojo(t):
+            foto = os.path.join(CARPETA, "_animado.png")
+            subprocess.run([medios.ffmpeg(), "-v", "error", "-y", "-ss",
+                            f"{t:.3f}", "-i", clip, "-frames:v", "1", foto],
+                           check=True, **medios.SIN_VENTANA)
+            a = np.asarray(Image.open(foto).convert("RGB")).astype(int)
+            xs = np.nonzero((a[:, :, 0] > 180) & (a[:, :, 1] < 80)
+                            & (a[:, :, 2] < 80))[1]
+            return float(xs.mean()) if xs.size else None
+
+        pronto, tarde = centro_rojo(dur * 0.45), centro_rojo(dur * 0.85)
+        ok(pronto is not None and tarde is not None and tarde - pronto > 40,
+           f"el cuadro del SVG avanza dentro del plano: {pronto} -> {tarde}")
+        estado.completar("render", render["salidas"], render["unidades"])
+
+        os.remove(svg)
+        assets()
+        ok(not os.path.exists(os.path.join(proyecto.ruta_paso("assets"),
+                                           "escenas", f"{sid}.svg")),
+           "sin SVG en los dibujos, tampoco queda en la version")
+        igual(estado.firma_unidad("assets", uid), antes["assets"][uid],
+              "y el plano vuelve a la firma de antes de animarlo")
+    finally:
+        p6_assets._carpeta_de_dibujos = original
 
 
 def probar_rehacer_uno_rehace_uno(proyecto, estado, params):
@@ -1414,6 +1532,7 @@ def main():
     params_render = {"fps": 12, "resolucion": [640, 360], "calidad_video": "baja"}
     estado.set_params("render", params_render)
     probar_render(proyecto, estado, params_render)
+    probar_plano_animado(proyecto, estado)
 
     # el gestor de trabajos es como lo llamara el estudio: en un hilo, con
     # progreso y con la marca de ejecutando limpiada al acabar

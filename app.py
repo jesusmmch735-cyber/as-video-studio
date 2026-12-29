@@ -399,6 +399,8 @@ def _correr_paso(avisar, ctx, paso_id, unidades, opciones=None):
     if paso_id == "assets":
         dependencias = resultado.get("dependencias") if isinstance(resultado, dict) else None
         modulo.propagar_dependencias(ctx.estado, dependencias)
+        # el contenido de cada SVG animado, a la firma de su plano
+        modulo.sellar_animados(ctx.estado, mapa)
         # Y la cartela de un plano absorbido pasa al plano que la lleva ANTES de
         # que el retiro de mas abajo borre sus params: si no, se pierde sin
         # aviso y su tramo vuelve a planos sin dirigir (ver

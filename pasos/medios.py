@@ -62,6 +62,9 @@ EDGES = tuple(f for f in (os.environ.get("ESTUDIO_EDGE"),) if f) + (
     "/usr/bin/microsoft-edge",
     "/opt/microsoft/msedge/msedge",
     "/usr/bin/chromium",
+    # macOS, al final por lo mismo: aqui no hay ninguna de las de arriba
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
 )
 
 # escribir_json, leer_json y huella se REEXPORTAN a proposito: los pasos
@@ -282,11 +285,13 @@ _UNIDADES = {
            "eighty": 80, "ninety": 90},
 }
 
-#: Los multiplicadores EN PLURAL, que no empiezan un numero por si solos:
+#: Los multiplicadores que no empiezan un numero por si solos. En plural,
 #: «millones de personas» es una cantidad indefinida, no 1.000.000 de personas.
-#: En singular si («mil personas», «un millon»), y por eso la tabla es de
-#: palabras y no una regla sobre la ese final.
-_MULTIPLOS_PLURAL = {"millones", "millardos", "billones"}
+#: Y en singular pasa lo mismo sin un numero o un «un» delante: en «medio
+#: millon» o «el millon» no se ha dicho ninguna cifra, y arrancar ahi escribia
+#: «medio 1.000.000». «mil» no esta: suelto si es 1.000.
+_MULTIPLOS_SIN_ARRANQUE = {"millon", "millones", "millardo", "millardos",
+                           "billon", "billones"}
 
 #: Los multiplicadores, que son los que hacen que «treinta millones» sea un
 #: tramo de dos palabras y no dos numeros seguidos.
@@ -447,7 +452,11 @@ def _separador_decimal(trozo, idioma=None):
     si el tramo trae un «medio», ese «medio» solo esta en una de las dos tablas
     y no hay nada que suponer.
 
-    Y SI NO HAY NINGUNA, MANDA EL IDIOMA. Antes se caia al punto, y de ahi salia
+    Y si no hay mitad, mandan las propias palabras del numero («quinientos mil»
+    solo se dice en castellano): los subtitulos llegan SIN idioma, y con el
+    punto de reserva salia «500,000» en un video en castellano.
+
+    SI TAMPOCO, MANDA EL IDIOMA. Antes se caia al punto, y de ahi salia
     un separador de miles equivocado en cuanto la frase no llevaba mitades:
     «trescientos mil» en castellano salia «300,000», que es como se escribe en
     ingles. El idioma lo sabe quien llama --viene del video-- y solo hacia falta
@@ -456,6 +465,10 @@ def _separador_decimal(trozo, idioma=None):
     for codigo, palabras in _MITADES.items():
         if any(p in palabras for p in (trozo or ())):
             return _DECIMAL.get(codigo, ".")
+    for codigo in _UNIDADES:
+        if any(p in _UNIDADES[codigo] or p in _MULTIPLOS[codigo]
+               for p in (trozo or ())):
+            return _DECIMAL[codigo]
     for codigo in _DECIMAL:
         if str(idioma or "").lower().startswith(codigo):
             return _DECIMAL[codigo]
@@ -542,11 +555,11 @@ def numeros_dichos(palabras_llanas, idioma=None, cortes=None):
         if palabras[i] in _DEBILES and not empieza_la_debil(i):
             i += 1
             continue
-        if palabras[i] in _MULTIPLOS_PLURAL:
-            # «millones de personas» no es «1000000 de personas»: un multiplo en
-            # plural y sin cifra delante es una cantidad indefinida. Con cifra
-            # delante el tramo no EMPIEZA aqui, asi que «treinta millones» no se
-            # entera de esto.
+        if palabras[i] in _MULTIPLOS_SIN_ARRANQUE:
+            # «millones de personas» no es «1000000 de personas», ni «medio
+            # millon» es «medio 1000000». Con cifra o «un» delante el tramo no
+            # EMPIEZA aqui, asi que «treinta millones» y «un millon» no se
+            # enteran de esto.
             i += 1
             continue
         total, actual, mayor, visto, j = 0.0, 0.0, 0.0, False, i

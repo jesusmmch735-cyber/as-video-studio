@@ -1463,6 +1463,13 @@ def ejecutar(proyecto, params, avisar=None, unidades=None):
         entrada = movimiento.calcular({"escenas": [escena]}, dir_escenas,
                                       dirs["hyper"], os.path.join(dir_assets, "sets"),
                                       int(p["escala_hyper"]))[0]
+        # UN PLANO ANIMADO NO LLEVA ZOOM: la camara ya va dentro de su SVG, y
+        # otra encima se sumaria y le comeria los bordes. Se quita aqui y no en
+        # el render para que la previa y la region segura digan lo mismo.
+        if os.path.exists(os.path.join(dir_escenas, f"{sid}.svg")):
+            entrada.update(escala_ini=1.0, escala_fin=1.0,
+                           ventana_ini=[0.0, 0.0, 1.0, 1.0],
+                           ventana_fin=[0.0, 0.0, 1.0, 1.0])
         evitar = _zonas_de_unidad(p, uid)
         apagada = _sin_callout(p, uid)
         if cartelas.sobre_imagen(escena):

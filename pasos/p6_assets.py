@@ -3539,12 +3539,58 @@ CARPETA_DIBUJOS = os.path.join(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__))), "data", "ilustraciones")
 
 
-def _dibujo_a_mano(destino, prompt):
-    """La ruta del dibujo a mano de este plano, o None si va por el motor."""
+def _carpeta_de_dibujos(destino):
+    """La carpeta de dibujos a mano del video al que pertenece `destino`."""
     partes = os.path.normpath(destino).split(os.sep)
     if "proyectos" not in partes or partes.index("proyectos") + 1 >= len(partes):
         return None
-    carpeta = os.path.join(CARPETA_DIBUJOS, partes[partes.index("proyectos") + 1])
+    return os.path.join(CARPETA_DIBUJOS, partes[partes.index("proyectos") + 1])
+
+
+def dibujo_animado(carpeta, nombre):
+    """El SVG animado que acompana al dibujo `nombre`, o None.
+
+    Hacen falta los dos: el PNG es el fondo, la miniatura y la vista previa, y
+    el SVG lo que se mueve en el video. Un SVG sin animacion (el fuente del que
+    salio un PNG quieto) no cuenta, para que esos videos sigan como estaban.
+    """
+    if not carpeta:
+        return None
+    svg = os.path.join(carpeta, nombre + ".svg")
+    if not (os.path.isfile(svg)
+            and os.path.isfile(os.path.join(carpeta, nombre + ".png"))):
+        return None
+    with open(svg, "r", encoding="utf-8", errors="replace") as fh:
+        texto = fh.read()
+    return svg if "<animate" in texto or "<set " in texto else None
+
+
+def _poner_animado(escena, destino, ficha):
+    """Deja junto a la imagen del plano su SVG animado, y lo apunta en la ficha.
+
+    Va con la version de assets, como el PNG: asi revertir y mudar el video se
+    llevan el movimiento. El que sobre se borra, porque `sembrar_trabajo` copia
+    la version anterior entera y un SVG retirado seguiria animando el plano.
+    """
+    svg = None
+    if not (cartelas.sin_imagen(escena) or escena.get("componente")):
+        svg = dibujo_animado(_carpeta_de_dibujos(destino),
+                             escena.get("sigue_a") or escena["id"])
+    puesto = os.path.splitext(destino)[0] + ".svg"
+    ficha.pop("animado", None)
+    if svg:
+        medios.copiar(svg, puesto)
+        ficha["animado"] = medios.huella_fichero(puesto)
+    elif os.path.exists(puesto):
+        medios.borrar(puesto)
+    return ficha
+
+
+def _dibujo_a_mano(destino, prompt):
+    """La ruta del dibujo a mano de este plano, o None si va por el motor."""
+    carpeta = _carpeta_de_dibujos(destino)
+    if not carpeta:
+        return None
     nombre = os.path.splitext(os.path.basename(destino))[0]
     hecho = os.path.join(carpeta, nombre + ".png")
     if os.path.exists(hecho):
@@ -3718,12 +3764,12 @@ def _recolocar_escenas(carpeta, escenas):
     os.makedirs(tmp, exist_ok=True)
     por_id = {e["id"]: e for e in escenas}
     for origen in sorted(set(mueve.values())):
-        for ext in (".png", ".json"):
+        for ext in (".png", ".json", ".svg"):
             suyo = os.path.join(carpeta, origen + ext)
             if os.path.exists(suyo):
                 os.replace(suyo, os.path.join(tmp, origen + ext))
     for destino, origen in sorted(mueve.items()):
-        for ext in (".png", ".json"):
+        for ext in (".png", ".json", ".svg"):
             suyo = os.path.join(tmp, origen + ext)
             if os.path.exists(suyo):
                 os.replace(suyo, os.path.join(carpeta, destino + ext))
@@ -3882,6 +3928,9 @@ def _generar_escenas(plan, dirs, p, trabajo, toca, unidades, resultados, avisar,
                     not _mismo_dicho(_texto_clave(ficha), _texto_clave(escena))
                     and (medios.normalizar_texto(ficha.get("vale_para") or "")
                          != _texto_clave(escena)))
+                # Solo en la pasada completa, que es la que sella este plano
+                if unidades is None:
+                    _poner_animado(escena, destino, ficha)
                 with cerrojo:
                     resultados[uid] = ficha
                 continue
@@ -3967,9 +4016,11 @@ def _generar_escenas(plan, dirs, p, trabajo, toca, unidades, resultados, avisar,
                           f"pagarlo otra vez", flush=True)
                     previas[sid] = destino
                     orden_cadena.append(sid)
+                    reaprovechada = _poner_animado(
+                        escena, destino,
+                        dict(previa, origen="conservado", reaprovechada=True))
                     with cerrojo:
-                        resultados[uid] = dict(previa, origen="conservado",
-                                               reaprovechada=True)
+                        resultados[uid] = reaprovechada
                     continue
                 escena_final = escena
                 corregido = None
@@ -4065,6 +4116,7 @@ def _generar_escenas(plan, dirs, p, trabajo, toca, unidades, resultados, avisar,
                      "prompt": prompt,
                      "referencias": [{"papel": r["papel"], "ruta": r["ruta"]}
                                      for r in referencias], **meta}
+            _poner_animado(escena, destino, ficha)
             medios.escribir_json(ficha_json, ficha)
             with cerrojo:
                 resultados[uid] = ficha
@@ -5270,6 +5322,37 @@ def reubicar_cartelas(estado, plan, paso="assets"):
     if not cambios:
         return []
     estado.actualizar_params(paso, {"unidades": cambios}, del_propio_paso=True)
+    return sorted(cambios)
+
+
+def sellar_animados(estado, fichas, paso="assets"):
+    """Mete en la firma de cada plano el contenido de su SVG animado.
+
+    El nucleo solo ve params, no el contenido de un dibujo: sin esto, redibujar
+    el movimiento de un plano no dejaria obsoleto ni su capa ni su clip. Va en
+    los params de SU unidad, asi que mueve ese plano y ninguno mas, y solo se
+    escribe donde hay (o habia) SVG: un video sin animados no cambia de firma.
+
+    `fichas` son las unidades que esta pasada va a sellar, y como
+    `propagar_dependencias` se llama justo antes de completar().
+    """
+    previos = (estado.params(paso) or {}).get("unidades") or {}
+    cambios = {}
+    for uid, salida in (fichas or {}).items():
+        if not str(uid).startswith("escena:"):
+            continue
+        huella = salida.get("animado") if isinstance(salida, dict) else None
+        ficha = previos.get(uid)
+        ficha = dict(ficha) if isinstance(ficha, dict) else {}
+        if ficha.get("animado") == huella:
+            continue
+        if huella:
+            ficha["animado"] = huella
+        else:
+            ficha.pop("animado", None)
+        cambios[uid] = ficha
+    if cambios:
+        estado.actualizar_params(paso, {"unidades": cambios}, del_propio_paso=True)
     return sorted(cambios)
 
 
