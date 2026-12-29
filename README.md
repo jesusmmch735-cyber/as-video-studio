@@ -211,6 +211,8 @@ aislamiento por proceso:
 | `ESTUDIO_MOTORES`, `ESTUDIO_FUENTES` | los motores y las tipografías |
 | `ESTUDIO_EDGE`, `ESTUDIO_FFMPEG`, `ESTUDIO_FFPROBE` | los ejecutables |
 | `ESTUDIO_LOTES` | cuántos planos se renderizan a la vez |
+| `ESTUDIO_CDP_PLAZO_S` | segundos que se espera cada respuesta del navegador del render (60) |
+| `ESTUDIO_LOTE_SILENCIO_S` | segundos sin avanzar antes de matar y relanzar un lote (600) |
 | `ESTUDIO_SIMULAR=1` | no sale a ninguna API de pago: lo usan las pruebas |
 
 **`ESTUDIO_ESTADISTICAS` importa más de lo que parece.** El histórico guarda 30
