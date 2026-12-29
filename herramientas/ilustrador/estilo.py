@@ -14,11 +14,19 @@ import math
 import os
 import random
 import subprocess
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from pasos import medios  # noqa: E402
 
 W, H = 1024, 1536
 TINTA = "#0f0e26"
-EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+# El mismo navegador que usa el render (ESTUDIO_EDGE manda), para que un plano
+# se dibuje igual aqui y alli. Si no hay ninguno se deja la ruta de Windows y el
+# fallo sale al rasterizar, no al importar el modulo.
+EDGE = next((r for r in medios.EDGES if os.path.exists(r)),
+            r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 
 DEFS = f"""<defs>
 <radialGradient id="sombraCabeza" cx="0.36" cy="0.3" r="0.8">

@@ -22,7 +22,7 @@ websocket-client==1.9.0
 
 # La voz: edge-tts (voces neurales de Microsoft), gratis y sin clave. Sustituye
 # a Cartesia en la migracion. Devuelve mp3; se convierte a wav con ffmpeg.
-edge-tts==7.0.0
+edge-tts==7.4.3
 
 # Solo los analisis de canales de herramientas/ (canal_top, transcripciones):
 # el estudio arranca igual sin ellas.
