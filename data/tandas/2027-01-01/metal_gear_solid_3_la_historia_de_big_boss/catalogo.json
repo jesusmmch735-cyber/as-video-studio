@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "snake": {
+      "nombre": "Naked Snake",
+      "descripcion": "Naked Snake, pelo castaño, barba de días, bandana negra en la frente, traje de camuflaje verde, mirada seria"
+    },
+    "boss": {
+      "nombre": "The Boss",
+      "descripcion": "The Boss, mujer de pelo rubio platino corto, traje blanco de combate ajustado, cicatriz en el pecho (en forma de serpiente, sin mostrar herida), mirada serena"
+    },
+    "volgin": {
+      "nombre": "coronel Volgin",
+      "descripcion": "coronel Volgin, gigante ruso con cicatrices en la cara, uniforme con charreteras y electricidad azul en las manos"
+    },
+    "presidente": {
+      "nombre": "presidente de EE. UU. en su despacho (de espaldas o en sombra)",
+      "descripcion": "presidente de EE. UU. en su despacho (de espaldas o en sombra)"
+    }
+  },
+  "sets": {
+    "selva": {
+      "nombre": "selva",
+      "descripcion": "selva soviética densa con niebla"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio soviético con explosión nuclear de lejos (hongo cartoon)"
+    },
+    "fortaleza": {
+      "nombre": "fortaleza",
+      "descripcion": "fortaleza de Volgin con el tanque gigante"
+    },
+    "flores": {
+      "nombre": "flores",
+      "descripcion": "campo de flores blancas bajo cielo azul"
+    },
+    "tumba": {
+      "nombre": "tumba",
+      "descripcion": "tumba sencilla con una cruz en el bosque"
+    }
+  }
+}

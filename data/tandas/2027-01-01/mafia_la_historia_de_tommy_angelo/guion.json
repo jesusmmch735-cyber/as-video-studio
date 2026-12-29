@@ -1,0 +1,70 @@
+{
+  "titulo": "Mafia: la historia de Tommy Angelo",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Tommy Angelo entró en la mafia por culpa de una carrera de taxi.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1930, Lost Heaven, en plena ley seca. Tommy es un taxista honrado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Una noche, dos mafiosos heridos se meten en su taxi y le obligan a huir de unos sicarios.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Tommy los salva, y su jefe, Don Salieri, le paga bien y le ofrece trabajo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Él dice que no. Pero al día siguiente, los rivales destrozan su taxi y van a por él.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Así que corre al bar de Salieri, y entra en la familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Con los años, Tommy se convierte en uno de los mejores hombres de Salieri.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Pero descubre que Salieri le mintió: traficaban con droga, cuando le habían jurado que no.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Tommy y su amigo Paulie atracan un banco para irse por su cuenta, y Paulie aparece muerto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Perseguido por la familia, Tommy testifica ante la policía a cambio de protección.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Salieri cae, y Tommy vive años tranquilo con su mujer y su hija, con otro nombre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Hasta que un día, regando el jardín, dos hombres se le acercan: el señor Salieri le manda saludos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías aceptado el trabajo?",
+      "abre_seccion": false
+    }
+  ]
+}

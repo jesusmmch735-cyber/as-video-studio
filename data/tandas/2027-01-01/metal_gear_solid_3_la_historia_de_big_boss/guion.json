@@ -1,0 +1,70 @@
+{
+  "titulo": "Metal Gear Solid 3: la historia de Big Boss",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Big Boss tuvo que matar a la mujer que lo crió como soldado.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1964, plena Guerra Fría. Naked Snake es un soldado de élite estadounidense.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Su mentora es The Boss, la mejor soldado de la historia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero en una misión en la Unión Soviética, The Boss deserta y se pasa al bando ruso.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Y le entrega al coronel Volgin dos bombas nucleares estadounidenses.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Volgin lanza una contra un laboratorio soviético, y el mundo culpa a Estados Unidos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Para evitar una guerra nuclear, Snake recibe una orden: matar a The Boss.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Atraviesa la selva, sobrevive a Volgin y destruye su arma gigante.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Al final, la encuentra en un campo de flores blancas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Ella no huye: lucha, pierde, y le pide que acabe con ella.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Después, Snake descubre la verdad: The Boss nunca traicionó a nadie. Su deserción era una misión secreta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Su país la sacrificó para tapar el escándalo. Y a él le dan una medalla: el título de Big Boss.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías cumplido la orden?",
+      "abre_seccion": false
+    }
+  ]
+}

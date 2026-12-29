@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "jin": {
+      "nombre": "Jin Sakai",
+      "descripcion": "Jin Sakai, samurái joven, pelo negro recogido en moño, barba corta; armadura samurái azul y blanca; como Fantasma: máscara oni negra y capucha"
+    },
+    "shimura": {
+      "nombre": "Lord Shimura",
+      "descripcion": "Lord Shimura, tío de Jin, mayor, barba gris, armadura dorada y roja, serio"
+    },
+    "khan": {
+      "nombre": "Khotun Khan",
+      "descripcion": "Khotun Khan, general mongol, barba negra, casco de pieles, armadura de cuero, sonrisa cruel"
+    },
+    "mongoles": {
+      "nombre": "soldados mongoles con cascos puntiagudos y escudos",
+      "descripcion": "soldados mongoles con cascos puntiagudos y escudos"
+    },
+    "aldeanos": {
+      "nombre": "aldeanos japoneses agradecidos",
+      "descripcion": "aldeanos japoneses agradecidos"
+    }
+  },
+  "sets": {
+    "playa": {
+      "nombre": "playa",
+      "descripcion": "playa de Komoda con barcos mongoles y niebla"
+    },
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "castillo japonés en llamas de noche"
+    },
+    "bosque": {
+      "nombre": "bosque",
+      "descripcion": "bosque de arces rojos"
+    },
+    "aldea": {
+      "nombre": "aldea",
+      "descripcion": "aldea japonesa liberada"
+    },
+    "campo_hierba": {
+      "nombre": "campo_hierba",
+      "descripcion": "campo de hierba plateada mecida por el viento con un árbol"
+    }
+  }
+}

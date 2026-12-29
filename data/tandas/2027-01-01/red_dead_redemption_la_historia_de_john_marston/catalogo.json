@@ -1,0 +1,58 @@
+{
+  "reparto": {
+    "john": {
+      "nombre": "John Marston",
+      "descripcion": "John Marston, pelo negro largo hasta la nuca, cicatrices en la mejilla, sombrero vaquero negro, camisa y chaqueta de cuero, revólver"
+    },
+    "abigail": {
+      "nombre": "Abigail",
+      "descripcion": "Abigail, mujer de John, pelo castaño recogido, vestido sencillo de granja"
+    },
+    "jack": {
+      "nombre": "Jack",
+      "descripcion": "Jack, hijo de John, adolescente con libro; de adulto: parecido a John con sombrero"
+    },
+    "ross": {
+      "nombre": "Edgar Ross",
+      "descripcion": "Edgar Ross, agente federal, bigote canoso, traje y sombrero hongo, mirada fría"
+    },
+    "dutch": {
+      "nombre": "Dutch van der Linde",
+      "descripcion": "Dutch van der Linde, mayor, pelo negro con canas, abrigo, mirada perdida"
+    },
+    "bill": {
+      "nombre": "Bill Williamson",
+      "descripcion": "Bill Williamson, forajido corpulento, bigote y sombrero"
+    },
+    "javier": {
+      "nombre": "Javier Escuella",
+      "descripcion": "Javier Escuella, forajido mexicano, pelo largo, chaqueta de charro"
+    }
+  },
+  "sets": {
+    "rancho": {
+      "nombre": "rancho",
+      "descripcion": "rancho de madera con corral y pradera"
+    },
+    "fuerte": {
+      "nombre": "fuerte",
+      "descripcion": "fuerte del desierto"
+    },
+    "mexico": {
+      "nombre": "mexico",
+      "descripcion": "pueblo mexicano bajo el sol"
+    },
+    "nieve": {
+      "nombre": "nieve",
+      "descripcion": "montaña nevada con acantilado"
+    },
+    "atardecer": {
+      "nombre": "atardecer",
+      "descripcion": "rancho rodeado de soldados al atardecer"
+    },
+    "tumba": {
+      "nombre": "tumba",
+      "descripcion": "colina con dos tumbas"
+    }
+  }
+}

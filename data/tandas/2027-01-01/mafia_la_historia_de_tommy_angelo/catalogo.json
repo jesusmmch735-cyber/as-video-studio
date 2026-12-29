@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "tommy": {
+      "nombre": "Tommy Angelo",
+      "descripcion": "Tommy Angelo, joven de pelo castaño engominado, gorra plana de taxista y chaqueta; después traje marrón de rayas y sombrero fedora; de mayor: canoso con chaleco de punto"
+    },
+    "salieri": {
+      "nombre": "Don Ennio Salieri",
+      "descripcion": "Don Ennio Salieri, mafioso mayor, bigote, traje negro, anillo, mirada calculadora"
+    },
+    "paulie": {
+      "nombre": "Paulie",
+      "descripcion": "Paulie, amigo de Tommy, bajito, pelo negro, traje gris, sonriente"
+    },
+    "sam": {
+      "nombre": "Sam",
+      "descripcion": "Sam, mafioso alto de la familia, traje oscuro"
+    },
+    "sicarios": {
+      "nombre": "sicarios de la familia rival Morello con gabardinas y metralletas Thompson",
+      "descripcion": "sicarios de la familia rival Morello con gabardinas y metralletas Thompson"
+    },
+    "detective": {
+      "nombre": "detective Norman",
+      "descripcion": "detective Norman, gabardina y sombrero"
+    }
+  },
+  "sets": {
+    "ciudad_30": {
+      "nombre": "ciudad_30",
+      "descripcion": "calle de Lost Heaven años 30 de noche con coches clásicos y neones"
+    },
+    "taxi": {
+      "nombre": "taxi",
+      "descripcion": "taxi amarillo antiguo por dentro"
+    },
+    "bar": {
+      "nombre": "bar",
+      "descripcion": "bar de Salieri con barra de madera"
+    },
+    "banco": {
+      "nombre": "banco",
+      "descripcion": "banco de mármol"
+    },
+    "jardin": {
+      "nombre": "jardin",
+      "descripcion": "casa con jardín y valla blanca, mañana soleada"
+    }
+  }
+}

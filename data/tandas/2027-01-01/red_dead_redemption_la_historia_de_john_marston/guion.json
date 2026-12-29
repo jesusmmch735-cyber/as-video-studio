@@ -1,0 +1,70 @@
+{
+  "titulo": "Red Dead Redemption: la historia de John Marston",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El gobierno obligó a John Marston a cazar a su propia banda, y después lo traicionó.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1911. John dejó el crimen y vive en un rancho con su mujer, Abigail, y su hijo, Jack.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Hasta que unos agentes federales se llevan a su familia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "El trato: si quiere volver a verlos, tiene que cazar a los hombres de su antigua banda.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Va a por Bill Williamson, y lo reciben a tiros. Lo persigue hasta México, y después a Javier Escuella.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Al final queda el líder: Dutch van der Linde, el hombre que lo crió.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Dutch, acorralado, le dice que el gobierno siempre necesitará un monstruo nuevo. Y salta al vacío.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "John vuelve a casa, y por fin trabaja el rancho en paz.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero los agentes no han terminado: él también era de la banda.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Un día, un ejército rodea el rancho. John pone a salvo a Abigail y a Jack...",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "...y sale solo a enfrentarse a todos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Años después, Jack, ya adulto, encuentra al agente que lo ordenó. Y se venga.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías hecho el trato?",
+      "abre_seccion": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "max": {
+      "nombre": "Max Payne",
+      "descripcion": "Max Payne, pelo negro corto engominado, mandíbula marcada, cara de pocos amigos, chaqueta de cuero negra y camisa"
+    },
+    "michelle": {
+      "nombre": "Michelle",
+      "descripcion": "Michelle, esposa de Max, pelo castaño, sonrisa dulce (solo en recuerdos, con la cuna del bebé)"
+    },
+    "alex": {
+      "nombre": "Alex Balder",
+      "descripcion": "Alex Balder, compañero de Max, bigote, gabardina"
+    },
+    "horne": {
+      "nombre": "Nicole Horne",
+      "descripcion": "Nicole Horne, empresaria, pelo rubio recogido, traje de chaqueta blanco, mirada gélida"
+    },
+    "matones": {
+      "nombre": "matones drogados con ojos rojos y chaquetas (sin gore)",
+      "descripcion": "matones drogados con ojos rojos y chaquetas (sin gore)"
+    },
+    "woden": {
+      "nombre": "Alfred Woden",
+      "descripcion": "Alfred Woden, anciano elegante con bastón (solo de lejos)"
+    }
+  },
+  "sets": {
+    "casa": {
+      "nombre": "casa",
+      "descripcion": "casa de Max de noche, puerta abierta y luz roja"
+    },
+    "calle_nieve": {
+      "nombre": "calle_nieve",
+      "descripcion": "calle de Nueva York de noche con tormenta de nieve"
+    },
+    "comisaria": {
+      "nombre": "comisaria",
+      "descripcion": "oficina de la brigada antidroga"
+    },
+    "metro": {
+      "nombre": "metro",
+      "descripcion": "estación de metro abandonada"
+    },
+    "rascacielos": {
+      "nombre": "rascacielos",
+      "descripcion": "azotea del rascacielos con helipuerto en la ventisca"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio militar con viales azules"
+    }
+  }
+}
