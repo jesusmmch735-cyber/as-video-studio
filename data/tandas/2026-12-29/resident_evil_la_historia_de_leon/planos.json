@@ -1,0 +1,224 @@
+{
+  "proyecto": "resident_evil_la_historia_de_leon",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/resident_evil_la_historia_de_leon",
+  "hojas": [
+    "ashley",
+    "claire",
+    "leon"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.35,
+      "texto": "Su primer día como policía fue el peor de la historia",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.35,
+      "duracion_s": 2.47,
+      "texto": "1998 Leon Kennedy",
+      "set": null,
+      "personajes": [
+        "leon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.82,
+      "duracion_s": 2.94,
+      "texto": "llega a Raccoon City para empezar en la comisaría",
+      "set": "comisaria",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.76,
+      "duracion_s": 3.98,
+      "texto": "Pero un virus de la empresa Umbrella ha convertido la ciudad en zombis",
+      "set": "comisaria",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.74,
+      "duracion_s": 4.4,
+      "texto": "Leon sobrevive junto a Claire Redfield una chica que buscaba a su hermano",
+      "set": "comisaria",
+      "personajes": [
+        "claire",
+        "leon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 17.14,
+      "duracion_s": 2.75,
+      "texto": "Y descubre que Umbrella fabricaba armas biológicas",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.89,
+      "duracion_s": 2.23,
+      "texto": "a escondidas bajo la ciudad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 22.11,
+      "duracion_s": 2.4,
+      "texto": "Escapan justo antes de que el gobierno borre",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.51,
+      "duracion_s": 2.32,
+      "texto": "Raccoon City del mapa con un misil",
+      "set": "misil",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.83,
+      "duracion_s": 3.41,
+      "texto": "Pero el gobierno no lo deja ir sabe demasiado",
+      "set": "misil",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.24,
+      "duracion_s": 2.7,
+      "texto": "Así que lo convierte en agente secreto",
+      "set": "misil",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.94,
+      "duracion_s": 3.65,
+      "texto": "Seis años después su misión rescatar a Ashley la",
+      "set": null,
+      "personajes": [
+        "ashley"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.59,
+      "duracion_s": 3.5,
+      "texto": "hija del presidente secuestrada en un pueblo de España",
+      "set": "pueblo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.09,
+      "duracion_s": 3.47,
+      "texto": "Los aldeanos no son zombis un parásito las Plagas",
+      "set": "pueblo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 43.56,
+      "duracion_s": 2.34,
+      "texto": "los controla como marionetas",
+      "set": "pueblo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.9,
+      "duracion_s": 4.24,
+      "texto": "Detrás hay una secta que quiere infectarla para controlar al presidente",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 50.14,
+      "duracion_s": 2.7,
+      "texto": "Leon y Ashley también acaban infectados y se",
+      "set": null,
+      "personajes": [
+        "ashley"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 52.84,
+      "duracion_s": 2.41,
+      "texto": "arrancan el parásito con una máquina",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 55.25,
+      "duracion_s": 4.08,
+      "texto": "Leon destruye la secta y vuelve a casa con Ashley sana y salva",
+      "set": null,
+      "personajes": [
+        "ashley"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 59.33,
+      "duracion_s": 2.85,
+      "texto": "Tú habrías aguantado lo que aguantó Leon",
+      "set": null,
+      "personajes": [
+        "leon"
+      ],
+      "hecho": false
+    }
+  ]
+}

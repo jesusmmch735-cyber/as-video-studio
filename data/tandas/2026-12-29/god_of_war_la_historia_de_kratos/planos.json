@@ -1,0 +1,226 @@
+{
+  "proyecto": "god_of_war_la_historia_de_kratos",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/god_of_war_la_historia_de_kratos",
+  "hojas": [
+    "ares",
+    "familia",
+    "kratos",
+    "oraculo"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.14,
+      "texto": "Kratos mató a su propia familia sin saberlo",
+      "set": null,
+      "personajes": [
+        "familia"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.14,
+      "duracion_s": 2.4,
+      "texto": "Era el general más temido de Esparta y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.53,
+      "duracion_s": 2.28,
+      "texto": "nunca había perdido una batalla",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 7.82,
+      "duracion_s": 2.46,
+      "texto": "Hasta que a punto de morir en una batalla",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.27,
+      "duracion_s": 3.14,
+      "texto": "le ofrece su vida a Ares el dios de la guerra",
+      "set": null,
+      "personajes": [
+        "ares"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.41,
+      "duracion_s": 3.59,
+      "texto": "Ares lo salva y le encadena dos espadas a los brazos",
+      "set": null,
+      "personajes": [
+        "ares"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.0,
+      "duracion_s": 3.08,
+      "texto": "Desde entonces Kratos mata en su nombre",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.08,
+      "duracion_s": 2.39,
+      "texto": "Una noche Ares lo manda a arrasar una",
+      "set": null,
+      "personajes": [
+        "ares"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.47,
+      "duracion_s": 3.51,
+      "texto": "aldea y Kratos entra en un templo golpeando a ciegas",
+      "set": "aldea",
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.98,
+      "duracion_s": 3.32,
+      "texto": "Eran su mujer y su hija Ares las había puesto",
+      "set": "aldea",
+      "personajes": [
+        "ares"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.3,
+      "duracion_s": 3.11,
+      "texto": "allí para que nada lo atara a su vida de antes",
+      "set": "aldea",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.41,
+      "duracion_s": 2.3,
+      "texto": "La oráculo de la aldea lo maldice las",
+      "set": "aldea",
+      "personajes": [
+        "oraculo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.7,
+      "duracion_s": 3.19,
+      "texto": "cenizas de su familia se le pegan a la piel para siempre",
+      "set": null,
+      "personajes": [
+        "familia"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.9,
+      "duracion_s": 4.4,
+      "texto": "Por eso es blanco Por eso lo llaman el Fantasma de Esparta",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 42.3,
+      "duracion_s": 3.77,
+      "texto": "Diez años sirve a los dioses para que le borren las pesadillas",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 46.07,
+      "duracion_s": 3.98,
+      "texto": "Y la diosa Atenea le da la última misión matar a Ares",
+      "set": null,
+      "personajes": [
+        "ares"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 50.05,
+      "duracion_s": 3.98,
+      "texto": "Kratos abre la Caja de Pandora se hace gigante y lo mata",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.02,
+      "duracion_s": 3.78,
+      "texto": "Pero los dioses nunca le borran las pesadillas y años después Kratos",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 57.81,
+      "duracion_s": 4.21,
+      "texto": "destruye el Olimpo Tú habrías perdonado a los dioses",
+      "set": "olimpo",
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

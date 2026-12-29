@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "peter": {
+      "nombre": "Peter Parker",
+      "descripcion": "Peter Parker, joven castaño con pelo revuelto, sudadera; como Spider-Man: traje rojo y azul con araña blanca grande en el pecho"
+    },
+    "otto": {
+      "nombre": "Otto Octavius",
+      "descripcion": "Otto Octavius, 50 años, pelo castaño despeinado, gafas redondas, bata de laboratorio; como Doctor Octopus: gafas verdes y cuatro brazos mecánicos dorados a la espalda"
+    },
+    "may": {
+      "nombre": "tía May",
+      "descripcion": "tía May, mujer mayor, pelo blanco recogido, cárdigan, sonrisa dulce"
+    },
+    "norman": {
+      "nombre": "Norman Osborn",
+      "descripcion": "Norman Osborn, alcalde, traje caro, pelo canoso, gesto arrogante"
+    },
+    "siniestros": {
+      "nombre": "los Seis Siniestros en silueta (Electro",
+      "descripcion": "los Seis Siniestros en silueta (Electro, Rhino, Escorpión, Buitre, Señor Negativo)"
+    }
+  },
+  "sets": {
+    "nueva_york": {
+      "nombre": "nueva_york",
+      "descripcion": "rascacielos de Nueva York al atardecer"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio de Otto con brazos robóticos"
+    },
+    "oficina_alcalde": {
+      "nombre": "oficina_alcalde",
+      "descripcion": "despacho del alcalde"
+    },
+    "carcel": {
+      "nombre": "carcel",
+      "descripcion": "la Balsa, prisión de supervillanos"
+    },
+    "oscorp": {
+      "nombre": "oscorp",
+      "descripcion": "azotea de la torre Oscorp de noche"
+    },
+    "hospital": {
+      "nombre": "hospital",
+      "descripcion": "habitación del refugio con la tía May en la cama"
+    }
+  }
+}

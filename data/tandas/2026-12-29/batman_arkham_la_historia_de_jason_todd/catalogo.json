@@ -1,0 +1,38 @@
+{
+  "reparto": {
+    "batman": {
+      "nombre": "Batman",
+      "descripcion": "Batman, traje gris oscuro con murciélago negro en el pecho, capa y máscara con orejas, mandíbula marcada"
+    },
+    "jason": {
+      "nombre": "Jason Todd",
+      "descripcion": "Jason Todd, adolescente pelinegro; de Robin: traje rojo y verde con antifaz; de adulto: armadura azul oscuro y casco con visor rojo (el Caballero de Arkham), cicatriz en forma de J en la mejilla"
+    },
+    "joker": {
+      "nombre": "Joker",
+      "descripcion": "Joker, piel blanca, pelo verde, sonrisa enorme, traje morado"
+    },
+    "espantapajaros": {
+      "nombre": "Espantapájaros",
+      "descripcion": "Espantapájaros, máscara de saco con costuras, sombrero, gas verde"
+    }
+  },
+  "sets": {
+    "gotham": {
+      "nombre": "gotham",
+      "descripcion": "azoteas de Gotham de noche con la batseñal"
+    },
+    "arkham": {
+      "nombre": "arkham",
+      "descripcion": "celda del Asilo Arkham"
+    },
+    "batcueva": {
+      "nombre": "batcueva",
+      "descripcion": "batcueva con pantallas"
+    },
+    "ejercito": {
+      "nombre": "ejercito",
+      "descripcion": "calle de Gotham con tanques y soldados de la milicia"
+    }
+  }
+}

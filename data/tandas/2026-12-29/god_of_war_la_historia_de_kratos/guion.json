@@ -1,0 +1,70 @@
+{
+  "titulo": "God of War: la historia de Kratos",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Kratos mató a su propia familia... sin saberlo.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Era el general más temido de Esparta, y nunca había perdido una batalla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Hasta que, a punto de morir en una batalla, le ofrece su vida a Ares, el dios de la guerra.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Ares lo salva y le encadena dos espadas a los brazos. Desde entonces, Kratos mata en su nombre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Una noche, Ares lo manda a arrasar una aldea, y Kratos entra en un templo golpeando a ciegas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Eran su mujer y su hija. Ares las había puesto allí, para que nada lo atara a su vida de antes.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "La oráculo de la aldea lo maldice: las cenizas de su familia se le pegan a la piel para siempre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Por eso es blanco. Por eso lo llaman el Fantasma de Esparta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Diez años sirve a los dioses para que le borren las pesadillas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Y la diosa Atenea le da la última misión: matar a Ares.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Kratos abre la Caja de Pandora, se hace gigante y lo mata.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Pero los dioses nunca le borran las pesadillas, y años después Kratos destruye el Olimpo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a los dioses?",
+      "abre_seccion": false
+    }
+  ]
+}

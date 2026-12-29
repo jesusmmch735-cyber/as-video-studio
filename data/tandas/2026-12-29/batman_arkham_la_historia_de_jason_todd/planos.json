@@ -1,0 +1,232 @@
+{
+  "proyecto": "batman_arkham_la_historia_de_jason_todd",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/batman_arkham_la_historia_de_jason_todd",
+  "hojas": [
+    "batman",
+    "espantapajaros",
+    "jason",
+    "joker"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.65,
+      "texto": "El peor enemigo de Batman era el chico al que él mismo entrenó",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.65,
+      "duracion_s": 3.65,
+      "texto": "Jason Todd era el segundo Robin el compañero de Batman un",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.29,
+      "duracion_s": 3.79,
+      "texto": "chico de la calle Hasta que el Joker lo secuestró",
+      "set": null,
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 11.08,
+      "duracion_s": 2.54,
+      "texto": "Durante meses el Joker lo torturó en el",
+      "set": null,
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.62,
+      "duracion_s": 2.43,
+      "texto": "Asilo Arkham para que odiara a Batman",
+      "set": "arkham",
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.06,
+      "duracion_s": 2.58,
+      "texto": "Y le hizo creer que Batman no iba a buscarlo",
+      "set": "arkham",
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.64,
+      "duracion_s": 2.12,
+      "texto": "que ya lo había reemplazado",
+      "set": "arkham",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.76,
+      "duracion_s": 4.31,
+      "texto": "Luego grabó un vídeo en el que fingía matarlo y se lo envió a Batman",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 25.07,
+      "duracion_s": 2.59,
+      "texto": "Batman lo dio por muerto Pero",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.66,
+      "duracion_s": 2.43,
+      "texto": "Jason sobrevivió lleno de odio",
+      "set": null,
+      "personajes": [
+        "jason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.09,
+      "duracion_s": 3.25,
+      "texto": "Años después aparece en Gotham un soldado con armadura y un",
+      "set": "gotham",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 33.34,
+      "duracion_s": 2.43,
+      "texto": "ejército el Caballero de Arkham",
+      "set": "arkham",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.77,
+      "duracion_s": 2.49,
+      "texto": "Conoce todos los trucos de Batman porque",
+      "set": "arkham",
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.26,
+      "duracion_s": 2.07,
+      "texto": "fue Batman quien se los enseñó",
+      "set": "arkham",
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.33,
+      "duracion_s": 4.14,
+      "texto": "Se une al Espantapájaros para destruirlo y casi lo consigue",
+      "set": null,
+      "personajes": [
+        "espantapajaros"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.47,
+      "duracion_s": 2.47,
+      "texto": "Hasta que Batman lo reconoce y le dice la",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 46.93,
+      "duracion_s": 2.43,
+      "texto": "verdad lo buscó durante meses",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 49.36,
+      "duracion_s": 3.94,
+      "texto": "Jason se quita la máscara Y al final es él quien le",
+      "set": null,
+      "personajes": [
+        "jason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.31,
+      "duracion_s": 4.32,
+      "texto": "salva la vida a Batman Tú habrías perdonado a Batman",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    }
+  ]
+}

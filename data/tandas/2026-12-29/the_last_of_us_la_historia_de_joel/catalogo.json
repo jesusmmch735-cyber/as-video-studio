@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "joel": {
+      "nombre": "Joel",
+      "descripcion": "Joel, 50 años, barba canosa, pelo corto castaño con canas, camisa de franela, mochila, mirada cansada"
+    },
+    "ellie": {
+      "nombre": "Ellie",
+      "descripcion": "Ellie, 14 años, pelo castaño recogido en coleta, pecas, camiseta y chaqueta, mochila"
+    },
+    "sarah": {
+      "nombre": "Sarah",
+      "descripcion": "Sarah, hija de Joel, 12 años, pelo castaño, camiseta (solo en el prólogo y en recuerdo)"
+    },
+    "soldado": {
+      "nombre": "soldado con máscara de gas y fusil",
+      "descripcion": "soldado con máscara de gas y fusil"
+    },
+    "infectado": {
+      "nombre": "infectado con la cabeza abierta en hongos (estilo cartoon",
+      "descripcion": "infectado con la cabeza abierta en hongos (estilo cartoon, no gore)"
+    },
+    "medico": {
+      "nombre": "médico de los Luciérnagas con bata y mascarilla",
+      "descripcion": "médico de los Luciérnagas con bata y mascarilla"
+    }
+  },
+  "sets": {
+    "ciudad_noche": {
+      "nombre": "ciudad_noche",
+      "descripcion": "pueblo de Texas en caos la noche del brote"
+    },
+    "ruinas": {
+      "nombre": "ruinas",
+      "descripcion": "ciudad en ruinas cubierta de plantas"
+    },
+    "carretera": {
+      "nombre": "carretera",
+      "descripcion": "carretera abandonada entre bosque"
+    },
+    "invierno": {
+      "nombre": "invierno",
+      "descripcion": "bosque nevado"
+    },
+    "hospital": {
+      "nombre": "hospital",
+      "descripcion": "pasillo y quirófano de hospital"
+    },
+    "coche": {
+      "nombre": "coche",
+      "descripcion": "coche por dentro al final"
+    }
+  }
+}

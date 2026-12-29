@@ -1,0 +1,70 @@
+{
+  "titulo": "Marvel's Spider-Man: el villano era su jefe",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El peor villano de Spider-Man era su propio jefe.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Peter Parker lleva ocho años siendo Spider-Man, y de día trabaja con un científico: Otto Octavius.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Otto es un genio bueno, que fabrica brazos robóticos para personas con discapacidad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero su laboratorio está en la ruina: Norman Osborn, el alcalde y su antiguo socio, le quitó el dinero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Otto se obsesiona con vengarse, y el chip que controla sus brazos mecánicos empieza a cambiarle la mente.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "En secreto, saca de la cárcel a los peores enemigos de Spider-Man: los Seis Siniestros.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Juntos sueltan en Nueva York un virus mortal.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Peter descubre la verdad: Otto, su mentor, es el Doctor Octopus.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pelean en lo alto de Oscorp, y Peter lo derrota.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Pero la tía May, que lo crió, se ha contagiado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Y solo queda una muestra de la cura: puede salvarla a ella... o a toda la ciudad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Peter elige la ciudad. Y la tía May se despide de él.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú a quién habrías salvado?",
+      "abre_seccion": false
+    }
+  ]
+}

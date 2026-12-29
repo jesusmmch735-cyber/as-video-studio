@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "leon": {
+      "nombre": "Leon S. Kennedy",
+      "descripcion": "Leon S. Kennedy, joven rubio con flequillo largo a un lado, uniforme de policía azul de Raccoon City (1998) y luego chaqueta de cuero marrón con cuello de piel (2004)"
+    },
+    "claire": {
+      "nombre": "Claire Redfield",
+      "descripcion": "Claire Redfield, pelo castaño en coleta, chaqueta roja, decidida"
+    },
+    "ashley": {
+      "nombre": "Ashley Graham",
+      "descripcion": "Ashley Graham, rubia con melena corta, jersey naranja y falda de cuadros"
+    },
+    "zombi": {
+      "nombre": "zombi cartoon verde y torpe (no gore)",
+      "descripcion": "zombi cartoon verde y torpe (no gore)"
+    },
+    "aldeano": {
+      "nombre": "aldeano poseído de pueblo español",
+      "descripcion": "aldeano poseído de pueblo español, boina, horca, ojos rojos"
+    },
+    "sectario": {
+      "nombre": "líder de la secta",
+      "descripcion": "líder de la secta, túnica morada con capucha y báculo"
+    }
+  },
+  "sets": {
+    "raccoon": {
+      "nombre": "raccoon",
+      "descripcion": "Raccoon City de noche en llamas"
+    },
+    "comisaria": {
+      "nombre": "comisaria",
+      "descripcion": "vestíbulo de la comisaría con estatua"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio subterráneo de Umbrella"
+    },
+    "misil": {
+      "nombre": "misil",
+      "descripcion": "ciudad vista desde lejos con un misil cayendo"
+    },
+    "pueblo": {
+      "nombre": "pueblo",
+      "descripcion": "pueblo rural español con niebla"
+    },
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "castillo de la secta"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "kratos": {
+      "nombre": "Kratos",
+      "descripcion": "Kratos, espartano musculoso, piel blanca como ceniza, tatuaje rojo que le cruza la cara y el cuerpo, calvo, barba negra corta, falda de guerrero y dos espadas encadenadas a los brazos (antes de la maldición: piel morena)"
+    },
+    "ares": {
+      "nombre": "Ares",
+      "descripcion": "Ares, dios de la guerra, gigantesco, armadura negra, cabeza y barba de fuego"
+    },
+    "atenea": {
+      "nombre": "Atenea",
+      "descripcion": "Atenea, diosa, túnica blanca y dorada, casco griego, serena"
+    },
+    "oraculo": {
+      "nombre": "la oráculo de la aldea",
+      "descripcion": "la oráculo de la aldea, anciana con capucha y ojos brillantes"
+    },
+    "familia": {
+      "nombre": "Lysandra",
+      "descripcion": "Lysandra, mujer de Kratos, y Calliope, su hija pequeña (solo de lejos, en silueta o recuerdo, sin violencia visible)"
+    }
+  },
+  "sets": {
+    "campo_batalla": {
+      "nombre": "campo_batalla",
+      "descripcion": "campo de batalla griego antiguo al atardecer"
+    },
+    "aldea": {
+      "nombre": "aldea",
+      "descripcion": "aldea griega en llamas de noche"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "templo griego oscuro con columnas"
+    },
+    "olimpo": {
+      "nombre": "olimpo",
+      "descripcion": "monte Olimpo entre nubes doradas"
+    },
+    "atenas": {
+      "nombre": "atenas",
+      "descripcion": "Atenas en ruinas con Ares gigante"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "proyecto": "the_last_of_us_la_historia_de_joel",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/the_last_of_us_la_historia_de_joel",
+  "hojas": [
+    "ellie",
+    "joel",
+    "soldado"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.41,
+      "texto": "Joel salvó a una niña y condenó al mundo entero",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.41,
+      "duracion_s": 2.51,
+      "texto": "Todo empieza la primera noche del brote un",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.92,
+      "duracion_s": 2.41,
+      "texto": "hongo convierte a la gente en monstruos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.33,
+      "duracion_s": 2.19,
+      "texto": "En la huida un soldado dispara y",
+      "set": null,
+      "personajes": [
+        "soldado"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.52,
+      "duracion_s": 2.36,
+      "texto": "mata a Sarah la hija de Joel",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 12.89,
+      "duracion_s": 2.75,
+      "texto": "Veinte años después Joel es un contrabandista",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 15.64,
+      "duracion_s": 2.03,
+      "texto": "frío en una ciudad en ruinas",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 17.67,
+      "duracion_s": 2.42,
+      "texto": "Y le encargan llevar a una chica de catorce",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 20.09,
+      "duracion_s": 3.0,
+      "texto": "años Ellie al otro lado del país",
+      "set": "ruinas",
+      "personajes": [
+        "ellie"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 23.09,
+      "duracion_s": 3.19,
+      "texto": "Ellie es especial un infectado la mordió y no se",
+      "set": null,
+      "personajes": [
+        "ellie"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 26.28,
+      "duracion_s": 2.62,
+      "texto": "transformó Es inmune",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 28.91,
+      "duracion_s": 2.62,
+      "texto": "Un grupo rebelde los Luciérnagas cree",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 31.53,
+      "duracion_s": 2.32,
+      "texto": "que con ella puede fabricar una cura",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 33.85,
+      "duracion_s": 3.36,
+      "texto": "El viaje dura un año Joel pierde amigos",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 37.22,
+      "duracion_s": 3.14,
+      "texto": "casi muere y es Ellie quien lo salva a él",
+      "set": null,
+      "personajes": [
+        "ellie"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 40.35,
+      "duracion_s": 3.31,
+      "texto": "Sin darse cuenta Joel vuelve a tener una hija",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 43.66,
+      "duracion_s": 2.42,
+      "texto": "Llegan al hospital de los Luciérnagas y le",
+      "set": "hospital",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 46.08,
+      "duracion_s": 3.94,
+      "texto": "explican la verdad para sacar la cura Ellie tiene que morir",
+      "set": "hospital",
+      "personajes": [
+        "ellie"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 50.02,
+      "duracion_s": 2.48,
+      "texto": "Joel no lo permite Entra",
+      "set": "hospital",
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 52.5,
+      "duracion_s": 2.38,
+      "texto": "al quirófano y se la lleva en brazos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 54.88,
+      "duracion_s": 3.55,
+      "texto": "Cuando Ellie despierta Joel le miente le dice que la cura no",
+      "set": null,
+      "personajes": [
+        "ellie"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 58.42,
+      "duracion_s": 3.88,
+      "texto": "funcionaba Tú habrías hecho lo mismo que Joel",
+      "set": null,
+      "personajes": [
+        "joel"
+      ],
+      "hecho": false
+    }
+  ]
+}

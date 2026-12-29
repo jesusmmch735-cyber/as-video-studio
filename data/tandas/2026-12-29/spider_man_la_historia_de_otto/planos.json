@@ -1,0 +1,236 @@
+{
+  "proyecto": "spider_man_la_historia_de_otto",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/spider_man_la_historia_de_otto",
+  "hojas": [
+    "may",
+    "norman",
+    "otto",
+    "peter",
+    "siniestros"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.07,
+      "texto": "El peor villano de Spider-Man era su propio jefe",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.07,
+      "duracion_s": 3.83,
+      "texto": "Peter Parker lleva ocho años siendo Spider-Man y de día trabaja con",
+      "set": null,
+      "personajes": [
+        "peter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.9,
+      "duracion_s": 2.38,
+      "texto": "un científico Otto Octavius",
+      "set": null,
+      "personajes": [
+        "otto"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.27,
+      "duracion_s": 2.58,
+      "texto": "Otto es un genio bueno que fabrica brazos",
+      "set": null,
+      "personajes": [
+        "otto"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.85,
+      "duracion_s": 2.74,
+      "texto": "robóticos para personas con discapacidad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.59,
+      "duracion_s": 2.49,
+      "texto": "Pero su laboratorio está en la ruina Norman",
+      "set": "laboratorio",
+      "personajes": [
+        "norman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.08,
+      "duracion_s": 3.99,
+      "texto": "Osborn el alcalde y su antiguo socio le quitó el dinero",
+      "set": "laboratorio",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.07,
+      "duracion_s": 2.45,
+      "texto": "Otto se obsesiona con vengarse y el chip",
+      "set": "laboratorio",
+      "personajes": [
+        "otto"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.52,
+      "duracion_s": 3.78,
+      "texto": "que controla sus brazos mecánicos empieza a cambiarle la mente",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.31,
+      "duracion_s": 3.22,
+      "texto": "En secreto saca de la cárcel a los peores enemigos de",
+      "set": "carcel",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.52,
+      "duracion_s": 2.42,
+      "texto": "Spider-Man los Seis Siniestros",
+      "set": "carcel",
+      "personajes": [
+        "siniestros"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.94,
+      "duracion_s": 3.03,
+      "texto": "Juntos sueltan en Nueva York un virus mortal",
+      "set": "nueva_york",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.98,
+      "duracion_s": 2.22,
+      "texto": "Peter descubre la verdad Otto su",
+      "set": "nueva_york",
+      "personajes": [
+        "otto",
+        "peter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.19,
+      "duracion_s": 2.36,
+      "texto": "mentor es el Doctor Octopus",
+      "set": "nueva_york",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.56,
+      "duracion_s": 3.35,
+      "texto": "Pelean en lo alto de Oscorp y Peter lo derrota",
+      "set": "oscorp",
+      "personajes": [
+        "peter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 43.91,
+      "duracion_s": 3.56,
+      "texto": "Pero la tía May que lo crió se ha contagiado",
+      "set": "oscorp",
+      "personajes": [
+        "may"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.47,
+      "duracion_s": 2.39,
+      "texto": "Y solo queda una muestra de la cura puede",
+      "set": "oscorp",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 49.85,
+      "duracion_s": 2.74,
+      "texto": "salvarla a ella o a toda la ciudad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 52.59,
+      "duracion_s": 2.49,
+      "texto": "Peter elige la ciudad Y la",
+      "set": null,
+      "personajes": [
+        "peter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 55.08,
+      "duracion_s": 4.27,
+      "texto": "tía May se despide de él Tú a quién habrías salvado",
+      "set": null,
+      "personajes": [
+        "may"
+      ],
+      "hecho": false
+    }
+  ]
+}

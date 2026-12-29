@@ -1,0 +1,70 @@
+{
+  "titulo": "Batman Arkham: la historia del Caballero de Arkham",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El peor enemigo de Batman era el chico al que él mismo entrenó.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Jason Todd era el segundo Robin: el compañero de Batman, un chico de la calle.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Hasta que el Joker lo secuestró.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Durante meses, el Joker lo torturó en el Asilo Arkham para que odiara a Batman.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Y le hizo creer que Batman no iba a buscarlo, que ya lo había reemplazado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Luego grabó un vídeo en el que fingía matarlo, y se lo envió a Batman.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Batman lo dio por muerto. Pero Jason sobrevivió, lleno de odio.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Años después aparece en Gotham un soldado con armadura y un ejército: el Caballero de Arkham.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Conoce todos los trucos de Batman, porque fue Batman quien se los enseñó.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Se une al Espantapájaros para destruirlo, y casi lo consigue.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Hasta que Batman lo reconoce, y le dice la verdad: lo buscó durante meses.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Jason se quita la máscara. Y al final, es él quien le salva la vida a Batman.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a Batman?",
+      "abre_seccion": false
+    }
+  ]
+}
