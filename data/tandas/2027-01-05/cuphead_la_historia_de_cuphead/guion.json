@@ -1,0 +1,70 @@
+{
+  "titulo": "Cuphead: el trato con el Diablo",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Dos hermanos apostaron su alma al Diablo en un casino, y perdieron.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Cuphead y Mugman son dos chicos con tazas por cabeza, que viven en las Islas Tintero con su abuelo, el anciano Kettle.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "El abuelo les advierte que no se acerquen al casino. Pero un día se escapan, y entran.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Ganan una partida tras otra en los dados, hasta que el dueño, el Diablo, les propone una apuesta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Si ganan la siguiente tirada, se quedan con todo el casino. Si pierden, el Diablo se queda con sus almas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Cuphead tira los dados, y pierde.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Le suplican al Diablo, y él les ofrece un trato: los perdonará si le traen las almas de sus otros deudores.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Su abuelo les da una poción que les permite disparar con los dedos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Recorren las islas y derrotan a cada deudor: una flor gigante, un dragón, un barco pirata.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Con todos los contratos firmados, vuelven al casino.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Pero en vez de entregarlos, se enfrentan al Diablo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Lo derrotan, queman los contratos y liberan a todos los deudores.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías apostado?",
+      "abre_seccion": false
+    }
+  ]
+}

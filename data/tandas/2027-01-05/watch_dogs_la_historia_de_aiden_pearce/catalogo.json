@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "aiden": {
+      "nombre": "Aiden Pearce",
+      "descripcion": "Aiden Pearce, hombre de 40 años, gorra de béisbol, gabardina marrón larga, pañuelo que le tapa la mitad inferior de la cara, teléfono en la mano"
+    },
+    "lena": {
+      "nombre": "Lena",
+      "descripcion": "Lena, niña de 6 años de pelo castaño con coletas (solo en recuerdos y fotos)"
+    },
+    "nicky": {
+      "nombre": "Nicky",
+      "descripcion": "Nicky, hermana de Aiden, pelo castaño, abrigo"
+    },
+    "maurice": {
+      "nombre": "Maurice",
+      "descripcion": "Maurice, sicario de chaqueta de cuero, nervioso"
+    },
+    "quinn": {
+      "nombre": "Lucky Quinn",
+      "descripcion": "Lucky Quinn, anciano irlandés con traje y bastón, sonrisa fría"
+    },
+    "damien": {
+      "nombre": "Damien",
+      "descripcion": "Damien, hacker con chaqueta y gesto rabioso"
+    }
+  },
+  "sets": {
+    "chicago": {
+      "nombre": "chicago",
+      "descripcion": "Chicago de noche con datos flotando sobre la ciudad"
+    },
+    "coche": {
+      "nombre": "coche",
+      "descripcion": "coche por dentro con cristales rotos (sin sangre)"
+    },
+    "callejon": {
+      "nombre": "callejon",
+      "descripcion": "callejón con cámaras de seguridad"
+    },
+    "puente": {
+      "nombre": "puente",
+      "descripcion": "puente levadizo de Chicago subiendo"
+    },
+    "apagon": {
+      "nombre": "apagon",
+      "descripcion": "ciudad que se apaga barrio a barrio"
+    },
+    "muelle": {
+      "nombre": "muelle",
+      "descripcion": "muelle de noche con lluvia"
+    }
+  }
+}

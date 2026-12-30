@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "cuphead": {
+      "nombre": "Cuphead",
+      "descripcion": "Cuphead, chico con una taza blanca por cabeza con pajita roja y rayas, nariz roja, pantalón rojo corto, guantes blancos, estilo dibujo animado de los años 30"
+    },
+    "mugman": {
+      "nombre": "Mugman",
+      "descripcion": "Mugman, igual pero con taza más ancha, pajita azul y pantalón azul"
+    },
+    "kettle": {
+      "nombre": "el anciano Kettle",
+      "descripcion": "el anciano Kettle, tetera anciana con bigote blanco y bastón"
+    },
+    "diablo": {
+      "nombre": "el Diablo",
+      "descripcion": "el Diablo, figura negra con cuernos grandes, sonrisa enorme, cola con punta, ojos con pupilas en forma de rombo"
+    },
+    "rey_dado": {
+      "nombre": "King Dice",
+      "descripcion": "King Dice, mayordomo del casino con un dado por cabeza y traje morado"
+    },
+    "jefes": {
+      "nombre": "jefes: flor gigante con cara",
+      "descripcion": "jefes: flor gigante con cara, dragón verde, barco pirata con cara"
+    }
+  },
+  "sets": {
+    "casita": {
+      "nombre": "casita",
+      "descripcion": "casita del abuelo en las Islas Tintero, colinas redondeadas estilo años 30"
+    },
+    "casino": {
+      "nombre": "casino",
+      "descripcion": "Casino del Diablo con ruletas, fichas y luces"
+    },
+    "islas": {
+      "nombre": "islas",
+      "descripcion": "mapa de las Islas Tintero con caminos"
+    },
+    "jardin": {
+      "nombre": "jardin",
+      "descripcion": "jardín con la flor gigante"
+    },
+    "infierno": {
+      "nombre": "infierno",
+      "descripcion": "salón del Diablo con llamas"
+    }
+  }
+}

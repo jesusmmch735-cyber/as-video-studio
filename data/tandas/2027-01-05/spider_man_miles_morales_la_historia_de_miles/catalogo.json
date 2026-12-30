@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "miles": {
+      "nombre": "Miles Morales",
+      "descripcion": "Miles Morales, chico afrolatino de 17 años, pelo corto rizado, sudadera roja con capucha; como Spider-Man: traje NEGRO con araña ROJA y detalles rojos, con chispas de electricidad bioeléctrica amarilla"
+    },
+    "peter": {
+      "nombre": "Peter Parker",
+      "descripcion": "Peter Parker, castaño despeinado, traje rojo y azul con araña blanca"
+    },
+    "phin": {
+      "nombre": "Phin Mason",
+      "descripcion": "Phin Mason, chica de pelo rizado oscuro, gafas de inventora, chaqueta; como líder: traje tecnológico morado con máscara"
+    },
+    "roxxon": {
+      "nombre": "directivo de Roxxon con traje caro",
+      "descripcion": "directivo de Roxxon con traje caro, sonrisa falsa"
+    },
+    "madre": {
+      "nombre": "Rio Morales",
+      "descripcion": "Rio Morales, madre de Miles, pelo rizado, abrigo de invierno"
+    }
+  },
+  "sets": {
+    "harlem": {
+      "nombre": "harlem",
+      "descripcion": "calle de Harlem nevada con luces de Navidad"
+    },
+    "metro": {
+      "nombre": "metro",
+      "descripcion": "andén de metro de Nueva York"
+    },
+    "reactor": {
+      "nombre": "reactor",
+      "descripcion": "reactor brillante de color violeta en la sede de Roxxon"
+    },
+    "cielo": {
+      "nombre": "cielo",
+      "descripcion": "cielo nocturno sobre Nueva York"
+    },
+    "azotea": {
+      "nombre": "azotea",
+      "descripcion": "azotea con vistas a Manhattan"
+    }
+  }
+}

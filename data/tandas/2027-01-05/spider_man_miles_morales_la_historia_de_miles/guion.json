@@ -1,0 +1,70 @@
+{
+  "titulo": "Spider-Man: Miles Morales",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Miles Morales se convirtió en Spider-Man justo cuando su barrio más lo necesitaba.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Miles es un chico de Brooklyn al que le picó una araña modificada, como a Peter Parker.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Peter lo entrena, y se va de viaje. Miles se queda solo protegiendo Nueva York en Navidad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Su barrio, Harlem, está en guerra: la empresa Roxxon contra una banda de alta tecnología.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Roxxon construye un reactor de energía nueva que dice que es seguro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Miles descubre que es una bomba: puede arrasar el barrio.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Y la líder de la banda es Phin, su mejor amiga de la infancia, que quiere vengar a su hermano.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Phin quiere volar el reactor para hundir a Roxxon, aunque arrase el barrio.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Miles intenta convencerla, y ella se niega.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Así que Miles absorbe la energía del reactor y sale volando por encima de la ciudad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Estalla en el cielo, y cae. Phin lo salva, y es ella la que no sobrevive.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Miles se queda con el traje, el barrio y una promesa: proteger a los suyos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a Phin?",
+      "abre_seccion": false
+    }
+  ]
+}

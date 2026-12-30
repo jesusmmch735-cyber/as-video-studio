@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "shadow": {
+      "nombre": "Shadow",
+      "descripcion": "Shadow, erizo negro con mechones rojos, ojos rojos, zapatos de patín con propulsores, anillos dorados en las muñecas, serio"
+    },
+    "maria": {
+      "nombre": "María",
+      "descripcion": "María, niña rubia de pelo largo con diadema azul y vestido azul, sonrisa dulce y frágil"
+    },
+    "sonic": {
+      "nombre": "Sonic",
+      "descripcion": "Sonic, erizo azul de ojos verdes, zapatillas rojas, sonrisa pícara"
+    },
+    "eggman": {
+      "nombre": "doctor Eggman",
+      "descripcion": "doctor Eggman, hombre redondo de gran bigote naranja, gafas, chaqueta roja"
+    },
+    "gerald": {
+      "nombre": "profesor Gerald",
+      "descripcion": "profesor Gerald, anciano de gran bigote blanco y bata de laboratorio"
+    },
+    "amy": {
+      "nombre": "Amy",
+      "descripcion": "Amy, eriza rosa con vestido rojo y diadema"
+    }
+  },
+  "sets": {
+    "colonia": {
+      "nombre": "colonia",
+      "descripcion": "colonia espacial ARK con ventanal a la Tierra"
+    },
+    "capsula": {
+      "nombre": "capsula",
+      "descripcion": "pasillo con cápsulas de escape"
+    },
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "ciudad moderna con autopistas al estilo Sonic"
+    },
+    "base": {
+      "nombre": "base",
+      "descripcion": "base del doctor Eggman en el desierto"
+    },
+    "espacio": {
+      "nombre": "espacio",
+      "descripcion": "colonia cayendo hacia la Tierra"
+    }
+  }
+}

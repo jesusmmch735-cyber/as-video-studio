@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "connor": {
+      "nombre": "Connor",
+      "descripcion": "Connor, androide joven de pelo castaño peinado con un mechón en la frente, chaqueta gris con el número RK800 y un triángulo azul, anillo LED en la sien (azul, amarillo o rojo según su estado)"
+    },
+    "hank": {
+      "nombre": "teniente Hank Anderson",
+      "descripcion": "teniente Hank Anderson, hombre mayor de pelo y barba grises largos, camisa estampada y chaqueta, aspecto cansado"
+    },
+    "markus": {
+      "nombre": "Markus",
+      "descripcion": "Markus, androide de piel morena con ojos de distinto color (uno verde y otro azul), abrigo largo"
+    },
+    "divergente": {
+      "nombre": "androides divergentes asustados",
+      "descripcion": "androides divergentes asustados, con el anillo LED en rojo"
+    },
+    "cyberlife": {
+      "nombre": "ejecutiva de CyberLife con traje blanco y gesto frío (o Amanda en un jardín)",
+      "descripcion": "ejecutiva de CyberLife con traje blanco y gesto frío (o Amanda en un jardín)"
+    }
+  },
+  "sets": {
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "Detroit futurista de 2038 con nieve y anuncios holográficos"
+    },
+    "comisaria": {
+      "nombre": "comisaria",
+      "descripcion": "comisaría con escritorios y pantallas"
+    },
+    "escena_crimen": {
+      "nombre": "escena_crimen",
+      "descripcion": "apartamento oscuro con pistas resaltadas en azul"
+    },
+    "jardin_zen": {
+      "nombre": "jardin_zen",
+      "descripcion": "jardín digital de CyberLife con nieve"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre de CyberLife"
+    },
+    "almacen": {
+      "nombre": "almacen",
+      "descripcion": "almacén con miles de androides en filas"
+    }
+  }
+}

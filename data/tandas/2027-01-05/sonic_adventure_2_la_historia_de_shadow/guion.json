@@ -1,0 +1,70 @@
+{
+  "titulo": "Sonic Adventure 2: la historia de Shadow",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Shadow quiso destruir la Tierra por una promesa que entendió al revés.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Hace cincuenta años, en una colonia espacial, el profesor Gerald creó la forma de vida definitiva: Shadow.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Su mejor amiga era la nieta del profesor, María, una niña enferma.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero el gobierno decidió que el proyecto era peligroso, y mandó soldados a cerrar la colonia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "María metió a Shadow en una cápsula de escape, y antes de lanzarla le pidió algo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Un soldado la alcanzó, y la cápsula partió antes de que Shadow oyera la frase entera.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Cincuenta años después, el doctor Eggman, nieto del profesor, despierta a Shadow.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Shadow se une a él para vengarse de la humanidad, usando la colonia como arma.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Sonic, al que culpan de los robos de Shadow, intenta detenerlos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Pero el profesor, loco de dolor, había programado la colonia para estrellarse contra la Tierra.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Amy le pide a Shadow que les dé una oportunidad, y Shadow por fin recuerda la frase completa.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "María le pedía que ayudara a la gente a ser feliz. Shadow y Sonic salvan el planeta juntos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a la humanidad?",
+      "abre_seccion": false
+    }
+  ]
+}
