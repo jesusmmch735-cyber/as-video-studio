@@ -1,0 +1,255 @@
+{
+  "proyecto": "detroit_become_human_la_historia_de_connor",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/detroit_become_human_la_historia_de_connor",
+  "hojas": [
+    "connor",
+    "cyberlife",
+    "divergente",
+    "hank",
+    "markus"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.11,
+      "texto": "Connor era una máquina creada para cazar",
+      "set": null,
+      "personajes": [
+        "connor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.11,
+      "duracion_s": 2.59,
+      "texto": "máquinas hasta que empezó a sentir",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.69,
+      "duracion_s": 2.4,
+      "texto": "2038 En Detroit los",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 7.09,
+      "duracion_s": 3.23,
+      "texto": "androides hacen casi todos los trabajos humanos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.32,
+      "duracion_s": 2.99,
+      "texto": "Pero algunos empiezan a desobedecer a sentir miedo y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.31,
+      "duracion_s": 3.04,
+      "texto": "rabia Los llaman divergentes",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 16.35,
+      "duracion_s": 2.42,
+      "texto": "La empresa CyberLife crea a Connor un",
+      "set": null,
+      "personajes": [
+        "connor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 18.77,
+      "duracion_s": 2.61,
+      "texto": "androide detective para cazarlos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 21.39,
+      "duracion_s": 2.6,
+      "texto": "Lo emparejan con el teniente Hank Anderson un",
+      "set": null,
+      "personajes": [
+        "hank"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 23.99,
+      "duracion_s": 2.34,
+      "texto": "policía que odia a los androides",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 26.33,
+      "duracion_s": 2.56,
+      "texto": "Hank perdió a su hijo en una operación que hizo",
+      "set": null,
+      "personajes": [
+        "hank"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 28.89,
+      "duracion_s": 2.5,
+      "texto": "un androide y bebe para olvidarlo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 31.39,
+      "duracion_s": 2.4,
+      "texto": "Caso tras caso Connor duda los",
+      "set": null,
+      "personajes": [
+        "connor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 33.78,
+      "duracion_s": 2.72,
+      "texto": "divergentes parecen tener miedo de verdad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 36.5,
+      "duracion_s": 2.34,
+      "texto": "Mientras un androide llamado Markus",
+      "set": null,
+      "personajes": [
+        "markus"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 38.84,
+      "duracion_s": 3.01,
+      "texto": "lidera una revolución pacífica por la libertad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 41.85,
+      "duracion_s": 4.11,
+      "texto": "CyberLife le ordena a Connor encontrar a Markus y acabar con él",
+      "set": null,
+      "personajes": [
+        "connor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 45.97,
+      "duracion_s": 4.16,
+      "texto": "Connor lo tiene delante y se rompe decide desobedecer",
+      "set": null,
+      "personajes": [
+        "connor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 50.12,
+      "duracion_s": 2.49,
+      "texto": "Se convierte en divergente y despierta",
+      "set": null,
+      "personajes": [
+        "divergente"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 52.61,
+      "duracion_s": 3.11,
+      "texto": "a miles de androides en los almacenes de CyberLife",
+      "set": null,
+      "personajes": [
+        "cyberlife"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 55.73,
+      "duracion_s": 3.46,
+      "texto": "Y Hank el que odiaba a las máquinas acaba abrazándolo",
+      "set": null,
+      "personajes": [
+        "hank"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 59.18,
+      "duracion_s": 3.41,
+      "texto": "como a un hijo Tú habrías obedecido",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

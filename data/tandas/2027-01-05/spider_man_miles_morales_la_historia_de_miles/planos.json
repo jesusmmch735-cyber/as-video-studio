@@ -1,0 +1,241 @@
+{
+  "proyecto": "spider_man_miles_morales_la_historia_de_miles",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/spider_man_miles_morales_la_historia_de_miles",
+  "hojas": [
+    "miles",
+    "peter",
+    "phin",
+    "roxxon"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.3,
+      "texto": "Miles Morales se convirtió en Spider-Man justo",
+      "set": null,
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.3,
+      "duracion_s": 2.31,
+      "texto": "cuando su barrio más lo necesitaba",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.61,
+      "duracion_s": 2.81,
+      "texto": "Miles es un chico de Brooklyn al que le picó una araña",
+      "set": null,
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 7.42,
+      "duracion_s": 2.38,
+      "texto": "modificada como a Peter Parker",
+      "set": null,
+      "personajes": [
+        "peter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 9.79,
+      "duracion_s": 3.39,
+      "texto": "Peter lo entrena y se va de viaje Miles se",
+      "set": null,
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.18,
+      "duracion_s": 2.78,
+      "texto": "queda solo protegiendo Nueva York en Navidad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 15.97,
+      "duracion_s": 2.84,
+      "texto": "Su barrio Harlem está en guerra la",
+      "set": "harlem",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 18.81,
+      "duracion_s": 3.34,
+      "texto": "empresa Roxxon contra una banda de alta tecnología",
+      "set": "harlem",
+      "personajes": [
+        "roxxon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.15,
+      "duracion_s": 4.23,
+      "texto": "Roxxon construye un reactor de energía nueva que dice que es seguro",
+      "set": "reactor",
+      "personajes": [
+        "roxxon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.38,
+      "duracion_s": 3.67,
+      "texto": "Miles descubre que es una bomba puede arrasar el barrio",
+      "set": "reactor",
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.05,
+      "duracion_s": 2.39,
+      "texto": "Y la líder de la banda es Phin su mejor",
+      "set": "reactor",
+      "personajes": [
+        "phin"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.43,
+      "duracion_s": 3.09,
+      "texto": "amiga de la infancia que quiere vengar a su hermano",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.52,
+      "duracion_s": 4.25,
+      "texto": "Phin quiere volar el reactor para hundir a Roxxon aunque arrase el barrio",
+      "set": "reactor",
+      "personajes": [
+        "phin",
+        "roxxon"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 39.77,
+      "duracion_s": 3.4,
+      "texto": "Miles intenta convencerla y ella se niega",
+      "set": "reactor",
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 43.17,
+      "duracion_s": 2.49,
+      "texto": "Así que Miles absorbe la energía del reactor",
+      "set": "reactor",
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.66,
+      "duracion_s": 2.47,
+      "texto": "y sale volando por encima de la ciudad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.12,
+      "duracion_s": 2.44,
+      "texto": "Estalla en el cielo y cae",
+      "set": "cielo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.57,
+      "duracion_s": 3.19,
+      "texto": "Phin lo salva y es ella la que no sobrevive",
+      "set": "cielo",
+      "personajes": [
+        "phin"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.76,
+      "duracion_s": 3.89,
+      "texto": "Miles se queda con el traje el barrio y una promesa proteger",
+      "set": "cielo",
+      "personajes": [
+        "miles"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 57.65,
+      "duracion_s": 3.58,
+      "texto": "a los suyos Tú habrías perdonado a Phin",
+      "set": null,
+      "personajes": [
+        "phin"
+      ],
+      "hecho": false
+    }
+  ]
+}

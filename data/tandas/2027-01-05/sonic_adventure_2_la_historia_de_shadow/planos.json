@@ -1,0 +1,263 @@
+{
+  "proyecto": "sonic_adventure_2_la_historia_de_shadow",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/sonic_adventure_2_la_historia_de_shadow",
+  "hojas": [
+    "amy",
+    "eggman",
+    "gerald",
+    "maria",
+    "shadow",
+    "sonic"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.18,
+      "texto": "Shadow quiso destruir la Tierra por una promesa que entendió al revés",
+      "set": null,
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.18,
+      "duracion_s": 3.59,
+      "texto": "Hace cincuenta años en una colonia espacial el profesor",
+      "set": "colonia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.77,
+      "duracion_s": 3.14,
+      "texto": "Gerald creó la forma de vida definitiva Shadow",
+      "set": "colonia",
+      "personajes": [
+        "gerald",
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.91,
+      "duracion_s": 2.27,
+      "texto": "Su mejor amiga era la nieta del profesor",
+      "set": "colonia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.18,
+      "duracion_s": 2.39,
+      "texto": "María una niña enferma",
+      "set": null,
+      "personajes": [
+        "maria"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.57,
+      "duracion_s": 3.15,
+      "texto": "Pero el gobierno decidió que el proyecto era peligroso y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.72,
+      "duracion_s": 2.43,
+      "texto": "mandó soldados a cerrar la colonia",
+      "set": "colonia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.15,
+      "duracion_s": 2.9,
+      "texto": "María metió a Shadow en una cápsula de escape y",
+      "set": "capsula",
+      "personajes": [
+        "maria",
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.05,
+      "duracion_s": 2.23,
+      "texto": "antes de lanzarla le pidió algo",
+      "set": "capsula",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.27,
+      "duracion_s": 2.33,
+      "texto": "Un soldado la alcanzó y la cápsula",
+      "set": "capsula",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.6,
+      "duracion_s": 2.92,
+      "texto": "partió antes de que Shadow oyera la frase entera",
+      "set": null,
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.52,
+      "duracion_s": 3.17,
+      "texto": "Cincuenta años después el doctor Eggman nieto",
+      "set": null,
+      "personajes": [
+        "eggman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.69,
+      "duracion_s": 2.35,
+      "texto": "del profesor despierta a Shadow",
+      "set": null,
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.05,
+      "duracion_s": 3.24,
+      "texto": "Shadow se une a él para vengarse de la humanidad",
+      "set": null,
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.28,
+      "duracion_s": 2.27,
+      "texto": "Sonic al que culpan de los robos de",
+      "set": null,
+      "personajes": [
+        "sonic"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 42.56,
+      "duracion_s": 2.25,
+      "texto": "Shadow intenta frenarlos",
+      "set": null,
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 44.81,
+      "duracion_s": 2.44,
+      "texto": "Pero el profesor loco de dolor había",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 47.25,
+      "duracion_s": 3.16,
+      "texto": "programado la colonia para estrellarse contra la Tierra",
+      "set": "colonia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 50.41,
+      "duracion_s": 2.48,
+      "texto": "Amy le pide a Shadow que les dé una oportunidad",
+      "set": "colonia",
+      "personajes": [
+        "amy",
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 52.89,
+      "duracion_s": 2.94,
+      "texto": "y Shadow por fin recuerda la frase completa",
+      "set": "colonia",
+      "personajes": [
+        "shadow"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 55.83,
+      "duracion_s": 4.42,
+      "texto": "María le pedía que ayudara a la gente a ser feliz Shadow y Sonic",
+      "set": null,
+      "personajes": [
+        "maria"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 60.25,
+      "duracion_s": 4.67,
+      "texto": "salvan el planeta juntos Tú habrías perdonado a la humanidad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

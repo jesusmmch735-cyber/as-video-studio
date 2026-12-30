@@ -1,0 +1,213 @@
+{
+  "proyecto": "watch_dogs_la_historia_de_aiden_pearce",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/watch_dogs_la_historia_de_aiden_pearce",
+  "hojas": [
+    "aiden",
+    "damien",
+    "lena",
+    "maurice",
+    "quinn"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.77,
+      "texto": "Aiden Pearce hackeó una ciudad entera para vengar a su sobrina",
+      "set": null,
+      "personajes": [
+        "aiden"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.77,
+      "duracion_s": 3.29,
+      "texto": "Chicago funciona con un sistema central que lo controla todo",
+      "set": "chicago",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.07,
+      "duracion_s": 3.43,
+      "texto": "semáforos cámaras cuentas y teléfonos",
+      "set": "chicago",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.5,
+      "duracion_s": 3.29,
+      "texto": "Aiden es un hacker que roba usando ese sistema",
+      "set": "chicago",
+      "personajes": [
+        "aiden"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.79,
+      "duracion_s": 4.32,
+      "texto": "Pero en un trabajo toca algo que no debía y alguien manda a por él",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 18.11,
+      "duracion_s": 2.99,
+      "texto": "Un sicario dispara contra su coche y quien muere es su",
+      "set": "coche",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 21.1,
+      "duracion_s": 2.64,
+      "texto": "sobrina Lena de seis años",
+      "set": "coche",
+      "personajes": [
+        "lena"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 23.74,
+      "duracion_s": 3.25,
+      "texto": "Aiden se convierte en el Vigilante usa su teléfono para",
+      "set": "coche",
+      "personajes": [
+        "aiden"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 26.99,
+      "duracion_s": 2.9,
+      "texto": "controlar la ciudad y cazar a los responsables",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 29.89,
+      "duracion_s": 3.82,
+      "texto": "Encuentra al sicario Maurice y le saca la verdad",
+      "set": null,
+      "personajes": [
+        "maurice"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 33.7,
+      "duracion_s": 2.81,
+      "texto": "Detrás de la orden está Lucky Quinn un mafioso",
+      "set": null,
+      "personajes": [
+        "quinn"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 36.51,
+      "duracion_s": 2.6,
+      "texto": "que controla a la policía y al alcalde",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 39.11,
+      "duracion_s": 2.78,
+      "texto": "Y su antiguo socio Damien secuestra a su",
+      "set": null,
+      "personajes": [
+        "damien"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 41.9,
+      "duracion_s": 2.53,
+      "texto": "hermana para obligarlo a trabajar para él",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 44.43,
+      "duracion_s": 3.97,
+      "texto": "Aiden apaga la ciudad entera para rescatarla y la libera",
+      "set": null,
+      "personajes": [
+        "aiden"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 48.4,
+      "duracion_s": 2.81,
+      "texto": "Derrota a Damien y acaba con Quinn",
+      "set": null,
+      "personajes": [
+        "damien"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 51.2,
+      "duracion_s": 3.59,
+      "texto": "Al final tiene delante al sicario que mató a Lena y tiene",
+      "set": null,
+      "personajes": [
+        "lena"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.8,
+      "duracion_s": 4.1,
+      "texto": "que decidir qué hacer con él Tú lo habrías perdonado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}
