@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "geralt": {
+      "nombre": "Geralt de Rivia",
+      "descripcion": "Geralt de Rivia, pelo blanco largo recogido en coleta, barba corta blanca, ojos amarillos de gato, cicatriz en el ojo, armadura de cuero, dos espadas a la espalda, medallón de lobo"
+    },
+    "ciri": {
+      "nombre": "Ciri",
+      "descripcion": "Ciri, joven de pelo ceniza corto, cicatriz en la mejilla, camisa blanca, espada; de niña: pelo largo ceniza"
+    },
+    "cazador": {
+      "nombre": "la Cacería Salvaje",
+      "descripcion": "la Cacería Salvaje, espectros con armadura negra y yelmos con pinchos de hielo, caballos esqueléticos"
+    },
+    "yennefer": {
+      "nombre": "Yennefer",
+      "descripcion": "Yennefer, hechicera de pelo negro rizado y ojos violeta, vestido negro y blanco"
+    }
+  },
+  "sets": {
+    "bosque": {
+      "nombre": "bosque",
+      "descripcion": "bosque oscuro con niebla y una posada"
+    },
+    "pantano": {
+      "nombre": "pantano",
+      "descripcion": "pantano de Velen con árboles muertos"
+    },
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "ciudad medieval de Novigrado"
+    },
+    "isla": {
+      "nombre": "isla",
+      "descripcion": "isla nevada de Skellige con montañas"
+    },
+    "kaer_morhen": {
+      "nombre": "kaer_morhen",
+      "descripcion": "fortaleza en ruinas de Kaer Morhen en la nieve"
+    },
+    "escarcha": {
+      "nombre": "escarcha",
+      "descripcion": "torre de luz blanca y helada que devora el cielo"
+    }
+  }
+}

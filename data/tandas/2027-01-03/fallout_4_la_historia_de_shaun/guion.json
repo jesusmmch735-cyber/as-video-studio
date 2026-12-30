@@ -1,0 +1,70 @@
+{
+  "titulo": "Fallout 4: el bebé que buscaba",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Buscó a su bebé durante meses, y lo encontró convertido en un anciano.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "2077. Una familia corre a un refugio subterráneo justo cuando caen las bombas nucleares.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Dentro, los meten en cápsulas de hibernación: el padre, la madre y su bebé, Shaun.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Tiempo después, el padre despierta un momento: unos extraños abren la cápsula de su mujer y se llevan al bebé.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Vuelve a dormirse. Cuando por fin sale, el mundo es un desierto radiactivo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Su única pista: el secuestrador, Kellogg, un mercenario que trabaja para el Instituto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "El Instituto es una organización secreta bajo tierra, que fabrica robots idénticos a los humanos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Encuentra la forma de entrar, buscando a su bebé.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y descubre la verdad: no estuvo dormido unos meses. Pasaron sesenta años.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Shaun es ahora un anciano. Y es el director del Instituto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Lo raptaron por su ADN, para crear a los robots. Y a su padre lo dejaron dormir a propósito.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Shaun se está muriendo, y le pide que sea el nuevo líder.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías aceptado?",
+      "abre_seccion": false
+    }
+  ]
+}

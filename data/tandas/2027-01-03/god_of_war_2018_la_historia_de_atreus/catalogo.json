@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "kratos": {
+      "nombre": "Kratos mayor",
+      "descripcion": "Kratos mayor, piel color ceniza, franja roja pintada en la cara, barba espesa castaña-gris, calvo, hacha de hielo, armadura nórdica de cuero y pieles"
+    },
+    "atreus": {
+      "nombre": "Atreus",
+      "descripcion": "Atreus, niño de 11 años, pelo castaño en coleta, pintura azul en la cara, arco, túnica verde con capa de piel"
+    },
+    "baldur": {
+      "nombre": "Baldur",
+      "descripcion": "Baldur, hombre rubio con barba, tatuajes rúnicos en el torso, sonrisa inquietante"
+    },
+    "faye": {
+      "nombre": "Faye",
+      "descripcion": "Faye, mujer pelirroja (solo en recuerdo, en la pira o en murales)"
+    },
+    "mimir": {
+      "nombre": "Mimir",
+      "descripcion": "Mimir, cabeza parlante con barba y tatuajes, colgada del cinturón de Kratos"
+    }
+  },
+  "sets": {
+    "bosque": {
+      "nombre": "bosque",
+      "descripcion": "bosque nórdico nevado con cabaña"
+    },
+    "pira": {
+      "nombre": "pira",
+      "descripcion": "pira funeraria junto a la cabaña"
+    },
+    "lago": {
+      "nombre": "lago",
+      "descripcion": "lago de los Nueve con serpiente gigante"
+    },
+    "montana": {
+      "nombre": "montana",
+      "descripcion": "montaña nevada hacia el pico"
+    },
+    "jotunheim": {
+      "nombre": "jotunheim",
+      "descripcion": "cima de Jotunheim con mural de gigantes"
+    }
+  }
+}

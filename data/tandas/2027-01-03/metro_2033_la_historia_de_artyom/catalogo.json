@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "artyom": {
+      "nombre": "Artyom",
+      "descripcion": "Artyom, joven de 20 años, pelo corto castaño, máscara de gas con filtros, abrigo militar, linterna en el pecho, fusil improvisado"
+    },
+    "hunter": {
+      "nombre": "Hunter",
+      "descripcion": "Hunter, explorador alto con cicatriz, cabeza rapada, gabardina oscura"
+    },
+    "oscuro": {
+      "nombre": "los Oscuros",
+      "descripcion": "los Oscuros, figuras altas y delgadas de piel negra brillante, ojos grandes luminosos, serenas (no monstruosas en el final)"
+    },
+    "mutante": {
+      "nombre": "mutantes cartoon de túnel",
+      "descripcion": "mutantes cartoon de túnel, como perros sin pelo"
+    },
+    "lider_polis": {
+      "nombre": "líder de Polis",
+      "descripcion": "líder de Polis, militar canoso con boina"
+    }
+  },
+  "sets": {
+    "tunel": {
+      "nombre": "tunel",
+      "descripcion": "túnel del metro oscuro con raíles y luz de linterna"
+    },
+    "estacion": {
+      "nombre": "estacion",
+      "descripcion": "estación del metro convertida en poblado con tiendas y fuegos"
+    },
+    "superficie": {
+      "nombre": "superficie",
+      "descripcion": "Moscú en ruinas nevada y radiactiva con cielo gris"
+    },
+    "polis": {
+      "nombre": "polis",
+      "descripcion": "estación grande con columnas iluminada"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre de televisión de Ostankino en la nieve"
+    },
+    "nido": {
+      "nombre": "nido",
+      "descripcion": "jardín botánico en ruinas con el nido de los Oscuros"
+    }
+  }
+}

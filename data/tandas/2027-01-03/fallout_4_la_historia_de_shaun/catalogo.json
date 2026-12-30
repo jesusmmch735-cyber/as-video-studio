@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "padre": {
+      "nombre": "el protagonista",
+      "descripcion": "el protagonista, hombre de 30 años, pelo castaño corto, mandíbula cuadrada; al salir del refugio, mono azul con un número amarillo a la espalda y brazalete con pantalla verde"
+    },
+    "nora": {
+      "nombre": "Nora",
+      "descripcion": "Nora, su esposa, pelo castaño recogido (solo al principio, sin violencia visible)"
+    },
+    "shaun_bebe": {
+      "nombre": "Shaun bebé",
+      "descripcion": "Shaun bebé, en brazos o en la cápsula"
+    },
+    "shaun_viejo": {
+      "nombre": "Shaun anciano",
+      "descripcion": "Shaun anciano, pelo blanco, bata blanca de laboratorio, débil y sereno"
+    },
+    "kellogg": {
+      "nombre": "Kellogg",
+      "descripcion": "Kellogg, mercenario calvo con barba recortada, gabardina larga y revólver"
+    },
+    "sintetico": {
+      "nombre": "robot sintético de esqueleto metálico gris con ojos rojos",
+      "descripcion": "robot sintético de esqueleto metálico gris con ojos rojos"
+    }
+  },
+  "sets": {
+    "barrio": {
+      "nombre": "barrio",
+      "descripcion": "barrio residencial de 1950 retrofuturista con hongo nuclear al fondo"
+    },
+    "refugio": {
+      "nombre": "refugio",
+      "descripcion": "refugio subterráneo de puerta circular gigante y cápsulas con cristal escarchado"
+    },
+    "yermo": {
+      "nombre": "yermo",
+      "descripcion": "yermo radiactivo con ciudad en ruinas y cielo verde-amarillo"
+    },
+    "instituto": {
+      "nombre": "instituto",
+      "descripcion": "instalación blanca y limpia bajo tierra con luces suaves"
+    },
+    "despacho": {
+      "nombre": "despacho",
+      "descripcion": "despacho del director con ventana a laboratorios"
+    }
+  }
+}

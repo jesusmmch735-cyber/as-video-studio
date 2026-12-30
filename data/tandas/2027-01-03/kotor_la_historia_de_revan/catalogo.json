@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "revan": {
+      "nombre": "el protagonista",
+      "descripcion": "el protagonista, soldado de pelo castaño corto, uniforme de la República; como Darth Revan (en visiones): capa con capucha negra y roja y máscara de metal"
+    },
+    "bastila": {
+      "nombre": "Bastila Shan",
+      "descripcion": "Bastila Shan, Jedi joven, pelo castaño en dos moños, túnica marrón y espada de luz amarilla doble"
+    },
+    "malak": {
+      "nombre": "Darth Malak",
+      "descripcion": "Darth Malak, Sith calvo de piel pálida con tatuajes, mandíbula metálica, capa negra, espada de luz roja"
+    },
+    "jedi": {
+      "nombre": "consejo Jedi",
+      "descripcion": "consejo Jedi, maestros con túnicas"
+    }
+  },
+  "sets": {
+    "nave": {
+      "nombre": "nave",
+      "descripcion": "nave espacial en llamas atacada"
+    },
+    "espacio": {
+      "nombre": "espacio",
+      "descripcion": "flota Sith en el espacio con planeta"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "ruinas antiguas con mapa estelar holográfico"
+    },
+    "forja": {
+      "nombre": "forja",
+      "descripcion": "Forja Estelar, estación gigante junto a un sol"
+    },
+    "consejo": {
+      "nombre": "consejo",
+      "descripcion": "sala del consejo Jedi con luz cálida"
+    }
+  }
+}

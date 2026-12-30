@@ -1,0 +1,70 @@
+{
+  "titulo": "Knights of the Old Republic: la historia de Revan",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El héroe de Knights of the Old Republic descubrió que era el villano.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Hace miles de años, un Sith llamado Darth Revan casi conquista la galaxia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Pero los Jedi lo capturan, gravemente herido, y le borran la memoria.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Le dan una identidad nueva: un simple soldado de la República.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Ese soldado es el protagonista: despierta en una nave atacada por los Sith, sin saber nada de su pasado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Junto a Bastila, una Jedi, empieza a entrenar en la Fuerza. Y aprende demasiado rápido.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Busca unos mapas estelares que llevan a la Forja Estelar, la fábrica que da su poder a los Sith.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Pero tiene visiones de lugares donde nunca ha estado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Hasta que Darth Malak, el nuevo líder Sith, le revela la verdad: tú eres Revan. Fuiste mi maestro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Los Jedi lo habían reprogramado para usar sus recuerdos contra los Sith.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Ahora debe elegir: volver a ser Darth Revan, o seguir siendo un héroe.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Si elige la luz, destruye la Forja Estelar y salva la galaxia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías vuelto al lado oscuro?",
+      "abre_seccion": false
+    }
+  ]
+}

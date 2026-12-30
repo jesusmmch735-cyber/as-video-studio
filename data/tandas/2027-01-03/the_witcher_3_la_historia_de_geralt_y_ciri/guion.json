@@ -1,0 +1,70 @@
+{
+  "titulo": "The Witcher 3: Geralt y Ciri",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Geralt recorrió un continente en guerra para encontrar a su hija adoptiva.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Geralt de Rivia es un brujo: un cazador de monstruos con mutaciones, ojos de gato y dos espadas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Hace años crió a Ciri, una niña con un poder antiguo en la sangre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Ahora Ciri ha vuelto, pero huye: la persigue la Cacería Salvaje, un ejército de espectros de otro mundo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "La quieren por su poder: puede viajar entre mundos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Geralt sigue su rastro por pantanos, ciudades e islas, siempre un paso por detrás.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "La encuentra dormida bajo una maldición en una isla, y la despierta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Juntos se enfrentan a la Cacería en la fortaleza donde se criaron.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero no basta: se acerca la Escarcha Blanca, una catástrofe que destruirá todos los mundos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Y solo Ciri puede detenerla, entrando en ella.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Geralt tiene que dejarla ir, como cualquier padre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Ciri entra en la Escarcha, y la detiene. Y si Geralt confió en ella, vuelve, y se convierte en bruja.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú la habrías dejado ir?",
+      "abre_seccion": false
+    }
+  ]
+}
