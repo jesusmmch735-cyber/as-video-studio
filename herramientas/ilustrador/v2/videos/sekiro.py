@@ -1416,11 +1416,12 @@ def hoja_personaje(nombre):
 
 def aligerar(svg):
     """Los trazados con un decimal: no se nota en pantalla y el fichero pesa mucho menos."""
-    def redondo(m):
-        return re.sub(r"-?\d+\.\d+", lambda n: f"{float(n.group()):.1f}".removesuffix(".0"), m.group())
+    def redondo(texto):
+        return re.sub(r"-?\d+\.\d+", lambda n: f"{float(n.group()):.1f}".removesuffix(".0"), texto)
 
-    svg = re.sub(r' d="[^"]*"', redondo, svg)
-    return re.sub(r'attributeName="d"[^>]*? values="[^"]*"', redondo, svg)
+    svg = re.sub(r' d="[^"]*"', lambda m: redondo(m.group()), svg)
+    # de las animaciones solo se tocan los `values`: redondear los tiempos los rompería
+    return re.sub(r'(attributeName="d"[^>]*? values=")([^"]*)', lambda m: m.group(1) + redondo(m.group(2)), svg)
 
 
 def main(argv):
