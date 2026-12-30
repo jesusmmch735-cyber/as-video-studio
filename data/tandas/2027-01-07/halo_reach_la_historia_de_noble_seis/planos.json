@@ -1,0 +1,205 @@
+{
+  "proyecto": "halo_reach_la_historia_de_noble_seis",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/halo_reach_la_historia_de_noble_seis",
+  "hojas": [
+    "seis"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.97,
+      "texto": "Todos sabían que iban a perder y aun así lucharon hasta el final",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.97,
+      "duracion_s": 3.77,
+      "texto": "Reach es el planeta militar más importante de la humanidad",
+      "set": "reach",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.74,
+      "duracion_s": 3.55,
+      "texto": "Lo defiende el equipo Noble cinco supersoldados Spartan y",
+      "set": "reach",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 11.28,
+      "duracion_s": 2.25,
+      "texto": "un nuevo miembro Noble Seis",
+      "set": "reach",
+      "personajes": [
+        "seis"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.53,
+      "duracion_s": 3.49,
+      "texto": "Un día detectan alienígenas en la superficie Es",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 17.02,
+      "duracion_s": 2.45,
+      "texto": "solo el principio de una invasión total",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.48,
+      "duracion_s": 4.4,
+      "texto": "El Covenant cubre el cielo con naves y empieza a quemar el planeta",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 23.88,
+      "duracion_s": 4.03,
+      "texto": "Uno a uno los miembros de Noble caen protegiendo a los demás",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 27.91,
+      "duracion_s": 2.8,
+      "texto": "Hasta que les encargan una última misión llevar un",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 30.7,
+      "duracion_s": 2.59,
+      "texto": "paquete a una nave la Pillar of Autumn",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 33.3,
+      "duracion_s": 4.44,
+      "texto": "Dentro va una inteligencia artificial con información vital Cortana",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 37.74,
+      "duracion_s": 3.53,
+      "texto": "Noble Seis entrega el paquete y la nave despega",
+      "set": null,
+      "personajes": [
+        "seis"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 41.27,
+      "duracion_s": 3.24,
+      "texto": "Pero alguien tiene que quedarse para cubrir el despegue",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 44.51,
+      "duracion_s": 2.28,
+      "texto": "Seis se queda solo en tierra",
+      "set": null,
+      "personajes": [
+        "seis"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 46.8,
+      "duracion_s": 2.47,
+      "texto": "Lucha contra oleadas de alienígenas hasta",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 49.26,
+      "duracion_s": 2.35,
+      "texto": "que su casco agrietado cae al suelo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 51.61,
+      "duracion_s": 2.85,
+      "texto": "Esa nave llegará a un anillo llamado Halo con el",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.47,
+      "duracion_s": 2.45,
+      "texto": "Jefe Maestro a bordo Todo empezó",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 56.92,
+      "duracion_s": 3.63,
+      "texto": "gracias a ellos Tú te habrías quedado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

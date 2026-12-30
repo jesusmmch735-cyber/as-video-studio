@@ -1,0 +1,70 @@
+{
+  "titulo": "Prince of Persia: Las Arenas del Tiempo",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Un príncipe destruyó un reino entero, y después borró que hubiera pasado.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "El Príncipe de Persia saquea con el ejército de su padre el palacio de un maharajá.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Allí se queda con un tesoro: la Daga del Tiempo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Un visir traidor lo engaña para que la clave en un reloj de arena gigante, y lo libera todo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Las Arenas del Tiempo convierten a todo el reino en monstruos de arena. También a su padre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Solo se salvan el Príncipe, el visir, y Farah, la hija del maharajá.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "La daga le deja retroceder el tiempo unos segundos, y así sobrevive a trampas imposibles.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Junto a Farah sube por el palacio para devolver la arena al reloj, y se enamoran.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero el visir quiere la daga, para ser inmortal.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "En el reloj, el Príncipe clava la daga, y el tiempo retrocede hasta antes del saqueo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Nada ha pasado. Farah no lo conoce.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Él le cuenta toda la historia, mata al visir, y ella, al final, cree que solo era un cuento.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías borrado lo que viviste?",
+      "abre_seccion": false
+    }
+  ]
+}

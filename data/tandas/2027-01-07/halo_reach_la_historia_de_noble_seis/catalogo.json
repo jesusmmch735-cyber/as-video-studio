@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "seis": {
+      "nombre": "Noble Seis",
+      "descripcion": "Noble Seis, Spartan con armadura gris oscuro y visor dorado, casco que nunca se quita, rodilla con desgaste"
+    },
+    "carter": {
+      "nombre": "Carter",
+      "descripcion": "Carter, líder de Noble, armadura azul"
+    },
+    "kat": {
+      "nombre": "Kat",
+      "descripcion": "Kat, Spartan con brazo robótico y armadura azul clara"
+    },
+    "jorge": {
+      "nombre": "Jorge",
+      "descripcion": "Jorge, Spartan enorme con ametralladora"
+    },
+    "emile": {
+      "nombre": "Emile",
+      "descripcion": "Emile, Spartan con calavera dibujada en el visor y cuchillo curvo"
+    },
+    "elite": {
+      "nombre": "Élite del Covenant",
+      "descripcion": "Élite del Covenant, alienígena alto de mandíbula partida, armadura morada"
+    }
+  },
+  "sets": {
+    "reach": {
+      "nombre": "reach",
+      "descripcion": "campos verdes del planeta Reach con montañas"
+    },
+    "cielo_naves": {
+      "nombre": "cielo_naves",
+      "descripcion": "cielo cubierto de naves alienígenas con rayos de plasma"
+    },
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "ciudad futurista en ruinas"
+    },
+    "hangar": {
+      "nombre": "hangar",
+      "descripcion": "astillero con la nave Pillar of Autumn"
+    },
+    "cristal": {
+      "nombre": "cristal",
+      "descripcion": "planeta vitrificado en llamas azules"
+    }
+  }
+}

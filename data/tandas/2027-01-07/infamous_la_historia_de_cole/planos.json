@@ -1,0 +1,234 @@
+{
+  "proyecto": "infamous_la_historia_de_cole",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/infamous_la_historia_de_cole",
+  "hojas": [
+    "bestia",
+    "cole",
+    "kessler"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.75,
+      "texto": "El villano que lo perseguía era él mismo venido del futuro",
+      "set": "futuro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.75,
+      "duracion_s": 3.61,
+      "texto": "Cole MacGrath es un mensajero en Empire City Un día",
+      "set": "futuro",
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.36,
+      "duracion_s": 2.33,
+      "texto": "entrega un paquete y estalla",
+      "set": "futuro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.69,
+      "duracion_s": 3.43,
+      "texto": "La explosión arrasa seis manzanas Cole es el",
+      "set": "explosion",
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.12,
+      "duracion_s": 2.94,
+      "texto": "único que sobrevive con poderes eléctricos",
+      "set": "explosion",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.07,
+      "duracion_s": 2.91,
+      "texto": "La ciudad queda en cuarentena invadida por bandas",
+      "set": "ciudad",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.98,
+      "duracion_s": 2.39,
+      "texto": "y culpan a Cole de la explosión",
+      "set": "explosion",
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.36,
+      "duracion_s": 3.42,
+      "texto": "Cole decide usar sus poderes para proteger a la gente",
+      "set": "explosion",
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.78,
+      "duracion_s": 4.19,
+      "texto": "Pero un villano Kessler lo pone a prueba una y otra vez",
+      "set": "explosion",
+      "personajes": [
+        "kessler"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 28.98,
+      "duracion_s": 3.22,
+      "texto": "Kessler secuestra a su novia Trish y le obliga a",
+      "set": null,
+      "personajes": [
+        "kessler"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 32.19,
+      "duracion_s": 3.17,
+      "texto": "elegir salvarla a ella o a seis médicos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 35.36,
+      "duracion_s": 3.0,
+      "texto": "Cole no llega a tiempo y Trish muere",
+      "set": null,
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 38.36,
+      "duracion_s": 2.42,
+      "texto": "Al final Cole vence a Kessler y en",
+      "set": null,
+      "personajes": [
+        "cole"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.78,
+      "duracion_s": 2.5,
+      "texto": "sus últimos segundos ve sus recuerdos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 43.28,
+      "duracion_s": 2.38,
+      "texto": "Kessler era Cole venido de un futuro",
+      "set": "futuro",
+      "personajes": [
+        "cole",
+        "kessler"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.66,
+      "duracion_s": 2.3,
+      "texto": "donde un monstruo destruyó el mundo",
+      "set": "futuro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.95,
+      "duracion_s": 2.67,
+      "texto": "Volvió para entrenar a su yo joven a base de dolor",
+      "set": "futuro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.62,
+      "duracion_s": 2.49,
+      "texto": "y que esta vez estuviera preparado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.11,
+      "duracion_s": 4.49,
+      "texto": "Cole entiende que todo lo que sufrió fue preparado por él mismo Y la bestia",
+      "set": null,
+      "personajes": [
+        "bestia"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 57.6,
+      "duracion_s": 4.2,
+      "texto": "sigue en camino Tú habrías hecho lo mismo que Kessler",
+      "set": null,
+      "personajes": [
+        "kessler"
+      ],
+      "hecho": false
+    }
+  ]
+}

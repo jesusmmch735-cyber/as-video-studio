@@ -1,0 +1,70 @@
+{
+  "titulo": "Assassin's Creed: la historia de Altaïr",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El maestro de Altaïr le mandó cazar a nueve hombres, para quedarse con un tesoro.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "1191, Tierra Santa. Altaïr es el mejor asesino de la Hermandad, y el más arrogante.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "En una misión por un artefacto, el Fragmento del Edén, rompe las reglas y fracasa.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Su maestro, Al Mualim, le quita el rango y le da una última oportunidad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Debe eliminar a nueve hombres poderosos en Damasco, Acre y Jerusalén.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Uno a uno, los encuentra. Y todos le dicen algo parecido.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "No eran tiranos sin más: querían usar el Fragmento para traer la paz, controlando las mentes.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "El último es el jefe de los templarios, Robert de Sablé.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y con su último aliento le revela quién era el décimo traidor: Al Mualim.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Su maestro quería el Fragmento para él solo, y lo usó para borrar a sus rivales.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Altaïr vuelve y se enfrenta a su maestro, que usa el Fragmento para crear ilusiones.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Altaïr lo vence, y descubre en el Fragmento un mapa con lugares secretos por todo el mundo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías confiado en tu maestro?",
+      "abre_seccion": false
+    }
+  ]
+}

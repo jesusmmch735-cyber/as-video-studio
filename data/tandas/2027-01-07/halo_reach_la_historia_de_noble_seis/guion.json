@@ -1,0 +1,70 @@
+{
+  "titulo": "Halo Reach: la historia del equipo Noble",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Todos sabían que iban a perder, y aun así lucharon hasta el final.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Reach es el planeta militar más importante de la humanidad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Lo defiende el equipo Noble, cinco supersoldados Spartan, y un nuevo miembro: Noble Seis.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Un día detectan alienígenas en la superficie. Es solo el principio de una invasión total.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "El Covenant cubre el cielo con naves, y empieza a quemar el planeta.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Uno a uno, los miembros de Noble caen protegiendo a los demás.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Hasta que les encargan una última misión: llevar un paquete a una nave, la Pillar of Autumn.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Dentro va una inteligencia artificial con información vital: Cortana.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Noble Seis entrega el paquete, y la nave despega.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Pero alguien tiene que quedarse para cubrir el despegue. Seis se queda solo en tierra.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Lucha contra oleadas de alienígenas, hasta que su casco agrietado cae al suelo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Esa nave llegará a un anillo llamado Halo, con el Jefe Maestro a bordo. Todo empezó gracias a ellos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú te habrías quedado?",
+      "abre_seccion": false
+    }
+  ]
+}

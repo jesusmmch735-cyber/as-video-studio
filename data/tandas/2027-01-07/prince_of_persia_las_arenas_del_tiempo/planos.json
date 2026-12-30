@@ -1,0 +1,231 @@
+{
+  "proyecto": "prince_of_persia_las_arenas_del_tiempo",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/prince_of_persia_las_arenas_del_tiempo",
+  "hojas": [
+    "farah",
+    "principe",
+    "visir"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.41,
+      "texto": "Un príncipe destruyó un reino entero y después borró que hubiera pasado",
+      "set": null,
+      "personajes": [
+        "principe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.41,
+      "duracion_s": 2.48,
+      "texto": "El Príncipe de Persia saquea con el ejército",
+      "set": null,
+      "personajes": [
+        "principe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.89,
+      "duracion_s": 2.35,
+      "texto": "de su padre el palacio de un maharajá",
+      "set": "palacio",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.24,
+      "duracion_s": 3.4,
+      "texto": "Allí se queda con un tesoro la Daga del Tiempo",
+      "set": "palacio",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.64,
+      "duracion_s": 2.44,
+      "texto": "Un visir traidor lo engaña para que la clave en",
+      "set": "palacio",
+      "personajes": [
+        "visir"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.08,
+      "duracion_s": 2.95,
+      "texto": "un reloj de arena gigante y lo libera todo",
+      "set": "reloj",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.03,
+      "duracion_s": 2.51,
+      "texto": "Las Arenas del Tiempo convierten a todo el reino",
+      "set": "reloj",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.55,
+      "duracion_s": 3.3,
+      "texto": "en monstruos de arena También a su padre",
+      "set": "reloj",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.84,
+      "duracion_s": 2.41,
+      "texto": "Solo se salvan el Príncipe el visir",
+      "set": null,
+      "personajes": [
+        "principe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.25,
+      "duracion_s": 2.44,
+      "texto": "y Farah la hija del maharajá",
+      "set": null,
+      "personajes": [
+        "farah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.69,
+      "duracion_s": 3.1,
+      "texto": "La daga le deja retroceder el tiempo unos segundos y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.8,
+      "duracion_s": 2.49,
+      "texto": "así sobrevive a trampas imposibles",
+      "set": "trampas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.28,
+      "duracion_s": 2.42,
+      "texto": "Junto a Farah sube por el palacio para devolver",
+      "set": "palacio",
+      "personajes": [
+        "farah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 36.7,
+      "duracion_s": 2.38,
+      "texto": "la arena al reloj y se enamoran",
+      "set": "reloj",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 39.08,
+      "duracion_s": 3.25,
+      "texto": "Pero el visir quiere la daga para ser inmortal",
+      "set": "reloj",
+      "personajes": [
+        "visir"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 42.33,
+      "duracion_s": 3.36,
+      "texto": "En el reloj el Príncipe clava la daga y el tiempo",
+      "set": "reloj",
+      "personajes": [
+        "principe"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 45.69,
+      "duracion_s": 2.26,
+      "texto": "retrocede hasta antes del saqueo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 47.95,
+      "duracion_s": 3.49,
+      "texto": "Nada ha pasado Farah no lo conoce",
+      "set": null,
+      "personajes": [
+        "farah"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 51.44,
+      "duracion_s": 4.48,
+      "texto": "Él le cuenta toda la historia mata al visir y ella al final cree",
+      "set": null,
+      "personajes": [
+        "visir"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 55.92,
+      "duracion_s": 4.25,
+      "texto": "que solo era un cuento Tú habrías borrado lo que viviste",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

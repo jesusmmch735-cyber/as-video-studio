@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "principe": {
+      "nombre": "el Príncipe",
+      "descripcion": "el Príncipe, joven moreno de pelo largo oscuro, cinta en la frente, torso con chaleco abierto y pantalón bombacho, daga dorada con arena brillante en el pomo"
+    },
+    "farah": {
+      "nombre": "Farah",
+      "descripcion": "Farah, joven india de pelo negro largo recogido, top y falda de seda, arco"
+    },
+    "visir": {
+      "nombre": "el Visir",
+      "descripcion": "el Visir, hombre delgado de barba puntiaguda, turbante con joya, túnica morada, bastón"
+    },
+    "rey": {
+      "nombre": "Shahraman",
+      "descripcion": "Shahraman, rey de Persia, barba gris, corona y armadura"
+    },
+    "monstruo": {
+      "nombre": "monstruos de arena: figuras de arena con ojos brillantes",
+      "descripcion": "monstruos de arena: figuras de arena con ojos brillantes"
+    }
+  },
+  "sets": {
+    "palacio": {
+      "nombre": "palacio",
+      "descripcion": "palacio del maharajá en llamas durante el saqueo"
+    },
+    "reloj": {
+      "nombre": "reloj",
+      "descripcion": "reloj de arena gigante en una sala circular"
+    },
+    "trampas": {
+      "nombre": "trampas",
+      "descripcion": "pasillo con trampas de cuchillas y columnas"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre del palacio sobre el desierto al atardecer"
+    },
+    "tienda": {
+      "nombre": "tienda",
+      "descripcion": "tienda de campaña del ejército persa de noche"
+    }
+  }
+}

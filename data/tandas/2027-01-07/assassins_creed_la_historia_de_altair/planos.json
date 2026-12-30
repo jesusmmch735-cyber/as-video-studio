@@ -1,0 +1,230 @@
+{
+  "proyecto": "assassins_creed_la_historia_de_altair",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/assassins_creed_la_historia_de_altair",
+  "hojas": [
+    "altair",
+    "robert"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.31,
+      "texto": "El maestro de Altaïr le mandó cazar a nueve",
+      "set": null,
+      "personajes": [
+        "altair"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.31,
+      "duracion_s": 2.56,
+      "texto": "hombres para quedarse con un tesoro",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.88,
+      "duracion_s": 3.71,
+      "texto": "1191 Tierra Santa Altaïr",
+      "set": null,
+      "personajes": [
+        "altair"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.58,
+      "duracion_s": 3.4,
+      "texto": "es el mejor asesino de la Hermandad y el más arrogante",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.98,
+      "duracion_s": 2.77,
+      "texto": "En una misión por un artefacto el Fragmento del",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.75,
+      "duracion_s": 2.51,
+      "texto": "Edén rompe las reglas y fracasa",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.26,
+      "duracion_s": 2.42,
+      "texto": "Su maestro Al Mualim le quita",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 19.68,
+      "duracion_s": 2.73,
+      "texto": "el rango y le da una última oportunidad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.41,
+      "duracion_s": 4.44,
+      "texto": "Debe eliminar a nueve hombres poderosos en Damasco Acre y Jerusalén",
+      "set": "damasco",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.85,
+      "duracion_s": 2.39,
+      "texto": "Uno a uno los encuentra",
+      "set": "damasco",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.24,
+      "duracion_s": 2.52,
+      "texto": "Y todos le dicen algo parecido",
+      "set": "damasco",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.76,
+      "duracion_s": 2.42,
+      "texto": "No eran tiranos sin más querían usar",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.18,
+      "duracion_s": 3.56,
+      "texto": "el Fragmento para traer la paz controlando las mentes",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.74,
+      "duracion_s": 3.75,
+      "texto": "El último es el jefe de los templarios Robert de Sablé",
+      "set": null,
+      "personajes": [
+        "robert"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 41.49,
+      "duracion_s": 4.47,
+      "texto": "Y con su último aliento le revela quién era el décimo traidor Al Mualim",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.95,
+      "duracion_s": 2.38,
+      "texto": "Su maestro quería el Fragmento para él solo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.33,
+      "duracion_s": 2.58,
+      "texto": "y lo usó para borrar a sus rivales",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.91,
+      "duracion_s": 2.9,
+      "texto": "Altaïr vuelve y se enfrenta a su maestro que usa",
+      "set": null,
+      "personajes": [
+        "altair"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.81,
+      "duracion_s": 2.31,
+      "texto": "el Fragmento para crear ilusiones",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 56.11,
+      "duracion_s": 4.27,
+      "texto": "Altaïr lo vence y descubre en el Fragmento un mapa con lugares secretos por",
+      "set": null,
+      "personajes": [
+        "altair"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 60.39,
+      "duracion_s": 3.86,
+      "texto": "todo el mundo Tú habrías confiado en tu maestro",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

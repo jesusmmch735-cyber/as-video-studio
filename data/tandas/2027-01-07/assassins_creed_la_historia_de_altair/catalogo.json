@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "altair": {
+      "nombre": "Altaïr",
+      "descripcion": "Altaïr, asesino con túnica blanca de capucha puntiaguda, faja roja, espada y cuchilla oculta en la muñeca, cicatriz en el labio"
+    },
+    "almualim": {
+      "nombre": "Al Mualim",
+      "descripcion": "Al Mualim, anciano de barba gris con túnica oscura y turbante, un ojo ciego"
+    },
+    "robert": {
+      "nombre": "Robert de Sablé",
+      "descripcion": "Robert de Sablé, caballero templario corpulento con armadura y cruz roja"
+    },
+    "objetivos": {
+      "nombre": "objetivos (mercaderes",
+      "descripcion": "objetivos (mercaderes, médicos, nobles) con ropas del siglo XII"
+    }
+  },
+  "sets": {
+    "masyaf": {
+      "nombre": "masyaf",
+      "descripcion": "fortaleza de Masyaf en la montaña"
+    },
+    "jerusalen": {
+      "nombre": "jerusalen",
+      "descripcion": "tejados de Jerusalén al atardecer"
+    },
+    "damasco": {
+      "nombre": "damasco",
+      "descripcion": "zoco de Damasco"
+    },
+    "acre": {
+      "nombre": "acre",
+      "descripcion": "puerto de Acre"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre alta con salto de fe a un carro de heno"
+    },
+    "jardin": {
+      "nombre": "jardin",
+      "descripcion": "jardín de Masyaf con el Fragmento brillando"
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "proyecto": "dishonored_la_historia_de_corvo",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/dishonored_la_historia_de_corvo",
+  "hojas": [
+    "burrows",
+    "corvo",
+    "emily",
+    "emperatriz",
+    "forastero",
+    "rebeldes"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.56,
+      "texto": "Lo acusaron de matar a la emperatriz que había jurado proteger",
+      "set": null,
+      "personajes": [
+        "emperatriz"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.56,
+      "duracion_s": 2.48,
+      "texto": "Corvo Attano es el guardaespaldas de la emperatriz",
+      "set": null,
+      "personajes": [
+        "corvo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.03,
+      "duracion_s": 3.53,
+      "texto": "de Dunwall una ciudad arrasada por una plaga de ratas",
+      "set": "dunwall",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.57,
+      "duracion_s": 3.18,
+      "texto": "Unos asesinos que se teletransportan atacan a la emperatriz",
+      "set": "dunwall",
+      "personajes": [
+        "emperatriz"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 12.75,
+      "duracion_s": 3.27,
+      "texto": "delante de él y secuestran a su hija Emily",
+      "set": "dunwall",
+      "personajes": [
+        "emily"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.02,
+      "duracion_s": 2.59,
+      "texto": "El jefe de espías Burrows culpa a",
+      "set": null,
+      "personajes": [
+        "burrows"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.61,
+      "duracion_s": 2.56,
+      "texto": "Corvo y se proclama Lord Regente",
+      "set": null,
+      "personajes": [
+        "corvo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.17,
+      "duracion_s": 4.36,
+      "texto": "Corvo escapa de prisión con ayuda de unos rebeldes leales a la emperatriz",
+      "set": null,
+      "personajes": [
+        "corvo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 25.53,
+      "duracion_s": 3.31,
+      "texto": "Y una noche una figura misteriosa el Forastero",
+      "set": null,
+      "personajes": [
+        "forastero"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 28.84,
+      "duracion_s": 3.26,
+      "texto": "le marca la mano y le da poderes sobrenaturales",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 32.1,
+      "duracion_s": 2.4,
+      "texto": "Con una máscara de metal Corvo elimina",
+      "set": null,
+      "personajes": [
+        "corvo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 34.5,
+      "duracion_s": 2.17,
+      "texto": "uno a uno a los conspiradores",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.67,
+      "duracion_s": 3.85,
+      "texto": "Rescata a Emily y la lleva a la base de los rebeldes",
+      "set": null,
+      "personajes": [
+        "emily"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.52,
+      "duracion_s": 3.51,
+      "texto": "Pero allí lo envenenan los rebeldes solo lo usaban",
+      "set": null,
+      "personajes": [
+        "rebeldes"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 44.03,
+      "duracion_s": 3.05,
+      "texto": "Querían a Emily para gobernar a través de ella",
+      "set": null,
+      "personajes": [
+        "emily"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 47.08,
+      "duracion_s": 4.24,
+      "texto": "Corvo despierta en una barca salvado por un barquero arrepentido",
+      "set": null,
+      "personajes": [
+        "corvo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 51.32,
+      "duracion_s": 3.75,
+      "texto": "Vuelve a por los traidores y libera a Emily en un faro",
+      "set": "faro",
+      "personajes": [
+        "emily"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 55.07,
+      "duracion_s": 4.49,
+      "texto": "Emily se convierte en emperatriz Y Corvo sigue a su lado como su",
+      "set": "faro",
+      "personajes": [
+        "corvo",
+        "emily"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 59.56,
+      "duracion_s": 4.19,
+      "texto": "padre en secreto Tú habrías confiado en los rebeldes",
+      "set": "faro",
+      "personajes": [
+        "rebeldes"
+      ],
+      "hecho": false
+    }
+  ]
+}

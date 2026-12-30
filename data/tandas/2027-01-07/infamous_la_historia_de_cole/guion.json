@@ -1,0 +1,70 @@
+{
+  "titulo": "inFamous: la historia de Cole MacGrath",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El villano que lo perseguía era él mismo, venido del futuro.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Cole MacGrath es un mensajero en Empire City. Un día entrega un paquete, y estalla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "La explosión arrasa seis manzanas. Cole es el único que sobrevive, con poderes eléctricos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "La ciudad queda en cuarentena, invadida por bandas, y culpan a Cole de la explosión.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Cole decide usar sus poderes para proteger a la gente.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Pero un villano, Kessler, lo pone a prueba una y otra vez.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Kessler secuestra a su novia, Trish, y le obliga a elegir: salvarla a ella o a seis médicos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Cole no llega a tiempo, y Trish muere.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Al final, Cole vence a Kessler, y en sus últimos segundos ve sus recuerdos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Kessler era Cole, venido de un futuro donde un monstruo destruyó el mundo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Volvió para entrenar a su yo joven a base de dolor, y que esta vez estuviera preparado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Cole entiende que todo lo que sufrió fue preparado por él mismo. Y la bestia sigue en camino.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías hecho lo mismo que Kessler?",
+      "abre_seccion": false
+    }
+  ]
+}

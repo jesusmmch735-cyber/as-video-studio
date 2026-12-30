@@ -1,0 +1,70 @@
+{
+  "titulo": "Dishonored: la historia de Corvo",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Lo acusaron de matar a la emperatriz que había jurado proteger.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Corvo Attano es el guardaespaldas de la emperatriz de Dunwall, una ciudad arrasada por una plaga de ratas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Unos asesinos que se teletransportan atacan a la emperatriz delante de él, y secuestran a su hija, Emily.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "El jefe de espías, Burrows, culpa a Corvo, y se proclama Lord Regente.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Corvo escapa de prisión con ayuda de unos rebeldes leales a la emperatriz.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Y una noche, una figura misteriosa, el Forastero, le marca la mano y le da poderes sobrenaturales.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Con una máscara de metal, Corvo elimina uno a uno a los conspiradores.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Rescata a Emily, y la lleva a la base de los rebeldes.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Pero allí lo envenenan: los rebeldes solo lo usaban. Querían a Emily para gobernar a través de ella.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Corvo despierta en una barca, salvado por un barquero arrepentido.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Vuelve a por los traidores, y libera a Emily en un faro.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Emily se convierte en emperatriz. Y Corvo sigue a su lado, como su padre en secreto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías confiado en los rebeldes?",
+      "abre_seccion": false
+    }
+  ]
+}

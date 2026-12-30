@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "corvo": {
+      "nombre": "Corvo Attano",
+      "descripcion": "Corvo Attano, hombre de pelo oscuro con barba corta, abrigo largo de cuero; con máscara de metal en forma de calavera con lentes, marca brillante en la mano izquierda"
+    },
+    "emperatriz": {
+      "nombre": "la emperatriz Jessamine",
+      "descripcion": "la emperatriz Jessamine, mujer elegante de pelo castaño recogido, vestido azul imperial"
+    },
+    "emily": {
+      "nombre": "Emily",
+      "descripcion": "Emily, niña de 10 años, pelo castaño, vestido blanco"
+    },
+    "burrows": {
+      "nombre": "Burrows",
+      "descripcion": "Burrows, jefe de espías calvo con traje negro de cuello alto"
+    },
+    "forastero": {
+      "nombre": "el Forastero",
+      "descripcion": "el Forastero, joven de ojos completamente negros, chaqueta, en un vacío flotante"
+    },
+    "rebeldes": {
+      "nombre": "rebeldes: almirante de barba blanca",
+      "descripcion": "rebeldes: almirante de barba blanca, noble con chaleco"
+    }
+  },
+  "sets": {
+    "dunwall": {
+      "nombre": "dunwall",
+      "descripcion": "ciudad victoriana industrial con ballenas, humo y ratas"
+    },
+    "glorieta": {
+      "nombre": "glorieta",
+      "descripcion": "glorieta junto al agua"
+    },
+    "carcel": {
+      "nombre": "carcel",
+      "descripcion": "celda de prisión"
+    },
+    "vacio": {
+      "nombre": "vacio",
+      "descripcion": "el Vacío: rocas flotando en un cielo oscuro"
+    },
+    "pub": {
+      "nombre": "pub",
+      "descripcion": "pub de los rebeldes junto al río"
+    },
+    "faro": {
+      "nombre": "faro",
+      "descripcion": "faro en una isla de noche"
+    }
+  }
+}

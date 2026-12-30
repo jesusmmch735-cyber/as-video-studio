@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "cole": {
+      "nombre": "Cole MacGrath",
+      "descripcion": "Cole MacGrath, joven rapado, camiseta amarilla y chaqueta, mochila de mensajero, chispas eléctricas azules en las manos"
+    },
+    "kessler": {
+      "nombre": "Kessler",
+      "descripcion": "Kessler, hombre mayor rapado con barba gris y gabardina negra, ojos con electricidad roja"
+    },
+    "trish": {
+      "nombre": "Trish",
+      "descripcion": "Trish, novia de Cole, rubia, uniforme de enfermera"
+    },
+    "zeke": {
+      "nombre": "Zeke",
+      "descripcion": "Zeke, mejor amigo de Cole, gordito con gafas de sol y camisa hawaiana"
+    },
+    "bestia": {
+      "nombre": "la Bestia",
+      "descripcion": "la Bestia, gigante de fuego y energía en silueta"
+    }
+  },
+  "sets": {
+    "ciudad": {
+      "nombre": "ciudad",
+      "descripcion": "Empire City en ruinas con humo"
+    },
+    "explosion": {
+      "nombre": "explosion",
+      "descripcion": "explosión gigante en el centro de la ciudad"
+    },
+    "tejados": {
+      "nombre": "tejados",
+      "descripcion": "tejados con cables eléctricos"
+    },
+    "puente": {
+      "nombre": "puente",
+      "descripcion": "puente colgante de noche"
+    },
+    "futuro": {
+      "nombre": "futuro",
+      "descripcion": "ciudad destruida con la Bestia en el horizonte"
+    }
+  }
+}
