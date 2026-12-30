@@ -1,0 +1,227 @@
+{
+  "proyecto": "kotor_la_historia_de_revan",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/kotor_la_historia_de_revan",
+  "hojas": [
+    "bastila",
+    "jedi",
+    "malak",
+    "revan"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.62,
+      "texto": "El héroe de Knights of the Old Republic descubrió que era el villano",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.62,
+      "duracion_s": 2.32,
+      "texto": "Hace miles de años un Sith llamado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.94,
+      "duracion_s": 2.51,
+      "texto": "Darth Revan casi conquista la galaxia",
+      "set": null,
+      "personajes": [
+        "revan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.46,
+      "duracion_s": 2.36,
+      "texto": "Pero los Jedi lo capturan gravemente",
+      "set": null,
+      "personajes": [
+        "jedi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.82,
+      "duracion_s": 2.24,
+      "texto": "herido y le borran la memoria",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.06,
+      "duracion_s": 4.09,
+      "texto": "Le dan una identidad nueva un simple soldado de la República",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.15,
+      "duracion_s": 3.12,
+      "texto": "Ese soldado es el protagonista despierta en una nave",
+      "set": "nave",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.27,
+      "duracion_s": 3.24,
+      "texto": "atacada por los Sith sin saber nada de su pasado",
+      "set": "nave",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.51,
+      "duracion_s": 3.31,
+      "texto": "Junto a Bastila una Jedi empieza a entrenar en la",
+      "set": "nave",
+      "personajes": [
+        "bastila",
+        "jedi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.82,
+      "duracion_s": 3.27,
+      "texto": "Fuerza Y aprende demasiado rápido",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.09,
+      "duracion_s": 2.28,
+      "texto": "Busca unos mapas estelares que llevan a la",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.38,
+      "duracion_s": 3.26,
+      "texto": "Forja Estelar la fábrica que da su poder a los Sith",
+      "set": "forja",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.64,
+      "duracion_s": 3.32,
+      "texto": "Pero tiene visiones de lugares donde nunca ha estado",
+      "set": "forja",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.95,
+      "duracion_s": 3.32,
+      "texto": "Hasta que Darth Malak el nuevo líder Sith le revela la",
+      "set": "forja",
+      "personajes": [
+        "malak"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 42.27,
+      "duracion_s": 3.67,
+      "texto": "verdad tú eres Revan Fuiste mi maestro",
+      "set": null,
+      "personajes": [
+        "revan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.94,
+      "duracion_s": 4.18,
+      "texto": "Los Jedi lo habían reprogramado para usar sus recuerdos contra los Sith",
+      "set": null,
+      "personajes": [
+        "jedi"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 50.12,
+      "duracion_s": 2.31,
+      "texto": "Ahora debe elegir volver a ser Darth",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 52.43,
+      "duracion_s": 2.28,
+      "texto": "Revan o seguir siendo un héroe",
+      "set": null,
+      "personajes": [
+        "revan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 54.72,
+      "duracion_s": 3.12,
+      "texto": "Si elige la luz destruye la Forja Estelar y salva la",
+      "set": "forja",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 57.84,
+      "duracion_s": 3.57,
+      "texto": "galaxia Tú habrías vuelto al lado oscuro",
+      "set": "forja",
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

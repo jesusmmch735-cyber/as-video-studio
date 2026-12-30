@@ -28,12 +28,12 @@
     },
     {
       "id": "B006",
-      "texto": "Un explorador, Hunter, le encarga avisar a la gran estación central, Polis, antes de desaparecer.",
+      "texto": "Un explorador, Hunter, le pide avisar a Polis, la estación central, antes de desaparecer.",
       "abre_seccion": false
     },
     {
       "id": "B007",
-      "texto": "Artyom cruza el metro entero, entre mutantes, bandidos y túneles malditos.",
+      "texto": "Artyom cruza el metro entero, entre mutantes y bandidos.",
       "abre_seccion": false
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "id": "B009",
-      "texto": "Durante todo el viaje ha tenido visiones: una voz que le habla, y que él cree un ataque.",
+      "texto": "Durante el viaje ha tenido visiones: una voz que él cree un ataque.",
       "abre_seccion": false
     },
     {

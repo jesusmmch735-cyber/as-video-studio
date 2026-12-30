@@ -1,0 +1,218 @@
+{
+  "proyecto": "metro_2033_la_historia_de_artyom",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/metro_2033_la_historia_de_artyom",
+  "hojas": [
+    "artyom",
+    "hunter"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.5,
+      "texto": "Artyom salvó el metro de Moscú destruyendo",
+      "set": null,
+      "personajes": [
+        "artyom"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.5,
+      "duracion_s": 2.18,
+      "texto": "a los únicos que querían ayudarlo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 4.68,
+      "duracion_s": 3.73,
+      "texto": "2033 Tras una guerra nuclear los supervivientes",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.41,
+      "duracion_s": 2.44,
+      "texto": "de Moscú viven en los túneles del metro",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 10.85,
+      "duracion_s": 4.25,
+      "texto": "Cada estación es un pequeño país y todos temen a la superficie",
+      "set": "superficie",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 15.1,
+      "duracion_s": 3.11,
+      "texto": "Artyom vive en la estación más lejana amenazada por",
+      "set": "estacion",
+      "personajes": [
+        "artyom"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 18.22,
+      "duracion_s": 2.34,
+      "texto": "unas criaturas los Oscuros",
+      "set": "estacion",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.56,
+      "duracion_s": 2.26,
+      "texto": "Los Oscuros atacan con la mente quien",
+      "set": "estacion",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.82,
+      "duracion_s": 2.3,
+      "texto": "se cruza con ellos enloquece",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.11,
+      "duracion_s": 3.83,
+      "texto": "Un explorador Hunter le pide avisar a Polis la estación",
+      "set": "polis",
+      "personajes": [
+        "hunter"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.94,
+      "duracion_s": 2.38,
+      "texto": "central antes de desaparecer",
+      "set": "polis",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.32,
+      "duracion_s": 3.93,
+      "texto": "Artyom cruza el metro entero entre mutantes y bandidos",
+      "set": "polis",
+      "personajes": [
+        "artyom"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.25,
+      "duracion_s": 3.47,
+      "texto": "En Polis le dan un plan guiar unos misiles desde una torre",
+      "set": "torre",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.72,
+      "duracion_s": 2.49,
+      "texto": "de radio contra el nido de los Oscuros",
+      "set": "nido",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 41.2,
+      "duracion_s": 4.18,
+      "texto": "Durante el viaje ha tenido visiones una voz que él cree un ataque",
+      "set": "nido",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 45.39,
+      "duracion_s": 3.42,
+      "texto": "Lo consigue y los misiles caen sobre el nido",
+      "set": "nido",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.81,
+      "duracion_s": 3.45,
+      "texto": "Y en el último segundo entiende las visiones los Oscuros no",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 52.26,
+      "duracion_s": 4.34,
+      "texto": "atacaban Intentaban hablar con él y pedir la paz",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 56.6,
+      "duracion_s": 4.4,
+      "texto": "Las mentes humanas no aguantaban su voz por eso enloquecían Y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 61.0,
+      "duracion_s": 4.4,
+      "texto": "él acaba de destruirlos Tú habrías guiado los misiles",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

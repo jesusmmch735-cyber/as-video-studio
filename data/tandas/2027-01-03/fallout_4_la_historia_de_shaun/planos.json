@@ -1,0 +1,238 @@
+{
+  "proyecto": "fallout_4_la_historia_de_shaun",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/fallout_4_la_historia_de_shaun",
+  "hojas": [
+    "kellogg",
+    "padre"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.22,
+      "texto": "Buscó a su bebé durante meses y lo encontró convertido en un anciano",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.22,
+      "duracion_s": 2.47,
+      "texto": "2077 Una familia corre",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.68,
+      "duracion_s": 3.83,
+      "texto": "a un refugio subterráneo justo cuando caen las bombas nucleares",
+      "set": "refugio",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.51,
+      "duracion_s": 3.43,
+      "texto": "Dentro los meten en cápsulas de hibernación el padre",
+      "set": "refugio",
+      "personajes": [
+        "padre"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.94,
+      "duracion_s": 2.38,
+      "texto": "la madre y su bebé Shaun",
+      "set": "refugio",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.32,
+      "duracion_s": 2.83,
+      "texto": "Tiempo después el padre despierta un momento",
+      "set": null,
+      "personajes": [
+        "padre"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.15,
+      "duracion_s": 2.43,
+      "texto": "unos extraños se llevan al bebé",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.58,
+      "duracion_s": 2.34,
+      "texto": "Vuelve a dormirse Cuando por",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.92,
+      "duracion_s": 3.16,
+      "texto": "fin sale el mundo es un desierto radiactivo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.08,
+      "duracion_s": 3.17,
+      "texto": "Su única pista el secuestrador Kellogg un",
+      "set": null,
+      "personajes": [
+        "kellogg"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 30.25,
+      "duracion_s": 2.57,
+      "texto": "mercenario que trabaja para el Instituto",
+      "set": "instituto",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.82,
+      "duracion_s": 2.31,
+      "texto": "El Instituto es una organización secreta",
+      "set": "instituto",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.12,
+      "duracion_s": 3.61,
+      "texto": "bajo tierra que fabrica robots idénticos a los humanos",
+      "set": "instituto",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 38.74,
+      "duracion_s": 3.31,
+      "texto": "Encuentra la forma de entrar buscando a su bebé",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 42.05,
+      "duracion_s": 2.4,
+      "texto": "Y descubre la verdad no estuvo dormido",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.44,
+      "duracion_s": 3.44,
+      "texto": "unos meses Pasaron sesenta años",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.89,
+      "duracion_s": 2.23,
+      "texto": "Shaun es ahora un anciano",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.11,
+      "duracion_s": 2.41,
+      "texto": "Y es el director del Instituto",
+      "set": "instituto",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 52.52,
+      "duracion_s": 2.49,
+      "texto": "Lo raptaron por su ADN para crear a",
+      "set": "instituto",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 55.01,
+      "duracion_s": 4.18,
+      "texto": "los robots Y a su padre lo dejaron dormir a propósito",
+      "set": "instituto",
+      "personajes": [
+        "padre"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 59.19,
+      "duracion_s": 2.26,
+      "texto": "Shaun se está muriendo y le pide que",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 61.45,
+      "duracion_s": 3.66,
+      "texto": "sea el nuevo líder Tú habrías aceptado",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

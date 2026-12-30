@@ -1,0 +1,244 @@
+{
+  "proyecto": "god_of_war_2018_la_historia_de_atreus",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/god_of_war_2018_la_historia_de_atreus",
+  "hojas": [
+    "atreus",
+    "baldur",
+    "faye",
+    "kratos"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.31,
+      "texto": "El hijo de Kratos era en realidad un dios que todos conocemos",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.31,
+      "duracion_s": 2.6,
+      "texto": "Años después de destruir el Olimpo Kratos",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.91,
+      "duracion_s": 2.44,
+      "texto": "vive escondido en los bosques nórdicos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.35,
+      "duracion_s": 2.35,
+      "texto": "Ha formado una nueva familia pero su",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.71,
+      "duracion_s": 2.54,
+      "texto": "mujer Faye acaba de morir",
+      "set": null,
+      "personajes": [
+        "faye"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.25,
+      "duracion_s": 2.99,
+      "texto": "Su último deseo que esparzan sus cenizas desde el",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.24,
+      "duracion_s": 2.49,
+      "texto": "pico más alto de todos los reinos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 19.73,
+      "duracion_s": 2.69,
+      "texto": "Kratos emprende el viaje con su hijo Atreus",
+      "set": null,
+      "personajes": [
+        "atreus"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 22.42,
+      "duracion_s": 2.22,
+      "texto": "un niño al que apenas conoce",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 24.64,
+      "duracion_s": 2.39,
+      "texto": "Kratos le esconde un secreto que él es",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 27.02,
+      "duracion_s": 2.75,
+      "texto": "un dios y que el niño también lo es",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 29.77,
+      "duracion_s": 2.47,
+      "texto": "Por el camino los persigue un desconocido que no",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 32.24,
+      "duracion_s": 2.72,
+      "texto": "siente dolor Baldur hijo de Odín",
+      "set": null,
+      "personajes": [
+        "baldur"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 34.95,
+      "duracion_s": 4.2,
+      "texto": "Atreus se entera de que es medio dios y se vuelve arrogante y cruel",
+      "set": null,
+      "personajes": [
+        "atreus"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 39.16,
+      "duracion_s": 3.8,
+      "texto": "Kratos lo frena y le enseña a ser mejor de lo que él fue",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 42.95,
+      "duracion_s": 2.97,
+      "texto": "Llegan al pico de la tierra de los gigantes",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 45.92,
+      "duracion_s": 1.97,
+      "texto": "Y descubren la verdad",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 47.89,
+      "duracion_s": 2.39,
+      "texto": "Faye era una gigante y el nombre que",
+      "set": null,
+      "personajes": [
+        "faye"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 50.27,
+      "duracion_s": 2.73,
+      "texto": "ella quería para Atreus era otro Loki",
+      "set": null,
+      "personajes": [
+        "atreus"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 53.0,
+      "duracion_s": 2.42,
+      "texto": "El dios del engaño de la mitología nórdica",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 55.42,
+      "duracion_s": 3.88,
+      "texto": "es el hijo de Kratos Tú lo habías adivinado",
+      "set": null,
+      "personajes": [
+        "kratos"
+      ],
+      "hecho": false
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "proyecto": "the_witcher_3_la_historia_de_geralt_y_ciri",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/the_witcher_3_la_historia_de_geralt_y_ciri",
+  "hojas": [
+    "cazador",
+    "ciri",
+    "geralt"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.22,
+      "texto": "Geralt recorrió un continente en guerra para encontrar a su hija adoptiva",
+      "set": null,
+      "personajes": [
+        "geralt"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.22,
+      "duracion_s": 3.18,
+      "texto": "Geralt de Rivia es un brujo un cazador de monstruos con",
+      "set": null,
+      "personajes": [
+        "cazador"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.4,
+      "duracion_s": 2.98,
+      "texto": "mutaciones ojos de gato y dos espadas",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.38,
+      "duracion_s": 4.35,
+      "texto": "Hace años crió a Ciri una niña con un poder antiguo en la sangre",
+      "set": null,
+      "personajes": [
+        "ciri"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 14.73,
+      "duracion_s": 3.42,
+      "texto": "Ahora Ciri ha vuelto pero huye la persigue la Cacería",
+      "set": null,
+      "personajes": [
+        "ciri"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 18.15,
+      "duracion_s": 3.33,
+      "texto": "Salvaje un ejército de espectros de otro mundo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 21.48,
+      "duracion_s": 3.33,
+      "texto": "La quieren por su poder puede viajar entre mundos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 24.81,
+      "duracion_s": 2.89,
+      "texto": "Geralt sigue su rastro por pantanos ciudades e",
+      "set": null,
+      "personajes": [
+        "geralt"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 27.69,
+      "duracion_s": 2.71,
+      "texto": "islas siempre un paso por detrás",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 30.41,
+      "duracion_s": 4.35,
+      "texto": "La encuentra dormida bajo una maldición en una isla y la despierta",
+      "set": "isla",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 34.76,
+      "duracion_s": 3.88,
+      "texto": "Juntos se enfrentan a la Cacería en la fortaleza donde se criaron",
+      "set": "isla",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 38.64,
+      "duracion_s": 3.02,
+      "texto": "Pero no basta se acerca la Escarcha Blanca una",
+      "set": "escarcha",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 41.66,
+      "duracion_s": 2.74,
+      "texto": "catástrofe que destruirá todos los mundos",
+      "set": "escarcha",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 44.4,
+      "duracion_s": 3.4,
+      "texto": "Y solo Ciri puede detenerla entrando en ella",
+      "set": "escarcha",
+      "personajes": [
+        "ciri"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 47.8,
+      "duracion_s": 3.45,
+      "texto": "Geralt tiene que dejarla ir como cualquier padre",
+      "set": null,
+      "personajes": [
+        "geralt"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 51.25,
+      "duracion_s": 3.34,
+      "texto": "Ciri entra en la Escarcha y la detiene Y",
+      "set": "escarcha",
+      "personajes": [
+        "ciri"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 54.59,
+      "duracion_s": 2.81,
+      "texto": "si Geralt confió en ella vuelve y se convierte en",
+      "set": "escarcha",
+      "personajes": [
+        "geralt"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 57.4,
+      "duracion_s": 3.25,
+      "texto": "bruja Tú la habrías dejado ir",
+      "set": "escarcha",
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}
