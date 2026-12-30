@@ -3,7 +3,7 @@
   "guion": [
     {
       "id": "B001",
-      "texto": "Booker DeWitt pasó todo el juego persiguiendo al villano, sin saber que el villano era él.",
+      "texto": "Booker DeWitt persiguió al villano todo el juego, sin saber que el villano era él.",
       "abre_seccion": true
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "id": "B006",
-      "texto": "Huyen juntos, perseguidos por un pájaro mecánico gigante, el guardián de Elizabeth.",
+      "texto": "Huyen juntos, perseguidos por un pájaro mecánico gigante.",
       "abre_seccion": false
     },
     {
       "id": "B007",
-      "texto": "Por el camino, Booker se fija en que a Elizabeth le falta la punta de un dedo, desde que era bebé.",
+      "texto": "Booker se fija en que a Elizabeth le falta la punta de un dedo.",
       "abre_seccion": false
     },
     {
       "id": "B008",
-      "texto": "Y entonces lo recuerda: hace veinte años, por una deuda, Booker entregó a su propia hija, Anna, a un desconocido.",
+      "texto": "Y entonces lo recuerda: hace veinte años, por una deuda, Booker entregó a su hija, Anna, a un desconocido.",
       "abre_seccion": false
     },
     {

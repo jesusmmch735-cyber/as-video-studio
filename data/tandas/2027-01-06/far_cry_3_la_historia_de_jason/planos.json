@@ -1,0 +1,228 @@
+{
+  "proyecto": "far_cry_3_la_historia_de_jason",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/far_cry_3_la_historia_de_jason",
+  "hojas": [
+    "amigos",
+    "citra",
+    "grant",
+    "hoyt",
+    "jason",
+    "vaas"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 2.58,
+      "texto": "Jason Brody fue a unas vacaciones de lujo y",
+      "set": null,
+      "personajes": [
+        "jason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 2.58,
+      "duracion_s": 2.44,
+      "texto": "la isla lo convirtió en otra persona",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 5.02,
+      "duracion_s": 4.19,
+      "texto": "Jason y sus amigos saltan en paracaídas sobre una isla tropical",
+      "set": null,
+      "personajes": [
+        "amigos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 9.22,
+      "duracion_s": 2.51,
+      "texto": "Pero los secuestran unos piratas liderados",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.73,
+      "duracion_s": 2.39,
+      "texto": "por Vaas un loco impredecible",
+      "set": null,
+      "personajes": [
+        "vaas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 14.11,
+      "duracion_s": 3.22,
+      "texto": "Vaas pide rescate por ellos o los venderá",
+      "set": null,
+      "personajes": [
+        "vaas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.33,
+      "duracion_s": 3.61,
+      "texto": "Jason escapa pero su hermano Grant no lo consigue",
+      "set": null,
+      "personajes": [
+        "grant"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.94,
+      "duracion_s": 2.48,
+      "texto": "Lo rescata una tribu local que le tatúa",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.42,
+      "duracion_s": 2.22,
+      "texto": "la piel y lo entrena como guerrero",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 25.64,
+      "duracion_s": 3.1,
+      "texto": "Uno a uno Jason libera a sus amigos",
+      "set": null,
+      "personajes": [
+        "amigos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 28.74,
+      "duracion_s": 3.41,
+      "texto": "Vaas le habla de la locura hacer lo mismo una y otra vez",
+      "set": null,
+      "personajes": [
+        "vaas"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.15,
+      "duracion_s": 2.48,
+      "texto": "esperando un resultado distinto",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.62,
+      "duracion_s": 2.47,
+      "texto": "Y cada vez que Jason se acerca la isla",
+      "set": null,
+      "personajes": [
+        "jason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 37.09,
+      "duracion_s": 3.36,
+      "texto": "lo cambia ya no siente miedo disfruta luchando",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 40.45,
+      "duracion_s": 3.81,
+      "texto": "Jason derrota a Vaas y después a su jefe Hoyt",
+      "set": null,
+      "personajes": [
+        "hoyt"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.26,
+      "duracion_s": 3.5,
+      "texto": "Al final la líder de la tribu Citra le pide que",
+      "set": null,
+      "personajes": [
+        "citra"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.76,
+      "duracion_s": 3.23,
+      "texto": "se quede con ella y que deje atrás a sus amigos",
+      "set": null,
+      "personajes": [
+        "amigos"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.99,
+      "duracion_s": 3.57,
+      "texto": "Jason tiene que elegir volver a su vida normal o quedarse",
+      "set": null,
+      "personajes": [
+        "jason"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 54.56,
+      "duracion_s": 3.86,
+      "texto": "en la isla para siempre Tú qué habrías elegido",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}
