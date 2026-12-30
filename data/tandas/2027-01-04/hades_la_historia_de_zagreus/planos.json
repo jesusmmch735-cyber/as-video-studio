@@ -1,0 +1,228 @@
+{
+  "proyecto": "hades_la_historia_de_zagreus",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/hades_la_historia_de_zagreus",
+  "hojas": [
+    "hades",
+    "nix",
+    "persefone",
+    "zagreus"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.39,
+      "texto": "El hijo del dios de la muerte intentó escapar del infierno cientos de veces",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.39,
+      "duracion_s": 3.97,
+      "texto": "Zagreus es el hijo de Hades el rey del inframundo griego",
+      "set": null,
+      "personajes": [
+        "hades"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 8.35,
+      "duracion_s": 2.47,
+      "texto": "Un día descubre un secreto la mujer que lo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.82,
+      "duracion_s": 2.48,
+      "texto": "crió Nix no es su madre",
+      "set": null,
+      "personajes": [
+        "nix"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.29,
+      "duracion_s": 3.25,
+      "texto": "Su verdadera madre es Perséfone y nadie le dice dónde",
+      "set": null,
+      "personajes": [
+        "persefone"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.55,
+      "duracion_s": 3.02,
+      "texto": "está Su padre lo ha prohibido",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.57,
+      "duracion_s": 3.9,
+      "texto": "Así que Zagreus decide escapar del inframundo para encontrarla",
+      "set": null,
+      "personajes": [
+        "zagreus"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 23.47,
+      "duracion_s": 3.49,
+      "texto": "Le ayudan sus parientes del Olimpo con regalos de poder",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 26.95,
+      "duracion_s": 2.49,
+      "texto": "Pero cada vez que cae vuelve a aparecer en",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 29.44,
+      "duracion_s": 3.07,
+      "texto": "casa de su padre empapado en el río Estigia",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 32.51,
+      "duracion_s": 2.67,
+      "texto": "Lo intenta una y otra vez Y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 35.18,
+      "duracion_s": 2.39,
+      "texto": "cada vez llega un poco más lejos",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 37.57,
+      "duracion_s": 2.31,
+      "texto": "Hasta que vence a su padre en la salida y",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 39.88,
+      "duracion_s": 3.67,
+      "texto": "llega a la superficie Y encuentra a Perséfone",
+      "set": "superficie",
+      "personajes": [
+        "persefone"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 43.55,
+      "duracion_s": 2.72,
+      "texto": "Pero no puede quedarse nacido en el inframundo",
+      "set": "superficie",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 46.26,
+      "duracion_s": 2.24,
+      "texto": "en el mundo de arriba se apaga",
+      "set": "superficie",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 48.5,
+      "duracion_s": 3.09,
+      "texto": "Perséfone se fue porque Zagreus nació sin vida",
+      "set": null,
+      "personajes": [
+        "persefone"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 51.59,
+      "duracion_s": 2.24,
+      "texto": "Nix lo revivió en secreto",
+      "set": null,
+      "personajes": [
+        "nix"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.83,
+      "duracion_s": 3.23,
+      "texto": "Al final Perséfone vuelve a casa y la familia se",
+      "set": null,
+      "personajes": [
+        "persefone"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 57.06,
+      "duracion_s": 3.71,
+      "texto": "reconcilia Tú habrías intentado escapar",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

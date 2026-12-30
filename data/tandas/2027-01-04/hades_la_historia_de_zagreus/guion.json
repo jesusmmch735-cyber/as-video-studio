@@ -1,0 +1,70 @@
+{
+  "titulo": "Hades: la historia de Zagreus",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "El hijo del dios de la muerte intentó escapar del infierno cientos de veces.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Zagreus es el hijo de Hades, el rey del inframundo griego.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Un día descubre un secreto: la mujer que lo crió, Nix, no es su madre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Su verdadera madre es Perséfone, y nadie le dice dónde está. Su padre lo ha prohibido.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Así que Zagreus decide escapar del inframundo para encontrarla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Le ayudan sus parientes del Olimpo con regalos de poder.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Pero cada vez que cae, vuelve a aparecer en casa de su padre, empapado en el río Estigia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Lo intenta una y otra vez. Y cada vez llega un poco más lejos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Hasta que vence a su padre en la salida, y llega a la superficie. Y encuentra a Perséfone.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Pero no puede quedarse: nacido en el inframundo, en el mundo de arriba se apaga.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Perséfone se fue porque Zagreus nació sin vida. Nix lo revivió en secreto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Al final, Perséfone vuelve a casa, y la familia se reconcilia.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías intentado escapar?",
+      "abre_seccion": false
+    }
+  ]
+}

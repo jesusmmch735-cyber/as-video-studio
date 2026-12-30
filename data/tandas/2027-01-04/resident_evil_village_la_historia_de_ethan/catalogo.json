@@ -1,0 +1,54 @@
+{
+  "reparto": {
+    "ethan": {
+      "nombre": "Ethan Winters",
+      "descripcion": "Ethan Winters, hombre de 35 años, pelo corto castaño, chaqueta marrón, cara casi siempre en sombra o de espaldas, mano vendada"
+    },
+    "mia": {
+      "nombre": "Mia",
+      "descripcion": "Mia, esposa de Ethan, pelo castaño a media melena"
+    },
+    "rose": {
+      "nombre": "Rose",
+      "descripcion": "Rose, bebé; de adolescente al final, pelo castaño y mirada decidida"
+    },
+    "miranda": {
+      "nombre": "Madre Miranda",
+      "descripcion": "Madre Miranda, mujer alta con máscara de pájaro negra, túnica negra con plumas, alas de moho"
+    },
+    "dimitrescu": {
+      "nombre": "Lady Dimitrescu",
+      "descripcion": "Lady Dimitrescu, vampira altísima con sombrero de ala ancha y vestido blanco"
+    },
+    "chris": {
+      "nombre": "Chris Redfield",
+      "descripcion": "Chris Redfield, hombre fornido con chaleco táctico, líder del comando"
+    }
+  },
+  "sets": {
+    "casa": {
+      "nombre": "casa",
+      "descripcion": "casa acogedora con cuna, de noche"
+    },
+    "aldea": {
+      "nombre": "aldea",
+      "descripcion": "aldea nevada de Europa del Este con cuervos"
+    },
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "castillo gótico con lámparas de araña"
+    },
+    "granja": {
+      "nombre": "granja",
+      "descripcion": "granja de Luisiana en el recuerdo, oscura y húmeda"
+    },
+    "moho": {
+      "nombre": "moho",
+      "descripcion": "cueva cubierta de moho negro"
+    },
+    "final": {
+      "nombre": "final",
+      "descripcion": "aldea al amanecer con un gran estallido de luz"
+    }
+  }
+}

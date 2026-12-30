@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "zagreus": {
+      "nombre": "Zagreus",
+      "descripcion": "Zagreus, joven de piel morena, pelo negro, corona de laurel, un ojo rojo y otro verde, pies en llamas, toga roja con capa, espada"
+    },
+    "hades": {
+      "nombre": "Hades",
+      "descripcion": "Hades, dios enorme de piel pálida grisácea, barba negra, corona en llamas, túnica roja oscura"
+    },
+    "persefone": {
+      "nombre": "Perséfone",
+      "descripcion": "Perséfone, diosa de piel clara, pelo castaño con flores, vestido verde"
+    },
+    "nix": {
+      "nombre": "Nix",
+      "descripcion": "Nix, diosa de la noche, figura alta de piel morada oscura y cuernos de luna, serena"
+    },
+    "olimpicos": {
+      "nombre": "Zeus (barba blanca con rayos)",
+      "descripcion": "Zeus (barba blanca con rayos), Atenea (casco dorado), Poseidón (tridente y barba azul), en nubes"
+    }
+  },
+  "sets": {
+    "casa_hades": {
+      "nombre": "casa_hades",
+      "descripcion": "salón de la casa de Hades con columnas y el río Estigia rojo"
+    },
+    "tartaro": {
+      "nombre": "tartaro",
+      "descripcion": "Tártaro, laberinto de piedra con fuego"
+    },
+    "asfodelo": {
+      "nombre": "asfodelo",
+      "descripcion": "Asfódelo, ríos de lava"
+    },
+    "eliseo": {
+      "nombre": "eliseo",
+      "descripcion": "Elíseo, campos verdes con columnas"
+    },
+    "superficie": {
+      "nombre": "superficie",
+      "descripcion": "superficie con nieve, flores y un amanecer"
+    },
+    "jardin": {
+      "nombre": "jardin",
+      "descripcion": "jardín de Perséfone en la superficie"
+    }
+  }
+}

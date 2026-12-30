@@ -1,0 +1,241 @@
+{
+  "proyecto": "sekiro_la_historia_del_lobo",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/sekiro_la_historia_del_lobo",
+  "hojas": [
+    "buho",
+    "escultor",
+    "genichiro",
+    "kuro",
+    "lobo"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.22,
+      "texto": "Un ninja juró proteger a un niño inmortal y el niño quería morir",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.22,
+      "duracion_s": 3.43,
+      "texto": "Japón era Sengoku El Lobo es un shinobi",
+      "set": null,
+      "personajes": [
+        "lobo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.65,
+      "duracion_s": 3.24,
+      "texto": "criado para obedecer a su padre adoptivo el Búho",
+      "set": null,
+      "personajes": [
+        "buho"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.89,
+      "duracion_s": 3.16,
+      "texto": "Su misión proteger a Kuro el Heredero Divino",
+      "set": null,
+      "personajes": [
+        "kuro"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 14.04,
+      "duracion_s": 2.96,
+      "texto": "un niño con una sangre que no deja morir",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 17.0,
+      "duracion_s": 3.93,
+      "texto": "El clan Ashina secuestra a Kuro para usar ese poder en su guerra",
+      "set": null,
+      "personajes": [
+        "kuro"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 20.93,
+      "duracion_s": 3.12,
+      "texto": "El Lobo intenta rescatarlo Un samurái",
+      "set": null,
+      "personajes": [
+        "lobo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 24.06,
+      "duracion_s": 3.58,
+      "texto": "Genichiro le corta el brazo y lo deja por muerto",
+      "set": null,
+      "personajes": [
+        "genichiro"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 27.64,
+      "duracion_s": 2.99,
+      "texto": "Pero la sangre de Kuro lo resucita y un escultor le",
+      "set": null,
+      "personajes": [
+        "escultor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 30.62,
+      "duracion_s": 2.57,
+      "texto": "da un brazo prostético lleno de armas",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 33.19,
+      "duracion_s": 2.55,
+      "texto": "El Lobo libera a Kuro Y el",
+      "set": null,
+      "personajes": [
+        "kuro"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 35.74,
+      "duracion_s": 3.09,
+      "texto": "niño le pide algo inesperado quiere romper la herencia del",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 38.83,
+      "duracion_s": 3.43,
+      "texto": "Dragón Ese poder solo trae guerras",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 42.26,
+      "duracion_s": 2.58,
+      "texto": "Para romperlo el Lobo reúne los objetos",
+      "set": null,
+      "personajes": [
+        "lobo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 44.84,
+      "duracion_s": 2.53,
+      "texto": "de un ritual mientras el clan Ashina cae",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 47.38,
+      "duracion_s": 3.34,
+      "texto": "El Búho su padre adoptivo lo traiciona para quedarse",
+      "set": null,
+      "personajes": [
+        "buho"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 50.72,
+      "duracion_s": 2.74,
+      "texto": "el poder El Lobo lo vence",
+      "set": null,
+      "personajes": [
+        "lobo"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 53.45,
+      "duracion_s": 4.0,
+      "texto": "Al final el ritual exige un precio que Kuro muera",
+      "set": null,
+      "personajes": [
+        "kuro"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 57.45,
+      "duracion_s": 3.94,
+      "texto": "El Lobo cumple su deseo y se convierte en escultor como el hombre que",
+      "set": null,
+      "personajes": [
+        "escultor"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 61.4,
+      "duracion_s": 4.05,
+      "texto": "le dio el brazo Tú habrías cumplido el deseo de Kuro",
+      "set": null,
+      "personajes": [
+        "kuro"
+      ],
+      "hecho": false
+    }
+  ]
+}

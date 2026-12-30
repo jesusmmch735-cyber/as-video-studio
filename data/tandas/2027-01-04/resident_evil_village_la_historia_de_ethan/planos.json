@@ -1,0 +1,239 @@
+{
+  "proyecto": "resident_evil_village_la_historia_de_ethan",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/resident_evil_village_la_historia_de_ethan",
+  "hojas": [
+    "ethan",
+    "mia",
+    "miranda",
+    "rose"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.08,
+      "texto": "Ethan Winters llevaba muerto desde el primer juego y no lo sabía",
+      "set": null,
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.08,
+      "duracion_s": 2.35,
+      "texto": "Tres años atrás Ethan rescató a su",
+      "set": null,
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.43,
+      "duracion_s": 3.65,
+      "texto": "esposa Mia de una familia infectada en una granja de Luisiana",
+      "set": "granja",
+      "personajes": [
+        "mia"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.08,
+      "duracion_s": 3.81,
+      "texto": "Ahora viven en Europa con su bebé Rose Hasta que",
+      "set": "granja",
+      "personajes": [
+        "rose"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.89,
+      "duracion_s": 2.48,
+      "texto": "un comando irrumpe y se lleva a la niña",
+      "set": "granja",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.36,
+      "duracion_s": 3.35,
+      "texto": "Ethan despierta en una aldea nevada dominada por cuatro señores",
+      "set": "aldea",
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.72,
+      "duracion_s": 3.33,
+      "texto": "monstruosos y una sacerdotisa Madre Miranda",
+      "set": "aldea",
+      "personajes": [
+        "miranda"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 23.05,
+      "duracion_s": 4.0,
+      "texto": "Cada señor guarda un trozo de Rose encerrada en frascos",
+      "set": "aldea",
+      "personajes": [
+        "rose"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 27.05,
+      "duracion_s": 2.27,
+      "texto": "Ethan atraviesa un castillo de vampiras",
+      "set": "castillo",
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 29.32,
+      "duracion_s": 2.65,
+      "texto": "una casa de muñecas y una fábrica",
+      "set": "casa",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 31.97,
+      "duracion_s": 2.09,
+      "texto": "Le cortan una mano y se la vuelve a",
+      "set": "casa",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 34.06,
+      "duracion_s": 2.81,
+      "texto": "coser Nadie aguanta tanto",
+      "set": "casa",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 36.86,
+      "duracion_s": 3.74,
+      "texto": "Entonces se lo explican en la granja de hace tres años Ethan",
+      "set": "granja",
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 40.6,
+      "duracion_s": 3.53,
+      "texto": "murió El moho de aquella familia lo revivió",
+      "set": "moho",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 44.14,
+      "duracion_s": 4.45,
+      "texto": "Ethan es desde entonces un cuerpo de moho que se cree humano",
+      "set": "moho",
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 48.59,
+      "duracion_s": 3.31,
+      "texto": "Y Miranda quiere a Rose porque nació con ese poder",
+      "set": "moho",
+      "personajes": [
+        "miranda",
+        "rose"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 51.9,
+      "duracion_s": 2.92,
+      "texto": "Ethan vence a Miranda recupera a su hija y",
+      "set": null,
+      "personajes": [
+        "ethan"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 54.82,
+      "duracion_s": 2.4,
+      "texto": "se queda atrás para destruir el lugar",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 57.22,
+      "duracion_s": 2.48,
+      "texto": "Muere salvándola y Rose crece sabiendo",
+      "set": null,
+      "personajes": [
+        "rose"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 59.69,
+      "duracion_s": 3.62,
+      "texto": "quién fue su padre Tú te habías dado cuenta",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    }
+  ]
+}

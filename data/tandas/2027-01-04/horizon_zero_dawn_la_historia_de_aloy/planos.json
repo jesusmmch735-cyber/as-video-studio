@@ -1,0 +1,237 @@
+{
+  "proyecto": "horizon_zero_dawn_la_historia_de_aloy",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/horizon_zero_dawn_la_historia_de_aloy",
+  "hojas": [
+    "aloy",
+    "rost",
+    "sobeck"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 4.26,
+      "texto": "Aloy no tenía madre porque era el clon de la mujer que salvó el mundo",
+      "set": null,
+      "personajes": [
+        "aloy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 4.26,
+      "duracion_s": 3.73,
+      "texto": "En el futuro la Tierra está llena de máquinas con forma de animales",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 7.99,
+      "duracion_s": 2.34,
+      "texto": "y los humanos viven en tribus",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 10.33,
+      "duracion_s": 2.84,
+      "texto": "Aloy es una niña sin madre expulsada de su",
+      "set": null,
+      "personajes": [
+        "aloy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 13.17,
+      "duracion_s": 3.43,
+      "texto": "tribu La cría un marginado Rost",
+      "set": null,
+      "personajes": [
+        "rost"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 16.6,
+      "duracion_s": 2.66,
+      "texto": "De niña encuentra en unas ruinas un dispositivo que",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 19.26,
+      "duracion_s": 2.47,
+      "texto": "le deja ver la tecnología del pasado",
+      "set": "pasado",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 21.73,
+      "duracion_s": 2.84,
+      "texto": "Crece gana una prueba de su tribu y quiere",
+      "set": "pasado",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 24.57,
+      "duracion_s": 2.43,
+      "texto": "una respuesta quién era su madre",
+      "set": "pasado",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 27.0,
+      "duracion_s": 2.47,
+      "texto": "Pero unos encapuchados atacan la ceremonia para",
+      "set": "ceremonia",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.47,
+      "duracion_s": 2.68,
+      "texto": "matarla y Rost muere protegiéndola",
+      "set": "ceremonia",
+      "personajes": [
+        "rost"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 32.15,
+      "duracion_s": 2.34,
+      "texto": "Aloy sigue la pista y descubre en las",
+      "set": "ceremonia",
+      "personajes": [
+        "aloy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 34.49,
+      "duracion_s": 2.33,
+      "texto": "ruinas cómo se acabó el mundo antiguo",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 36.82,
+      "duracion_s": 2.48,
+      "texto": "Unas máquinas militares se descontrolaron y lo",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 39.3,
+      "duracion_s": 3.93,
+      "texto": "devoraron todo La humanidad no tenía salvación",
+      "set": "ruinas",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 43.23,
+      "duracion_s": 4.08,
+      "texto": "Una científica Elisabet Sobeck creó un sistema para reiniciar la",
+      "set": null,
+      "personajes": [
+        "sobeck"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.31,
+      "duracion_s": 4.22,
+      "texto": "vida mil años después Y se sacrificó para protegerlo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 51.52,
+      "duracion_s": 2.47,
+      "texto": "Aloy encuentra el expediente de Sobeck y",
+      "set": null,
+      "personajes": [
+        "aloy"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.99,
+      "duracion_s": 2.61,
+      "texto": "ve su cara es idéntica a la suya",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 56.6,
+      "duracion_s": 4.26,
+      "texto": "El sistema la creó con su ADN para volver a salvar el mundo",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 60.86,
+      "duracion_s": 4.49,
+      "texto": "Y Aloy lo salva Tú habrías querido saber la verdad",
+      "set": null,
+      "personajes": [
+        "aloy"
+      ],
+      "hecho": false
+    }
+  ]
+}

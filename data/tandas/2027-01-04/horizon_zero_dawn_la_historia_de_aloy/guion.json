@@ -1,0 +1,70 @@
+{
+  "titulo": "Horizon Zero Dawn: la historia de Aloy",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Aloy no tenía madre, porque era el clon de la mujer que salvó el mundo.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "En el futuro, la Tierra está llena de máquinas con forma de animales, y los humanos viven en tribus.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Aloy es una niña sin madre, expulsada de su tribu. La cría un marginado, Rost.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "De niña encuentra en unas ruinas un dispositivo que le deja ver la tecnología del pasado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Crece, gana una prueba de su tribu, y quiere una respuesta: quién era su madre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Pero unos encapuchados atacan la ceremonia para matarla, y Rost muere protegiéndola.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Aloy sigue la pista, y descubre en las ruinas cómo se acabó el mundo antiguo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Unas máquinas militares se descontrolaron y lo devoraron todo. La humanidad no tenía salvación.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Una científica, Elisabet Sobeck, creó un sistema para reiniciar la vida mil años después.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Y se sacrificó para protegerlo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Aloy encuentra el expediente de Sobeck, y ve su cara: es idéntica a la suya.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "El sistema la creó con su ADN, para volver a salvar el mundo. Y Aloy lo salva.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías querido saber la verdad?",
+      "abre_seccion": false
+    }
+  ]
+}

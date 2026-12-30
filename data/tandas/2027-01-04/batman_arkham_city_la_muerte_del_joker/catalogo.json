@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "batman": {
+      "nombre": "Batman",
+      "descripcion": "Batman, traje gris oscuro con murciélago negro en el pecho, capa y máscara con orejas, mandíbula marcada"
+    },
+    "joker": {
+      "nombre": "Joker",
+      "descripcion": "Joker, piel blanca enfermiza con manchas, pelo verde, sonrisa enorme, camisa hawaiana o traje morado, ojeras"
+    },
+    "clayface": {
+      "nombre": "Clayface",
+      "descripcion": "Clayface, gigante de barro marrón que se transforma"
+    },
+    "ras": {
+      "nombre": "Ra's al Ghul",
+      "descripcion": "Ra's al Ghul, anciano de barba gris y entradas, túnica verde y capa"
+    },
+    "strange": {
+      "nombre": "Hugo Strange",
+      "descripcion": "Hugo Strange, calvo con barba y gafas redondas, traje oscuro"
+    }
+  },
+  "sets": {
+    "arkham_city": {
+      "nombre": "arkham_city",
+      "descripcion": "barrio amurallado de Gotham de noche con focos y nieve"
+    },
+    "hospital": {
+      "nombre": "hospital",
+      "descripcion": "hospital de Gotham con camas"
+    },
+    "pozo": {
+      "nombre": "pozo",
+      "descripcion": "cueva con el Pozo de Lázaro verde brillante"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre de Wonder con misiles"
+    },
+    "teatro": {
+      "nombre": "teatro",
+      "descripcion": "teatro Monarch con escenario y focos"
+    },
+    "salida": {
+      "nombre": "salida",
+      "descripcion": "puertas de Arkham City con policía y nieve"
+    }
+  }
+}

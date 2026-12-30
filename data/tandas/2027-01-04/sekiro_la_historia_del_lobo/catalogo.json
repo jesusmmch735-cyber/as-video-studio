@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "lobo": {
+      "nombre": "el Lobo (Sekiro)",
+      "descripcion": "el Lobo (Sekiro), shinobi con pelo largo recogido gris-castaño, bufanda roja hecha jirones, kimono gris y marrón, katana, brazo izquierdo prostético de madera y hierro"
+    },
+    "kuro": {
+      "nombre": "Kuro",
+      "descripcion": "Kuro, niño de 10 años, pelo negro recogido, kimono blanco y dorado, mirada triste y madura"
+    },
+    "genichiro": {
+      "nombre": "Genichiro Ashina",
+      "descripcion": "Genichiro Ashina, samurái con armadura negra, pelo recogido, arco y katana, rayos"
+    },
+    "buho": {
+      "nombre": "el Búho",
+      "descripcion": "el Búho, shinobi enorme y anciano, pelo blanco, capa de plumas, máscara"
+    },
+    "escultor": {
+      "nombre": "el Escultor",
+      "descripcion": "el Escultor, anciano con capucha, un solo brazo, tallando estatuas de Buda"
+    }
+  },
+  "sets": {
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "castillo de Ashina en la montaña con nubes"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "templo derruido con estatuas de Buda"
+    },
+    "bosque_bambu": {
+      "nombre": "bosque_bambu",
+      "descripcion": "bosque de bambú de noche con luna"
+    },
+    "campo_juncos": {
+      "nombre": "campo_juncos",
+      "descripcion": "campo de juncos dorados bajo la luna (duelo)"
+    },
+    "montana": {
+      "nombre": "montana",
+      "descripcion": "templo de montaña al amanecer"
+    }
+  }
+}

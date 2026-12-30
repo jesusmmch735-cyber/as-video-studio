@@ -1,0 +1,256 @@
+{
+  "proyecto": "batman_arkham_city_la_muerte_del_joker",
+  "carpeta_dibujos": "/Users/a735/Documents/as-video-studio/data/ilustraciones/batman_arkham_city_la_muerte_del_joker",
+  "hojas": [
+    "batman",
+    "clayface",
+    "joker",
+    "strange"
+  ],
+  "planos": [
+    {
+      "id": "S001",
+      "dibujo": "S001.png",
+      "t_in": 0.0,
+      "duracion_s": 3.72,
+      "texto": "La historia que terminó con Batman cargando el cuerpo del Joker",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S002",
+      "dibujo": "S002.png",
+      "t_in": 3.72,
+      "duracion_s": 2.47,
+      "texto": "Gotham ha encerrado a todos sus criminales en",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S003",
+      "dibujo": "S003.png",
+      "t_in": 6.18,
+      "duracion_s": 2.34,
+      "texto": "un barrio amurallado Arkham City",
+      "set": "arkham_city",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S004",
+      "dibujo": "S004.png",
+      "t_in": 8.52,
+      "duracion_s": 2.57,
+      "texto": "El Joker está ahí pero se muere el",
+      "set": "arkham_city",
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S005",
+      "dibujo": "S005.png",
+      "t_in": 11.09,
+      "duracion_s": 2.28,
+      "texto": "suero Titán lo envenena por dentro",
+      "set": "arkham_city",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S006",
+      "dibujo": "S006.png",
+      "t_in": 13.38,
+      "duracion_s": 4.35,
+      "texto": "Para obligar a Batman a buscarle una cura le infecta su propia sangre",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S007",
+      "dibujo": "S007.png",
+      "t_in": 17.73,
+      "duracion_s": 3.24,
+      "texto": "Y la infecta también en hospitales de toda Gotham",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S008",
+      "dibujo": "S008.png",
+      "t_in": 20.97,
+      "duracion_s": 2.48,
+      "texto": "La única pista Ra's al Ghul",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S009",
+      "dibujo": "S009.png",
+      "t_in": 23.44,
+      "duracion_s": 3.25,
+      "texto": "que lleva siglos vivo gracias al Pozo de Lázaro",
+      "set": "pozo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S010",
+      "dibujo": "S010.png",
+      "t_in": 26.69,
+      "duracion_s": 2.57,
+      "texto": "Batman fabrica una cura con su sangre se",
+      "set": "pozo",
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S011",
+      "dibujo": "S011.png",
+      "t_in": 29.26,
+      "duracion_s": 2.28,
+      "texto": "bebe una dosis y guarda la última",
+      "set": "pozo",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S012",
+      "dibujo": "S012.png",
+      "t_in": 31.55,
+      "duracion_s": 4.32,
+      "texto": "Mientras el director de la prisión Hugo Strange intenta arrasar a",
+      "set": null,
+      "personajes": [
+        "strange"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S013",
+      "dibujo": "S013.png",
+      "t_in": 35.86,
+      "duracion_s": 3.64,
+      "texto": "los presos con misiles Batman lo detiene",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S014",
+      "dibujo": "S014.png",
+      "t_in": 39.5,
+      "duracion_s": 2.47,
+      "texto": "Llega al teatro donde se esconde el Joker y",
+      "set": "teatro",
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S015",
+      "dibujo": "S015.png",
+      "t_in": 41.97,
+      "duracion_s": 2.91,
+      "texto": "descubre el engaño había dos Jokers",
+      "set": "teatro",
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S016",
+      "dibujo": "S016.png",
+      "t_in": 44.88,
+      "duracion_s": 2.44,
+      "texto": "Uno era Clayface un villano que cambia",
+      "set": "teatro",
+      "personajes": [
+        "clayface"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S017",
+      "dibujo": "S017.png",
+      "t_in": 47.32,
+      "duracion_s": 3.55,
+      "texto": "de forma haciéndose pasar por él para que pareciera sano",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S018",
+      "dibujo": "S018.png",
+      "t_in": 50.86,
+      "duracion_s": 2.51,
+      "texto": "Batman vence a Clayface pero el Joker",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S019",
+      "dibujo": "S019.png",
+      "t_in": 53.38,
+      "duracion_s": 2.15,
+      "texto": "le apuñala y la cura se rompe",
+      "set": null,
+      "personajes": [],
+      "hecho": false
+    },
+    {
+      "id": "S020",
+      "dibujo": "S020.png",
+      "t_in": 55.52,
+      "duracion_s": 2.62,
+      "texto": "Sin la cura el Joker muere en sus brazos",
+      "set": null,
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S021",
+      "dibujo": "S021.png",
+      "t_in": 58.15,
+      "duracion_s": 3.41,
+      "texto": "riéndose Y Batman sale cargando su cuerpo",
+      "set": null,
+      "personajes": [
+        "batman"
+      ],
+      "hecho": false
+    },
+    {
+      "id": "S022",
+      "dibujo": "S022.png",
+      "t_in": 61.56,
+      "duracion_s": 3.77,
+      "texto": "en silencio Tú habrías salvado al Joker",
+      "set": null,
+      "personajes": [
+        "joker"
+      ],
+      "hecho": false
+    }
+  ]
+}

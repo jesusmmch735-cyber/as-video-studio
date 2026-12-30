@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "aloy": {
+      "nombre": "Aloy",
+      "descripcion": "Aloy, chica pelirroja con trenzas largas y cuentas, pecas, ropa tribal de cuero y pieles, arco, un pequeño dispositivo triangular en la sien"
+    },
+    "rost": {
+      "nombre": "Rost",
+      "descripcion": "Rost, hombre corpulento de barba trenzada, pintura de guerra, ropa de pieles"
+    },
+    "sobeck": {
+      "nombre": "Elisabet Sobeck",
+      "descripcion": "Elisabet Sobeck, científica pelirroja idéntica a Aloy pero adulta, bata de laboratorio de 2060, sonrisa serena"
+    },
+    "maquina": {
+      "nombre": "máquinas con forma de animales: un Atronador tipo dinosaurio",
+      "descripcion": "máquinas con forma de animales: un Atronador tipo dinosaurio, un Cuellilargo como jirafa, herbívoros tipo ciervo de metal con luces azules"
+    },
+    "encapuchado": {
+      "nombre": "encapuchados con armadura roja y ojos rojos",
+      "descripcion": "encapuchados con armadura roja y ojos rojos"
+    }
+  },
+  "sets": {
+    "valle": {
+      "nombre": "valle",
+      "descripcion": "valle verde con montañas nevadas y máquinas pastando"
+    },
+    "ruinas": {
+      "nombre": "ruinas",
+      "descripcion": "ruinas de búnker antiguo con hologramas"
+    },
+    "ceremonia": {
+      "nombre": "ceremonia",
+      "descripcion": "explanada tribal con banderas"
+    },
+    "pasado": {
+      "nombre": "pasado",
+      "descripcion": "ciudad de 2060 devorada por máquinas militares, cielo rojo"
+    },
+    "laboratorio": {
+      "nombre": "laboratorio",
+      "descripcion": "laboratorio con hologramas y el expediente"
+    }
+  }
+}
