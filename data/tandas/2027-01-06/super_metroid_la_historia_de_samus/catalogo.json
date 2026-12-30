@@ -1,0 +1,46 @@
+{
+  "reparto": {
+    "samus": {
+      "nombre": "Samus Aran",
+      "descripcion": "Samus Aran, armadura naranja y roja muy voluminosa con hombreras redondas, casco con visor verde, cañón en el brazo derecho; sin casco: mujer de pelo rubio en coleta"
+    },
+    "metroide": {
+      "nombre": "Metroide bebé: medusa flotante translúcida verde con núcleos rojos y colmillos pequeños",
+      "descripcion": "Metroide bebé: medusa flotante translúcida verde con núcleos rojos y colmillos pequeños, adorable; de adulto, enorme"
+    },
+    "ridley": {
+      "nombre": "Ridley",
+      "descripcion": "Ridley, dragón espacial morado con alas, cola larga y ojos amarillos"
+    },
+    "cerebro": {
+      "nombre": "Cerebro Madre",
+      "descripcion": "Cerebro Madre, cerebro gigante con un ojo, en un tanque, que se levanta sobre un cuerpo mecánico"
+    },
+    "cientificos": {
+      "nombre": "científicos de bata en la estación espacial",
+      "descripcion": "científicos de bata en la estación espacial"
+    }
+  },
+  "sets": {
+    "sr388": {
+      "nombre": "sr388",
+      "descripcion": "planeta de cuevas con huevos de Metroide"
+    },
+    "estacion": {
+      "nombre": "estacion",
+      "descripcion": "estación científica espacial con alarma"
+    },
+    "zebes": {
+      "nombre": "zebes",
+      "descripcion": "planeta Zebes con cuevas y lava"
+    },
+    "guarida": {
+      "nombre": "guarida",
+      "descripcion": "guarida de los Piratas con tubos verdes"
+    },
+    "nave": {
+      "nombre": "nave",
+      "descripcion": "nave de Samus escapando de una explosión planetaria"
+    }
+  }
+}

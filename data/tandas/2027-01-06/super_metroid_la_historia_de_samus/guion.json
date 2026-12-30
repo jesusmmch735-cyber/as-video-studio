@@ -1,0 +1,70 @@
+{
+  "titulo": "Super Metroid: Samus y el bebé Metroide",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Samus Aran salvó a un bebé alienígena, y ese bebé, al final, la salvó a ella.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Samus es una cazarrecompensas con una armadura poderosa.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "En una misión, acaba con una especie peligrosa: los Metroides, criaturas que absorben energía.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero de un huevo nace un último Metroide, y la confunde con su madre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Samus no es capaz de acabar con él, y lo lleva a una estación científica para estudiarlo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Al poco de irse, recibe una llamada de socorro: la estación ha sido atacada.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Ridley, un dragón espacial de los Piratas, ha robado al bebé.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Samus lo persigue hasta el planeta Zebes, y desciende a la guarida de los Piratas.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Al fondo encuentra al bebé convertido en un Metroide gigante, que la ataca sin reconocerla.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Hasta que se detiene, y la reconoce.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "En la batalla final, el Metroide se lanza a proteger a Samus del Cerebro Madre, le da su energía, y cae.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Con ese poder, Samus vence, y escapa del planeta antes de que estalle.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías salvado al Metroide?",
+      "abre_seccion": false
+    }
+  ]
+}

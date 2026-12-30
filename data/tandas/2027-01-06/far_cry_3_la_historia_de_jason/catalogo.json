@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "jason": {
+      "nombre": "Jason Brody",
+      "descripcion": "Jason Brody, joven de 25 años, pelo castaño corto, camiseta; después con tatuaje tribal negro que le crece por el brazo izquierdo"
+    },
+    "vaas": {
+      "nombre": "Vaas",
+      "descripcion": "Vaas, pirata de pelo negro en cresta, cicatriz en la cabeza, camiseta roja de tirantes, mirada loca y sonrisa"
+    },
+    "grant": {
+      "nombre": "Grant",
+      "descripcion": "Grant, hermano mayor de Jason, militar, pelo rapado"
+    },
+    "citra": {
+      "nombre": "Citra",
+      "descripcion": "Citra, líder de la tribu, mujer con tatuajes, joyas y pintura en la cara"
+    },
+    "hoyt": {
+      "nombre": "Hoyt Volker",
+      "descripcion": "Hoyt Volker, jefe de los piratas, traje blanco, puro, gesto frío"
+    },
+    "amigos": {
+      "nombre": "amigos de Jason (tres jóvenes de vacaciones)",
+      "descripcion": "amigos de Jason (tres jóvenes de vacaciones)"
+    }
+  },
+  "sets": {
+    "cielo": {
+      "nombre": "cielo",
+      "descripcion": "cielo con paracaídas sobre la isla tropical"
+    },
+    "jaula": {
+      "nombre": "jaula",
+      "descripcion": "campamento pirata con jaulas de bambú de noche"
+    },
+    "selva": {
+      "nombre": "selva",
+      "descripcion": "selva verde con cascadas"
+    },
+    "templo": {
+      "nombre": "templo",
+      "descripcion": "templo tribal con antorchas"
+    },
+    "playa": {
+      "nombre": "playa",
+      "descripcion": "playa al atardecer con una barca"
+    }
+  }
+}

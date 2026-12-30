@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "alucard": {
+      "nombre": "Alucard",
+      "descripcion": "Alucard, hombre pálido de pelo plateado larguísimo, rasgos finos, capa negra con forro rojo, abrigo largo negro, espada"
+    },
+    "dracula": {
+      "nombre": "Drácula",
+      "descripcion": "Drácula, señor vampiro alto, pelo negro largo, barba, capa negra y roja, ojos rojos"
+    },
+    "lisa": {
+      "nombre": "Lisa",
+      "descripcion": "Lisa, mujer rubia de vestido sencillo, sonrisa dulce (solo en recuerdo)"
+    },
+    "richter": {
+      "nombre": "Richter Belmont",
+      "descripcion": "Richter Belmont, cazador de pelo castaño, cinta azul en la frente, látigo"
+    },
+    "maria": {
+      "nombre": "María Renard",
+      "descripcion": "María Renard, joven cazadora de pelo rubio corto, vestido verde y blanco"
+    },
+    "shaft": {
+      "nombre": "Shaft",
+      "descripcion": "Shaft, hechicero encapuchado con túnica oscura y ojos brillantes"
+    }
+  },
+  "sets": {
+    "castillo": {
+      "nombre": "castillo",
+      "descripcion": "castillo gótico de Drácula bajo la luna llena"
+    },
+    "hoguera": {
+      "nombre": "hoguera",
+      "descripcion": "plaza medieval con una hoguera (sin mostrar a Lisa ardiendo)"
+    },
+    "salon": {
+      "nombre": "salon",
+      "descripcion": "salón del trono con vitrales"
+    },
+    "castillo_invertido": {
+      "nombre": "castillo_invertido",
+      "descripcion": "castillo invertido con el cielo abajo"
+    },
+    "amanecer": {
+      "nombre": "amanecer",
+      "descripcion": "colina al amanecer con el castillo derrumbándose"
+    }
+  }
+}

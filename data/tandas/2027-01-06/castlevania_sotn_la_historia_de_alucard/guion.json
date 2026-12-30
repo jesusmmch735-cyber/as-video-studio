@@ -1,0 +1,70 @@
+{
+  "titulo": "Castlevania: la historia de Alucard",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Alucard tuvo que enfrentarse a su propio padre: Drácula.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Alucard es hijo de Drácula y de una mujer humana, Lisa.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Cuando los humanos quemaron a Lisa acusándola de bruja, Drácula juró destruir a la humanidad.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Pero Alucard eligió a los humanos, y ayudó a vencer a su padre. Después, se encerró a dormir durante siglos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Cuando despierta, el castillo de Drácula ha vuelto a aparecer, mucho antes de lo normal.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Alucard entra para averiguar por qué.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Dentro encuentra a Richter Belmont, el cazador de vampiros que venció a Drácula, actuando como nuevo señor del castillo.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Con la ayuda de María, una cazadora, descubre que a Richter lo controla un hechicero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Alucard rompe el hechizo, libera a Richter, y entra en un segundo castillo, del revés.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Allí le espera Drácula, resucitado.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Alucard lo vence. Y antes de desaparecer, Drácula recuerda las últimas palabras de Lisa: que no odiara a los humanos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Drácula le pide perdón a su hijo, y se desvanece.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú habrías perdonado a tu padre?",
+      "abre_seccion": false
+    }
+  ]
+}

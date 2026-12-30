@@ -1,0 +1,50 @@
+{
+  "reparto": {
+    "booker": {
+      "nombre": "Booker DeWitt",
+      "descripcion": "Booker DeWitt, hombre de 35 años, pelo castaño corto despeinado, barba de días, chaleco y camisa con corbata floja, cicatrices; en las manos las iniciales AD"
+    },
+    "elizabeth": {
+      "nombre": "Elizabeth",
+      "descripcion": "Elizabeth, joven de pelo castaño oscuro recogido, ojos azules grandes, vestido azul con corsé blanco, gargantilla con un camafeo, un dedo con dedal"
+    },
+    "comstock": {
+      "nombre": "Comstock",
+      "descripcion": "Comstock, profeta anciano de barba blanca larga, túnica blanca, mirada fanática"
+    },
+    "songbird": {
+      "nombre": "Songbird",
+      "descripcion": "Songbird, pájaro mecánico gigante con ojos que brillan verde o rojo"
+    },
+    "anna": {
+      "nombre": "Anna",
+      "descripcion": "Anna, bebé en una cuna"
+    }
+  },
+  "sets": {
+    "faro": {
+      "nombre": "faro",
+      "descripcion": "faro sobre el mar con lluvia"
+    },
+    "columbia": {
+      "nombre": "columbia",
+      "descripcion": "ciudad flotante en las nubes con edificios de principios de siglo, globos y banderas"
+    },
+    "torre": {
+      "nombre": "torre",
+      "descripcion": "torre del Monumento donde está encerrada Elizabeth"
+    },
+    "grieta": {
+      "nombre": "grieta",
+      "descripcion": "grieta luminosa a otro mundo"
+    },
+    "apartamento": {
+      "nombre": "apartamento",
+      "descripcion": "apartamento de Booker en 1893, de noche, con una cuna"
+    },
+    "rio": {
+      "nombre": "rio",
+      "descripcion": "río del bautismo con muchas puertas de faros"
+    }
+  }
+}

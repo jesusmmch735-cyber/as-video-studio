@@ -1,0 +1,70 @@
+{
+  "titulo": "Far Cry 3: la historia de Jason Brody",
+  "guion": [
+    {
+      "id": "B001",
+      "texto": "Jason Brody fue a unas vacaciones de lujo, y la isla lo convirtió en otra persona.",
+      "abre_seccion": true
+    },
+    {
+      "id": "B002",
+      "texto": "Jason y sus amigos saltan en paracaídas sobre una isla tropical.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B003",
+      "texto": "Pero los secuestran unos piratas, liderados por Vaas, un loco impredecible.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B004",
+      "texto": "Vaas pide rescate por ellos, o los venderá.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B005",
+      "texto": "Jason escapa, pero su hermano Grant no lo consigue.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B006",
+      "texto": "Lo rescata una tribu local, que le tatúa la piel y lo entrena como guerrero.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B007",
+      "texto": "Uno a uno, Jason libera a sus amigos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B008",
+      "texto": "Vaas le habla de la locura: hacer lo mismo una y otra vez, esperando un resultado distinto.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B009",
+      "texto": "Y cada vez que Jason se acerca, la isla lo cambia: ya no siente miedo, disfruta luchando.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B010",
+      "texto": "Jason derrota a Vaas, y después a su jefe, Hoyt.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B011",
+      "texto": "Al final, la líder de la tribu, Citra, le pide que se quede con ella, y que deje atrás a sus amigos.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B012",
+      "texto": "Jason tiene que elegir: volver a su vida normal, o quedarse en la isla para siempre.",
+      "abre_seccion": false
+    },
+    {
+      "id": "B013",
+      "texto": "¿Tú qué habrías elegido?",
+      "abre_seccion": false
+    }
+  ]
+}

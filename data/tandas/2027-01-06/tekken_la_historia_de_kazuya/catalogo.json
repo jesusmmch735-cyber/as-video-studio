@@ -1,0 +1,42 @@
+{
+  "reparto": {
+    "kazuya": {
+      "nombre": "Kazuya Mishima",
+      "descripcion": "Kazuya Mishima, hombre musculoso de pelo negro de punta hacia atrás, cicatriz en el pecho, pantalón de karate blanco y guantes rojos; con el Gen del Diablo, ojo rojo brillante, cuernos y alas moradas"
+    },
+    "kazuya_nino": {
+      "nombre": "Kazuya niño de 5 años",
+      "descripcion": "Kazuya niño de 5 años, pelo negro, kimono"
+    },
+    "heihachi": {
+      "nombre": "Heihachi Mishima",
+      "descripcion": "Heihachi Mishima, anciano musculoso con el pelo gris en forma de cuernos a los lados y calvo arriba, bigote, kimono o pantalón de lucha"
+    },
+    "luchadores": {
+      "nombre": "luchadores del torneo en silueta",
+      "descripcion": "luchadores del torneo en silueta"
+    }
+  },
+  "sets": {
+    "acantilado": {
+      "nombre": "acantilado",
+      "descripcion": "acantilado con mar embravecido bajo tormenta"
+    },
+    "dojo": {
+      "nombre": "dojo",
+      "descripcion": "dojo japonés de la familia Mishima"
+    },
+    "torneo": {
+      "nombre": "torneo",
+      "descripcion": "arena del torneo con público y focos"
+    },
+    "volcan": {
+      "nombre": "volcan",
+      "descripcion": "boca de un volcán con lava"
+    },
+    "rascacielos": {
+      "nombre": "rascacielos",
+      "descripcion": "torre de la empresa Mishima de noche"
+    }
+  }
+}
